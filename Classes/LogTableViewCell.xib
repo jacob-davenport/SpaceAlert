@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="10117" systemVersion="15G1108" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES">
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="10085"/>
+        <capability name="Constraints to layout margins" minToolsVersion="6.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="LogTableViewCell"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" id="KGk-i7-Jjw" customClass="LogTableViewCell">
+            <rect key="frame" x="0.0" y="0.0" width="320" height="44"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="320" height="43"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" ambiguous="YES" misplaced="YES" text="Time" textAlignment="right" lineBreakMode="clip" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="erI-nP-UHb">
+                        <rect key="frame" x="0.0" y="0.0" width="40" height="43"/>
+                        <constraints>
+                            <constraint firstAttribute="width" relation="greaterThanOrEqual" constant="45" id="6Zx-Mt-p5h"/>
+                        </constraints>
+                        <fontDescription key="fontDescription" name="Verdana" family="Verdana" pointSize="15"/>
+                        <color key="textColor" cocoaTouchSystemColor="darkTextColor"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" ambiguous="YES" misplaced="YES" text="Event" textAlignment="natural" lineBreakMode="clip" baselineAdjustment="alignBaselines" minimumFontSize="6" adjustsLetterSpacingToFitWidth="YES" translatesAutoresizingMaskIntoConstraints="NO" id="fT0-rz-5JM">
+                        <rect key="frame" x="40" y="0.0" width="290" height="43"/>
+                        <fontDescription key="fontDescription" type="system" pointSize="15"/>
+                        <color key="textColor" cocoaTouchSystemColor="darkTextColor"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" misplaced="YES" text="Walkthrough" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="MvS-8g-mvs">
+                        <rect key="frame" x="0.0" y="0.0" width="320" height="44"/>
+                        <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                        <color key="textColor" cocoaTouchSystemColor="darkTextColor"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                </subviews>
+                <constraints>
+                    <constraint firstItem="fT0-rz-5JM" firstAttribute="top" secondItem="erI-nP-UHb" secondAttribute="top" id="06E-CU-rQC"/>
+                    <constraint firstItem="MvS-8g-mvs" firstAttribute="leading" secondItem="erI-nP-UHb" secondAttribute="leading" id="0e2-4W-F0Z"/>
+                    <constraint firstItem="fT0-rz-5JM" firstAttribute="leading" secondItem="erI-nP-UHb" secondAttribute="trailing" constant="5" id="2rJ-hW-Jk0"/>
+                    <constraint firstAttribute="trailing" secondItem="MvS-8g-mvs" secondAttribute="trailing" id="Fdu-U2-EMv"/>
+                    <constraint firstItem="MvS-8g-mvs" firstAttribute="top" secondItem="erI-nP-UHb" secondAttribute="top" id="Kuy-jI-Oqk"/>
+                    <constraint firstItem="erI-nP-UHb" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leadingMargin" id="VSU-n4-L1J"/>
+                    <constraint firstAttribute="bottom" secondItem="fT0-rz-5JM" secondAttribute="bottom" id="XPg-Hx-FaS"/>
+                    <constraint firstItem="fT0-rz-5JM" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" id="dww-3S-rNb"/>
+                    <constraint firstItem="MvS-8g-mvs" firstAttribute="baseline" secondItem="erI-nP-UHb" secondAttribute="baseline" id="jA2-ce-q1I"/>
+                    <constraint firstAttribute="trailingMargin" secondItem="fT0-rz-5JM" secondAttribute="trailing" id="lyI-R9-LY3"/>
+                    <constraint firstItem="fT0-rz-5JM" firstAttribute="baseline" secondItem="erI-nP-UHb" secondAttribute="baseline" id="swp-vt-hJT"/>
+                </constraints>
+            </tableViewCellContentView>
+            <connections>
+                <outlet property="eventLabel" destination="fT0-rz-5JM" id="GEk-TJ-kJx"/>
+                <outlet property="timeLabel" destination="erI-nP-UHb" id="cLp-Lc-bFs"/>
+                <outlet property="walkthroughLabel" destination="MvS-8g-mvs" id="glf-HI-pDo"/>
+            </connections>
+        </tableViewCell>
+    </objects>
+</document>

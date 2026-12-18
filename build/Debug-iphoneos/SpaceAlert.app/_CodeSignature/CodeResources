@@ -1,0 +1,624 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>files</key>
+	<dict>
+		<key>AboutViewController.nib</key>
+		<data>
+		FrjsoSIIvyamQOeR7QNKIU0xn8g=
+		</data>
+		<key>Checkmark.png</key>
+		<data>
+		TaylIRAq72L6auir1B79pOaKq0k=
+		</data>
+		<key>Circle-Info.png</key>
+		<data>
+		4PrGu8CqdibEDcX0GniBsHl6P7s=
+		</data>
+		<key>Cross.png</key>
+		<data>
+		UcA20PJx/S/b6iOyv0HU77kuIGY=
+		</data>
+		<key>Default.png</key>
+		<data>
+		DXi/RYjXZFCR7eKcPdGTJar/jrI=
+		</data>
+		<key>Fast-Backward.png</key>
+		<data>
+		I6gnNW8ZQ8iWJcWZtcekXlv0NOg=
+		</data>
+		<key>Fast-Forward.png</key>
+		<data>
+		vBJPzt6P7KV8mY7GaMq/PZpeOPA=
+		</data>
+		<key>Icon.png</key>
+		<data>
+		Wazmekg65m3TxpuFgxEC1KhnVfw=
+		</data>
+		<key>MainWindow.nib</key>
+		<data>
+		I3OBwikhZkPD4GkdynAAqspJX9M=
+		</data>
+		<key>Original English/alert.mp3</key>
+		<data>
+		/SZeUuXzSQF5Wz6OPVoeWVgfbxo=
+		</data>
+		<key>Original English/begin_first_phase.mp3</key>
+		<data>
+		tmsT5VZVVA7Y4c1SRP1NAc6FCZ0=
+		</data>
+		<key>Original English/communications_down.mp3</key>
+		<data>
+		RZ7YXz9MzTEf5ohBQncXfb4rz8g=
+		</data>
+		<key>Original English/communications_restored.mp3</key>
+		<data>
+		Jq3mvkpDT3boXq4VUZ1SYrFnr6Q=
+		</data>
+		<key>Original English/data_transfer.mp3</key>
+		<data>
+		XxO+YlvZwn6W184XKGlgWar9m4Q=
+		</data>
+		<key>Original English/first_phase_ends.mp3</key>
+		<data>
+		oiiUuyPgbbsix9x9zuI5q3Wfrls=
+		</data>
+		<key>Original English/first_phase_ends_in_1_minute.mp3</key>
+		<data>
+		R0vOLK3VtyUpR+5uZyKXCDedGU0=
+		</data>
+		<key>Original English/first_phase_ends_in_20_seconds.mp3</key>
+		<data>
+		Nb4CRXYm7MslcVE2BF9t7o9us80=
+		</data>
+		<key>Original English/incoming_data.mp3</key>
+		<data>
+		f/TfwOekcSIS/zx8I53nP34lGIY=
+		</data>
+		<key>Original English/internal_threat.mp3</key>
+		<data>
+		pjAtpSNmyDlSdpd7kFhRLyR/tpU=
+		</data>
+		<key>Original English/operation_ends.mp3</key>
+		<data>
+		JxhF1YHEeZn7PVd8zPTYcyZYphE=
+		</data>
+		<key>Original English/operation_ends_in_1_minute.mp3</key>
+		<data>
+		LfNJQrJq/txe+H9YqgYm7tLlMDc=
+		</data>
+		<key>Original English/operation_ends_in_20_seconds.mp3</key>
+		<data>
+		YkP2KpN6vELwbkp684gW+BGJMBU=
+		</data>
+		<key>Original English/red_alert_1.mp3</key>
+		<data>
+		BQxT1fe7x7V8EvYdoWPUEatbRaI=
+		</data>
+		<key>Original English/red_alert_2.mp3</key>
+		<data>
+		K1NP4HsWpV+TaI4d26ItbynJqUE=
+		</data>
+		<key>Original English/red_alert_3.mp3</key>
+		<data>
+		LbYUTwv//B6YiBAwyyvbZKyYct4=
+		</data>
+		<key>Original English/repeat.mp3</key>
+		<data>
+		0VohKGcJpIp8DPQS+BNCP7r1rAQ=
+		</data>
+		<key>Original English/second_phase_begins.mp3</key>
+		<data>
+		5IjBElO/2qJGwN6qMffZ6Wvners=
+		</data>
+		<key>Original English/second_phase_ends.mp3</key>
+		<data>
+		KEvXrTvqOhlkQPYntC1Sd5Rfxgo=
+		</data>
+		<key>Original English/second_phase_ends_in_1_minute.mp3</key>
+		<data>
+		3E0X53Vn6uRZq1i4KKtJDfQzXSg=
+		</data>
+		<key>Original English/second_phase_ends_in_20_seconds.mp3</key>
+		<data>
+		urRDP1V1iN221vffVXEXmzQJ5LU=
+		</data>
+		<key>Original English/serious_internal_threat.mp3</key>
+		<data>
+		FWiQx4q6wl6hQI87qH+LJQ7B1tI=
+		</data>
+		<key>Original English/serious_threat.mp3</key>
+		<data>
+		sw/uVLQL4Yz6DuABG/66H/75kvc=
+		</data>
+		<key>Original English/third_phase_begins.mp3</key>
+		<data>
+		pHnZXje9wFMm6GrPHdCenTzi18Y=
+		</data>
+		<key>Original English/threat.mp3</key>
+		<data>
+		SAnYeZYt78uzYF+Cy/J/dxN/kBg=
+		</data>
+		<key>Original English/time_t_plus_1.mp3</key>
+		<data>
+		QJobFwoIIo4fSGh0+ncGQicg1II=
+		</data>
+		<key>Original English/time_t_plus_2.mp3</key>
+		<data>
+		OqF9KU1IpuwwTH7rBE4aJwQGSSs=
+		</data>
+		<key>Original English/time_t_plus_3.mp3</key>
+		<data>
+		Nr4RNOdkHlttZl9p9wZFG4c0ZmE=
+		</data>
+		<key>Original English/time_t_plus_4.mp3</key>
+		<data>
+		h2NoNgDctTovsc59f21Rl8Rvc/k=
+		</data>
+		<key>Original English/time_t_plus_5.mp3</key>
+		<data>
+		4b0UAEuItVkV5uGUhdo3Z6h4NmE=
+		</data>
+		<key>Original English/time_t_plus_6.mp3</key>
+		<data>
+		Bs+xt5DnT0IIcTRF4XnaXzkD7Z4=
+		</data>
+		<key>Original English/time_t_plus_7.mp3</key>
+		<data>
+		u2tCM83mtcfBBtW0PrpdP0fv96o=
+		</data>
+		<key>Original English/time_t_plus_8.mp3</key>
+		<data>
+		a+Fp8ZGMjqPnThhKIfT5s8R84uc=
+		</data>
+		<key>Original English/white_noise.mp3</key>
+		<data>
+		BM8y+xb0zxju8RAdNrPKmRcTRgA=
+		</data>
+		<key>Original English/zone_blue.mp3</key>
+		<data>
+		D6Mva0gWiiWu1Uj0VcPFwlMgNic=
+		</data>
+		<key>Original English/zone_red.mp3</key>
+		<data>
+		94jrU7jtfZbEocSVzzjseXKFcmI=
+		</data>
+		<key>Original English/zone_white.mp3</key>
+		<data>
+		wznnvbt163QeSvt5XECfo5l/Xpw=
+		</data>
+		<key>Original German/alert.mp3</key>
+		<data>
+		/SZeUuXzSQF5Wz6OPVoeWVgfbxo=
+		</data>
+		<key>Original German/begin_first_phase.mp3</key>
+		<data>
+		sPB81PpSmHQw8xUXIEci4zAbos4=
+		</data>
+		<key>Original German/communications_down.mp3</key>
+		<data>
+		6SeJXcvNLU4+SdzDRxvi/6Y85Cc=
+		</data>
+		<key>Original German/communications_restored.mp3</key>
+		<data>
+		1/Z93Z4yJ7XCtLEpWse2SEzmICE=
+		</data>
+		<key>Original German/data_transfer.mp3</key>
+		<data>
+		WegCoWc77o2ADNsv8BODTeioGbA=
+		</data>
+		<key>Original German/first_phase_ends.mp3</key>
+		<data>
+		uNooh2BhLdkdNrx/PdxhH8HPhaM=
+		</data>
+		<key>Original German/first_phase_ends_in_1_minute.mp3</key>
+		<data>
+		RNP8tFFERvs1e0dcjTo1jxlivzw=
+		</data>
+		<key>Original German/first_phase_ends_in_20_seconds.mp3</key>
+		<data>
+		gc1+jeuxAUbERGY8+QtLfrvxLAY=
+		</data>
+		<key>Original German/incoming_data.mp3</key>
+		<data>
+		B6MWh3LThzXZIAIFc0Hn98zn22o=
+		</data>
+		<key>Original German/internal_threat.mp3</key>
+		<data>
+		8yQ3SPXb0JzhVMzclyG0+v98FUI=
+		</data>
+		<key>Original German/operation_ends.mp3</key>
+		<data>
+		4OWxMF8nPG3MJSvXfOd+kVNaIJ8=
+		</data>
+		<key>Original German/operation_ends_in_1_minute.mp3</key>
+		<data>
+		3tsjf5ycH/W1kar0DtwL36A5aOA=
+		</data>
+		<key>Original German/operation_ends_in_20_seconds.mp3</key>
+		<data>
+		GkrlXcBE9RpFBwEdLwC1VN3XWA8=
+		</data>
+		<key>Original German/red_alert_1.mp3</key>
+		<data>
+		BQxT1fe7x7V8EvYdoWPUEatbRaI=
+		</data>
+		<key>Original German/red_alert_2.mp3</key>
+		<data>
+		K1NP4HsWpV+TaI4d26ItbynJqUE=
+		</data>
+		<key>Original German/red_alert_3.mp3</key>
+		<data>
+		Ha4+IqZXW8KM5XTewf6jcjdvF+U=
+		</data>
+		<key>Original German/repeat.mp3</key>
+		<data>
+		h4b8vL5o78w7FasQQ8Lk6lwuSDY=
+		</data>
+		<key>Original German/second_phase_begins.mp3</key>
+		<data>
+		HoteShAUnfljNaCnFVRcNi9Jg/A=
+		</data>
+		<key>Original German/second_phase_ends.mp3</key>
+		<data>
+		fMCELSB7MxJ6ef5v4RB1nK5FZjo=
+		</data>
+		<key>Original German/second_phase_ends_in_1_minute.mp3</key>
+		<data>
+		JKVpRsrNLz0+w+HgyiNNzRyB7p0=
+		</data>
+		<key>Original German/second_phase_ends_in_20_seconds.mp3</key>
+		<data>
+		HEIGwS1boXUb0POx09HLICJIHyo=
+		</data>
+		<key>Original German/serious_internal_threat.mp3</key>
+		<data>
+		wYLBXyR4fz5Tfjr1S3ieA9A4AwY=
+		</data>
+		<key>Original German/serious_threat_zone_blue.mp3</key>
+		<data>
+		FXHV72oIGdbbcqH6MbeVxrtFagY=
+		</data>
+		<key>Original German/serious_threat_zone_red.mp3</key>
+		<data>
+		zfRHv7ZSTc5LuRv1u89nxpOpYqE=
+		</data>
+		<key>Original German/serious_threat_zone_white.mp3</key>
+		<data>
+		VfoNu4Zou/WpttDYhm7oUe3DhH4=
+		</data>
+		<key>Original German/third_phase_begins.mp3</key>
+		<data>
+		KPTg/X9gkLlXe0imWGUrBuBAxs0=
+		</data>
+		<key>Original German/threat_zone_blue.mp3</key>
+		<data>
+		vbUOHZmKyh/d8vmK0sHUTc6UCss=
+		</data>
+		<key>Original German/threat_zone_red.mp3</key>
+		<data>
+		hKBnkiLgCDVnatRJLGcBXbEFXEw=
+		</data>
+		<key>Original German/threat_zone_white.mp3</key>
+		<data>
+		0Tv/d3K/c0qhgm8K/mFe17jXEuU=
+		</data>
+		<key>Original German/time_t_plus_1.mp3</key>
+		<data>
+		yyTqkvXc9me4ED4HPeiXW5814Jw=
+		</data>
+		<key>Original German/time_t_plus_2.mp3</key>
+		<data>
+		1ipcl9lid6KWgd+UvWsY1zyjDnM=
+		</data>
+		<key>Original German/time_t_plus_3.mp3</key>
+		<data>
+		xY5hZvknrHI0rqDPNxMXS/uMdHo=
+		</data>
+		<key>Original German/time_t_plus_4.mp3</key>
+		<data>
+		ET84BN9kRI/B8Q6hsYPyt+WcMvw=
+		</data>
+		<key>Original German/time_t_plus_5.mp3</key>
+		<data>
+		dLtnLCWK//ggI5mh6fS1e8f9vl4=
+		</data>
+		<key>Original German/time_t_plus_6.mp3</key>
+		<data>
+		JhWgEFqQyeBFmsUXSnIopfiKVsM=
+		</data>
+		<key>Original German/time_t_plus_7.mp3</key>
+		<data>
+		8aezy0/oDlAHUtZPQ41fm5egKNs=
+		</data>
+		<key>Original German/time_t_plus_8.mp3</key>
+		<data>
+		DZm4y+WfO4AFgQ3o+LTU4hr5GME=
+		</data>
+		<key>Original German/white_noise.mp3</key>
+		<data>
+		BM8y+xb0zxju8RAdNrPKmRcTRgA=
+		</data>
+		<key>Pause.png</key>
+		<data>
+		MFNbZ6wVdPeFmHAa2EYq9LE3TP8=
+		</data>
+		<key>PkgInfo</key>
+		<data>
+		n57qDP4tZfLD1rCS43W0B4LQjzE=
+		</data>
+		<key>RunningViewController.nib</key>
+		<data>
+		aWyxvhqJDUWu0TS68eR+kHEChXM=
+		</data>
+		<key>SetupViewController.nib</key>
+		<data>
+		mp5KFalPzvQotNFM12yP0skGqgY=
+		</data>
+		<key>Simone/advances.mp3</key>
+		<data>
+		n/zpEZCqqABYmB0by6OMgkYY8qA=
+		</data>
+		<key>Simone/alert.mp3</key>
+		<data>
+		wV34o75YfgdI+GF+i8w5gMbfUac=
+		</data>
+		<key>Simone/begin_first_phase.mp3</key>
+		<data>
+		JeX3+GUFrHCx9zN/eou+DTOtrak=
+		</data>
+		<key>Simone/communications_down.mp3</key>
+		<data>
+		h0I2Cdyi5F1qTOT3d/GRbljpWHM=
+		</data>
+		<key>Simone/communications_restored.mp3</key>
+		<data>
+		7cVQQkEB6hNWOUrswGltrYKuEJ8=
+		</data>
+		<key>Simone/computer_checked.mp3</key>
+		<data>
+		fMq677EWXLtD6Yzx+L/PfHkTSjo=
+		</data>
+		<key>Simone/computer_not_checked_crew_delayed.mp3</key>
+		<data>
+		bsbukASlTieIyCVm7tE12e20PqE=
+		</data>
+		<key>Simone/crew_delayed.mp3</key>
+		<data>
+		fgdWKJZY2JKPNCaUBeedApZeNnE=
+		</data>
+		<key>Simone/data_transfer.mp3</key>
+		<data>
+		ZDCJcUPdX3z3ieXwWQxuP/pqxlo=
+		</data>
+		<key>Simone/early_hyperspace.mp3</key>
+		<data>
+		T0hrOu9c+f8gBK4gZMH0pEPQLhQ=
+		</data>
+		<key>Simone/first_phase_ends.mp3</key>
+		<data>
+		YOwnU9xSWgKm+rBlQQYlv5o2V/0=
+		</data>
+		<key>Simone/first_phase_ends_in_1_minute.mp3</key>
+		<data>
+		2XoPvpJv5to9VUx2l8SVdkXSw4g=
+		</data>
+		<key>Simone/first_phase_ends_in_20_seconds.mp3</key>
+		<data>
+		fjpWIHzt5zsyegLW3D/QiQrlMNY=
+		</data>
+		<key>Simone/fx_rocket_launch.mp3</key>
+		<data>
+		4MOM8vTK2iRElHhFfv5iFaXiBfM=
+		</data>
+		<key>Simone/hyperspace.mp3</key>
+		<data>
+		QbcGJjLEqNXEzQes3RZWzCICe4o=
+		</data>
+		<key>Simone/incoming_data.mp3</key>
+		<data>
+		/qN2OBwl530ZDONEUfeKxaCbClc=
+		</data>
+		<key>Simone/internal_threat.mp3</key>
+		<data>
+		ybw1fOP2hzYn20YM5mYi9ALHaWQ=
+		</data>
+		<key>Simone/observe_multiple.mp3</key>
+		<data>
+		6wJiwogI4Uof9iPAxGtzXrAMn5Y=
+		</data>
+		<key>Simone/observe_single.mp3</key>
+		<data>
+		zxm6IEYfOfYPPHOTbV8LR3KcUUI=
+		</data>
+		<key>Simone/operation_ends.mp3</key>
+		<data>
+		9wg/owTdq51N6dCeVjjVJF91j9o=
+		</data>
+		<key>Simone/operation_ends_in_1_minute.mp3</key>
+		<data>
+		pfJIbxl+d79A7fhyyGHNICvBck4=
+		</data>
+		<key>Simone/operation_ends_in_20_seconds.mp3</key>
+		<data>
+		OeAyTdSMAJyDd/zg2oxaTONv6A0=
+		</data>
+		<key>Simone/perform_crew_actions.mp3</key>
+		<data>
+		bH4CPRFUTpF9zD6zkizvgjOE5Ho=
+		</data>
+		<key>Simone/phase_end.mp3</key>
+		<data>
+		aAkiFhTanhKxMjvyiXZqOtxBCHc=
+		</data>
+		<key>Simone/red_alert_1.mp3</key>
+		<data>
+		BQxT1fe7x7V8EvYdoWPUEatbRaI=
+		</data>
+		<key>Simone/red_alert_2.mp3</key>
+		<data>
+		K1NP4HsWpV+TaI4d26ItbynJqUE=
+		</data>
+		<key>Simone/red_alert_3.mp3</key>
+		<data>
+		LbYUTwv//B6YiBAwyyvbZKyYct4=
+		</data>
+		<key>Simone/repeat.mp3</key>
+		<data>
+		k9s6VrvJB4auJ5HHoKxSrYDnTGg=
+		</data>
+		<key>Simone/reset_ship.mp3</key>
+		<data>
+		+PvTOF4eOYL+atuVh3lNfjBzGz8=
+		</data>
+		<key>Simone/resolve_laser_fire.mp3</key>
+		<data>
+		wQnKBQ4MdLCTLnr1Dg8OUtLMBVc=
+		</data>
+		<key>Simone/resolve_rocket.mp3</key>
+		<data>
+		nOVPf/H+y9aa14E6/VlNeyP3vwE=
+		</data>
+		<key>Simone/resolve_rocket_and_laser.mp3</key>
+		<data>
+		VK/++K1AfvNLxuOjDymY1qYTCKs=
+		</data>
+		<key>Simone/second_phase_begins.mp3</key>
+		<data>
+		yJRIAcO8X/5R/BbrBSvYY9h/nqw=
+		</data>
+		<key>Simone/second_phase_ends.mp3</key>
+		<data>
+		9wtHeUfDRXFX7Y6esm1wBR8kFNw=
+		</data>
+		<key>Simone/second_phase_ends_in_1_minute.mp3</key>
+		<data>
+		5M7PENIwJpagxD7JW+JgSqId/ow=
+		</data>
+		<key>Simone/second_phase_ends_in_20_seconds.mp3</key>
+		<data>
+		RE3kxAvOKht7owqzZAcN2XVB5Lg=
+		</data>
+		<key>Simone/serious_internal_threat.mp3</key>
+		<data>
+		KcqFGM8ZinQ2/wEMFLNI9xz7MEk=
+		</data>
+		<key>Simone/serious_threat.mp3</key>
+		<data>
+		W3EnJt+FWW9XP2Mq2BDcUqgbIZg=
+		</data>
+		<key>Simone/ship_destroyed.mp3</key>
+		<data>
+		MeS7EfpAc5QDCst2XGtRG64EZ1s=
+		</data>
+		<key>Simone/third_phase_begins.mp3</key>
+		<data>
+		0bEjY3DIqdKRNXJFZV0cw5+DsrU=
+		</data>
+		<key>Simone/threat.mp3</key>
+		<data>
+		3ksA0UYtwzWDSmuXZl9dlcWhNR8=
+		</data>
+		<key>Simone/threat_from.mp3</key>
+		<data>
+		LQgkkHkMpaDv/LnFrFd42mx2lTo=
+		</data>
+		<key>Simone/time_t_plus_1.mp3</key>
+		<data>
+		sR5aQzt0UBH93RxbU6GJVrje6sk=
+		</data>
+		<key>Simone/time_t_plus_10.mp3</key>
+		<data>
+		Ljcf75tfN6k6n0mlheS6fvZmmJQ=
+		</data>
+		<key>Simone/time_t_plus_11.mp3</key>
+		<data>
+		cDNLBbgmJhce8RTtFNbjrlp5Az4=
+		</data>
+		<key>Simone/time_t_plus_12.mp3</key>
+		<data>
+		tCUCdoOwVX9200mVM039xGJpMzc=
+		</data>
+		<key>Simone/time_t_plus_13.mp3</key>
+		<data>
+		TdlMBZPegFhd8ev2yAfTDPhikMs=
+		</data>
+		<key>Simone/time_t_plus_2.mp3</key>
+		<data>
+		f6onCIQ4+J2friMvubIxHCl2QHQ=
+		</data>
+		<key>Simone/time_t_plus_3.mp3</key>
+		<data>
+		qT1jhgOvwtH23kBgbjNovl93XsQ=
+		</data>
+		<key>Simone/time_t_plus_4.mp3</key>
+		<data>
+		CGyyoO0/sPIchly9qy6xzS2uQa4=
+		</data>
+		<key>Simone/time_t_plus_5.mp3</key>
+		<data>
+		bFKe0BFvbKF9hV8psRttL7Ygelk=
+		</data>
+		<key>Simone/time_t_plus_6.mp3</key>
+		<data>
+		H/IxL0SINkncJ6xDnppyAFZOfII=
+		</data>
+		<key>Simone/time_t_plus_7.mp3</key>
+		<data>
+		0O7RjAletOhqGO75f2ZO9oxkJHQ=
+		</data>
+		<key>Simone/time_t_plus_8.mp3</key>
+		<data>
+		aiv3JHn4sQy7phAUXnJCTkN0XhI=
+		</data>
+		<key>Simone/time_t_plus_9.mp3</key>
+		<data>
+		1bluxu56wJCm0OtLldhusE7iqvU=
+		</data>
+		<key>Simone/white_noise.mp3</key>
+		<data>
+		BM8y+xb0zxju8RAdNrPKmRcTRgA=
+		</data>
+		<key>Simone/zone_blue.mp3</key>
+		<data>
+		LYzdzzyRMMXCF76DYZrB/j2dGqE=
+		</data>
+		<key>Simone/zone_red.mp3</key>
+		<data>
+		kD7HCCIv4j68zK7NaEMU3hwAPYw=
+		</data>
+		<key>Simone/zone_white.mp3</key>
+		<data>
+		F31Wl/utU4DbBlvuUXzJarHU5UM=
+		</data>
+		<key>Triangle-Right.png</key>
+		<data>
+		8od25RPKeM3ZQvBgIR82sFIIx/g=
+		</data>
+		<key>embedded.mobileprovision</key>
+		<data>
+		nJAwV2qxtamCUW9+W+mCKLNjsXQ=
+		</data>
+	</dict>
+	<key>rules</key>
+	<dict>
+		<key>.*</key>
+		<true/>
+		<key>Info.plist</key>
+		<dict>
+			<key>omit</key>
+			<true/>
+			<key>weight</key>
+			<real>10</real>
+		</dict>
+		<key>ResourceRules.plist</key>
+		<dict>
+			<key>omit</key>
+			<true/>
+			<key>weight</key>
+			<real>100</real>
+		</dict>
+	</dict>
+</dict>
+</plist>
