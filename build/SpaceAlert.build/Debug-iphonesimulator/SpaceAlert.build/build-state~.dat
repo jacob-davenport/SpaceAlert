@@ -1,1305 +1,0 @@
-TSpaceAlert
-v7
-r0
-t314682144.218499
-cCheck dependencies
-cProcessInfoPlistFile /Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app/Info.plist SpaceAlert-Info.plist
-cCompileXIB /Users/jacob/Documents/iPhoneApps/SpaceAlert/MainWindow.xib
-cCompileXIB /Users/jacob/Documents/iPhoneApps/SpaceAlert/Classes/SetupViewController.xib
-cCompileXIB /Users/jacob/Documents/iPhoneApps/SpaceAlert/Classes/RunningViewController.xib
-cCompileXIB /Users/jacob/Documents/iPhoneApps/SpaceAlert/Classes/AboutViewController.xib
-cCpResource build/Debug-iphonesimulator/SpaceAlert.app/Cross.png Cross.png
-cCpResource build/Debug-iphonesimulator/SpaceAlert.app/Fast-Backward.png Fast-Backward.png
-cCpResource build/Debug-iphonesimulator/SpaceAlert.app/Fast-Forward.png Fast-Forward.png
-cCpResource build/Debug-iphonesimulator/SpaceAlert.app/Pause.png Pause.png
-cCpResource build/Debug-iphonesimulator/SpaceAlert.app/Triangle-Right.png Triangle-Right.png
-cCpResource build/Debug-iphonesimulator/SpaceAlert.app/Circle-Info.png Circle-Info.png
-cCpResource build/Debug-iphonesimulator/SpaceAlert.app/CzechSounds CzechSounds
-cProcessPCH /var/folders/cO/cOuZ75HLHnKB8BLdajuL5++++TI/-Caches-/com.apple.Xcode.501/SharedPrecompiledHeaders/SpaceAlert_Prefix-czobfreggqmxswcurpdhadflbrlq/SpaceAlert_Prefix.pch.gch SpaceAlert_Prefix.pch normal i386 objective-c com.apple.compilers.gcc.4_2
-cCompileC build/SpaceAlert.build/Debug-iphonesimulator/SpaceAlert.build/Objects-normal/i386/main.o /Users/jacob/Documents/iPhoneApps/SpaceAlert/main.m normal i386 objective-c com.apple.compilers.gcc.4_2
-cCompileC build/SpaceAlert.build/Debug-iphonesimulator/SpaceAlert.build/Objects-normal/i386/SpaceAlertAppDelegate.o /Users/jacob/Documents/iPhoneApps/SpaceAlert/Classes/SpaceAlertAppDelegate.m normal i386 objective-c com.apple.compilers.gcc.4_2
-cCompileC build/SpaceAlert.build/Debug-iphonesimulator/SpaceAlert.build/Objects-normal/i386/SetupViewController.o /Users/jacob/Documents/iPhoneApps/SpaceAlert/Classes/SetupViewController.m normal i386 objective-c com.apple.compilers.gcc.4_2
-cCompileC build/SpaceAlert.build/Debug-iphonesimulator/SpaceAlert.build/Objects-normal/i386/RunningViewController.o /Users/jacob/Documents/iPhoneApps/SpaceAlert/Classes/RunningViewController.m normal i386 objective-c com.apple.compilers.gcc.4_2
-cCompileC build/SpaceAlert.build/Debug-iphonesimulator/SpaceAlert.build/Objects-normal/i386/AboutViewController.o /Users/jacob/Documents/iPhoneApps/SpaceAlert/Classes/AboutViewController.m normal i386 objective-c com.apple.compilers.gcc.4_2
-cCompileC build/SpaceAlert.build/Debug-iphonesimulator/SpaceAlert.build/Objects-normal/i386/UserValues.o /Users/jacob/Documents/iPhoneApps/SpaceAlert/Classes/UserValues.m normal i386 objective-c com.apple.compilers.gcc.4_2
-cLd /Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app/SpaceAlert normal i386
-cGenerateDSYMFile /Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app.dSYM /Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app/SpaceAlert
-cTouch /Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app
-
-N/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator4.1.sdk
-c000000004C6C30170000000000000110
-t1282158615
-s272
-
-N/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator4.1.sdk/System/Library/Frameworks/AVFoundation.framework/AVFoundation
-c000000004C5A5EAD00000000000D2090
-t1280990893
-s860304
-
-N/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator4.1.sdk/System/Library/Frameworks/AVFoundation.framework/Headers/AVFoundation.h
-c000000004C5A5EA10000000000000703
-t1280990881
-s1795
-
-N/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator4.1.sdk/System/Library/Frameworks/CoreGraphics.framework/CoreGraphics
-c000000004C5A4DB60000000000295900
-t1280986550
-s2709760
-
-N/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator4.1.sdk/System/Library/Frameworks/Foundation.framework/Foundation
-c000000004C5A4DB0000000000029D580
-t1280986544
-s2741632
-
-N/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator4.1.sdk/System/Library/Frameworks/Foundation.framework/Headers/Foundation.h
-c000000004C5A4DA10000000000001466
-t1280986529
-s5222
-
-N/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator4.1.sdk/System/Library/Frameworks/UIKit.framework/Headers/UIKit.h
-c000000004C6241ED00000000000009CD
-t1281507821
-s2509
-
-N/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator4.1.sdk/System/Library/Frameworks/UIKit.framework/UIKit
-c000000004C6242840000000001E228C0
-t1281507972
-s31598784
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/Circle-Info.png
-c000000004C966FF800000000000005AE
-t1284927480
-s1454
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/Classes/AboutViewController.h
-c000000004CC6306E00000000000000F7
-t1288056942
-s247
-i<UIKit/UIKit.h>
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/Classes/AboutViewController.m
-c000000004CC6306E00000000000005B2
-t1288056942
-s1458
-i"AboutViewController.h"
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/Classes/AboutViewController.xib
-c000000004CC79FE5000000000000418F
-t1288151013
-s16783
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/Classes/FirstViewController.h
-c000000004CC62F4C00000000000000F7
-t1288056652
-s247
-i<UIKit/UIKit.h>
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/Classes/FirstViewController.m
-c000000004CC62F4C00000000000005BE
-t1288056652
-s1470
-i"FirstViewController.h"
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/Classes/MissionCalculator.h
-c000000004CCF669900000000000000F4
-t1288660633
-s244
-i<Foundation/Foundation.h>
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/Classes/MissionCalculator.m
-c000000004CCF61F500000000000000E5
-t1288659445
-s229
-i"MissionCalculator.h"
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/Classes/RunningViewController.h
-c000000004CFC4FD90000000000000651
-t1291603929
-s1617
-i<UIKit/UIKit.h>
-i<AVFoundation/AVFoundation.h>
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/Classes/RunningViewController.m
-c000000004D10380F000000000000232E
-t1292908559
-s9006
-i"RunningViewController.h"
-i"UserValues.h"
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/Classes/RunningViewController.xib
-c000000004D0A0424000000000000646B
-t1292502052
-s25707
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/Classes/SetupViewController.h
-c000000004CE8587D0000000000000230
-t1290295421
-s560
-i<UIKit/UIKit.h>
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/Classes/SetupViewController.m
-c000000004CF0399C0000000000000A65
-t1290811804
-s2661
-i"SetupViewController.h"
-i"UserValues.h"
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/Classes/SetupViewController.xib
-c000000004CEFBE730000000000008072
-t1290780275
-s32882
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/Classes/SpaceAlertAppDelegate.h
-c000000004CC62F4C00000000000001EC
-t1288056652
-s492
-i<UIKit/UIKit.h>
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/Classes/SpaceAlertAppDelegate.m
-c000000004CC62F4C0000000000000C4B
-t1288056652
-s3147
-i"SpaceAlertAppDelegate.h"
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/Classes/UserValues.h
-c000000004CE858FD00000000000001E4
-t1290295549
-s484
-i<Foundation/Foundation.h>
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/Classes/UserValues.m
-c000000004CE859600000000000000340
-t1290295648
-s832
-i"UserValues.h"
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/Cross.png
-c000000004C9680AF00000000000004F5
-t1284931759
-s1269
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/CzechSounds
-c000000004D053BE70000000000000550
-t1292188647
-s1360
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/Fast-Backward.png
-c000000004C9678730000000000000509
-t1284929651
-s1289
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/Fast-Forward.png
-c000000004C9678BA000000000000050A
-t1284929722
-s1290
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/FirstView.xib
-c000000004CC62F4C00000000000049D4
-t1288056652
-s18900
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/MainWindow.xib
-c000000004CC7A1060000000000007032
-t1288151302
-s28722
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/Pause.png
-c000000004C9677E50000000000000418
-t1284929509
-s1048
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/SecondView.xib
-c000000004CC62F4C00000000000049D2
-t1288056652
-s18898
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/SpaceAlert_Prefix.pch
-c000000004CC62F4C00000000000000BD
-t1288056652
-s189
-i<Foundation/Foundation.h>
-i<UIKit/UIKit.h>
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/Triangle-Right.png
-c000000004C96770C00000000000004A4
-t1284929292
-s1188
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/alert.mp3
-c0000000049BD3036000000000000482C
-t1237135414
-s18476
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/begin_first_phase.mp3
-c0000000049BD385E0000000000019F0E
-t1237137502
-s106254
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app
-t1292989344
-s544
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app.dSYM
-t1292989344
-s102
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app/AboutViewController.nib
-t1292989342
-s1235
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app/Circle-Info.png
-t1292989342
-s1454
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app/Cross.png
-t1292989342
-s1269
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app/CzechSounds
-t1292989342
-s1360
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app/Fast-Backward.png
-t1292989342
-s1289
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app/Fast-Forward.png
-t1292989342
-s1290
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app/FirstView.nib
-t1288056671
-s2879
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app/Info.plist
-t1292989342
-s603
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app/MainWindow.nib
-t1292989342
-s2044
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app/Pause.png
-t1292989342
-s1048
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app/PkgInfo
-t1292989342
-s8
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app/RunningViewController.nib
-t1292989342
-s2037
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app/SecondView.nib
-t1288056671
-s2876
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app/SetupViewController.nib
-t1292989342
-s2508
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app/SpaceAlert
-t1292989344
-s50420
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app/Triangle-Right.png
-t1292989342
-s1188
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app/alert.mp3
-t1291602871
-s18476
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app/begin_first_phase.mp3
-t1291602871
-s106254
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app/communications_down.mp3
-t1291602871
-s38545
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app/communications_restored.mp3
-t1291602871
-s34365
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app/data_transfer.mp3
-t1291602871
-s209901
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app/first_phase_ends.mp3
-t1291602871
-s164309
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app/first_phase_ends_in_1_minute.mp3
-t1291602871
-s48987
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app/first_phase_ends_in_20_seconds.mp3
-t1291602871
-s52748
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app/incoming_data.mp3
-t1291602871
-s74482
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app/internal_threat.mp3
-t1291602871
-s23498
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app/operation_ends.mp3
-t1291602871
-s211155
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app/operation_ends_in_1_minute.mp3
-t1291602871
-s47315
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app/operation_ends_in_20_seconds.mp3
-t1291602871
-s48987
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app/red_alert_0.mp3
-t1291602871
-s35189
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app/red_alert_1.mp3
-t1291602871
-s34771
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app/red_alert_2.mp3
-t1291602871
-s34353
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app/red_alert_3.mp3
-t1291602871
-s34771
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app/repeat.mp3
-t1291602871
-s13042
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app/second_phase_begins.mp3
-t1291602871
-s38120
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app/second_phase_ends.mp3
-t1291602871
-s173925
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app/second_phase_ends_in_1_minute.mp3
-t1291602871
-s48994
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app/second_phase_ends_in_20_seconds.mp3
-t1291602871
-s51502
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app/serious_internal_threat.mp3
-t1291602871
-s33111
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app/serious_threat.mp3
-t1291602871
-s19319
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app/third_phase_begins.mp3
-t1291602871
-s33947
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app/threat.mp3
-t1291602871
-s13460
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app/time_t_plus_1.mp3
-t1291602871
-s28507
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app/time_t_plus_2.mp3
-t1291602871
-s30186
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app/time_t_plus_3.mp3
-t1291602871
-s30179
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app/time_t_plus_4.mp3
-t1291602871
-s34783
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app/time_t_plus_5.mp3
-t1291602871
-s33529
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app/time_t_plus_6.mp3
-t1291602871
-s33947
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app/time_t_plus_7.mp3
-t1291602871
-s34783
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app/time_t_plus_8.mp3
-t1291602871
-s34353
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app/unconfirmed_report.mp3
-t2
-s0
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app/white_noise.mp3
-t1291602871
-s273008
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app/zone_blue.mp3
-t1291602871
-s21819
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app/zone_red.mp3
-t1291602871
-s23073
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app/zone_white.mp3
-t1291602871
-s25163
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/SpaceAlert.build/Debug-iphonesimulator/SpaceAlert.build/Objects-normal/i386/AboutViewController.o
-t1292989344
-s34624
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/SpaceAlert.build/Debug-iphonesimulator/SpaceAlert.build/Objects-normal/i386/FirstViewController.o
-t1288056671
-s34420
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/SpaceAlert.build/Debug-iphonesimulator/SpaceAlert.build/Objects-normal/i386/MissionCalculator.o
-t2
-s0
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/SpaceAlert.build/Debug-iphonesimulator/SpaceAlert.build/Objects-normal/i386/RunningViewController.o
-t1292989344
-s78304
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/SpaceAlert.build/Debug-iphonesimulator/SpaceAlert.build/Objects-normal/i386/SetupViewController.o
-t1292989344
-s42984
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/SpaceAlert.build/Debug-iphonesimulator/SpaceAlert.build/Objects-normal/i386/SpaceAlert.LinkFileList
-c000000004D11739E000000000000036A
-t1292989342
-s874
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/SpaceAlert.build/Debug-iphonesimulator/SpaceAlert.build/Objects-normal/i386/SpaceAlertAppDelegate.o
-t1292989344
-s51380
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/SpaceAlert.build/Debug-iphonesimulator/SpaceAlert.build/Objects-normal/i386/UserValues.o
-t1292989344
-s12732
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/SpaceAlert.build/Debug-iphonesimulator/SpaceAlert.build/Objects-normal/i386/main.o
-t1292989343
-s6316
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/communications_down.mp3
-c0000000049BD354C0000000000009691
-t1237136716
-s38545
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/communications_restored.mp3
-c0000000049BD3592000000000000863D
-t1237136786
-s34365
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/data_transfer.mp3
-c0000000049BD316400000000000333ED
-t1237135716
-s209901
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/first_phase_ends.mp3
-c0000000049BDADA600000000000281D5
-t1237167526
-s164309
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/first_phase_ends_in_1_minute.mp3
-c0000000049BD31BA000000000000BF5B
-t1237135802
-s48987
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/first_phase_ends_in_20_seconds.mp3
-c0000000049BD31F4000000000000CE0C
-t1237135860
-s52748
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/incoming_data.mp3
-c0000000049BD327000000000000122F2
-t1237135984
-s74482
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/internal_threat.mp3
-c0000000049BD33300000000000005BCA
-t1237136176
-s23498
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/main.m
-c000000004CC62F4C0000000000000172
-t1288056652
-s370
-i<UIKit/UIKit.h>
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/operation_ends.mp3
-c0000000049BD32EA00000000000338D3
-t1237136106
-s211155
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/operation_ends_in_1_minute.mp3
-c0000000049BD32A0000000000000B8D3
-t1237136032
-s47315
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/operation_ends_in_20_seconds.mp3
-c0000000049BD32C2000000000000BF5B
-t1237136066
-s48987
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/red_alert_0.mp3
-c0000000049BD7D7C0000000000008975
-t1237155196
-s35189
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/red_alert_1.mp3
-c0000000049BD7D5E00000000000087D3
-t1237155166
-s34771
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/red_alert_2.mp3
-c0000000049BD7D3C0000000000008631
-t1237155132
-s34353
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/red_alert_3.mp3
-c0000000049BD7D1200000000000087D3
-t1237155090
-s34771
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/repeat.mp3
-c0000000049BD30AE00000000000032F2
-t1237135534
-s13042
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/second_phase_begins.mp3
-c0000000049BDADB400000000000094E8
-t1237167540
-s38120
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/second_phase_ends.mp3
-c0000000049BDADF0000000000002A765
-t1237167600
-s173925
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/second_phase_ends_in_1_minute.mp3
-c0000000049BD35AA000000000000BF62
-t1237136810
-s48994
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/second_phase_ends_in_20_seconds.mp3
-c0000000049BD35D8000000000000C92E
-t1237136856
-s51502
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/serious_internal_threat.mp3
-c0000000049BD36940000000000008157
-t1237137044
-s33111
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/serious_threat.mp3
-c0000000049BD34FC0000000000004B77
-t1237136636
-s19319
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/third_phase_begins.mp3
-c0000000049BDADFE000000000000849B
-t1237167614
-s33947
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/threat.mp3
-c0000000049BD30900000000000003494
-t1237135504
-s13460
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/time_t_plus_1.mp3
-c0000000049BD34100000000000006F5B
-t1237136400
-s28507
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/time_t_plus_2.mp3
-c0000000049BD33EA00000000000075EA
-t1237136362
-s30186
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/time_t_plus_3.mp3
-c0000000049BD342800000000000075E3
-t1237136424
-s30179
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/time_t_plus_4.mp3
-c0000000049BD347A00000000000087DF
-t1237136506
-s34783
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/time_t_plus_5.mp3
-c0000000049BD34CC00000000000082F9
-t1237136588
-s33529
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/time_t_plus_6.mp3
-c0000000049BD3750000000000000849B
-t1237137232
-s33947
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/time_t_plus_7.mp3
-c0000000049BD351800000000000087DF
-t1237136664
-s34783
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/time_t_plus_8.mp3
-c0000000049BD37CA0000000000008631
-t1237137354
-s34353
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/unconfirmed_report.mp3
-c0000000049BD346C00000000000068DA
-t1237136492
-s26842
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/white_noise.mp3
-c0000000049CE99900000000000042A70
-t1238276496
-s273008
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/zone_blue.mp3
-c0000000049BD30A2000000000000553B
-t1237135522
-s21819
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/zone_red.mp3
-c0000000049BD31980000000000005A21
-t1237135768
-s23073
-
-N/Users/jacob/Documents/iPhoneApps/SpaceAlert/zone_white.mp3
-c0000000049BD313E000000000000624B
-t1237135678
-s25163
-
-N/var/folders/cO/cOuZ75HLHnKB8BLdajuL5++++TI/-Caches-/com.apple.Xcode.501/SharedPrecompiledHeaders/SpaceAlert_Prefix-czobfreggqmxswcurpdhadflbrlq/SpaceAlert_Prefix.pch.gch
-t1292989343
-s15211536
-
-NSpaceAlert-Info.plist
-c000000004CC62F4C000000000000038D
-t1288056652
-s909
-
-CCheck dependencies
-r0
-lSLF07#2@18"Check dependencies314682142#314682142#0(0"0(0#1#0"8615413504#0"0#
-
-CCompileC build/SpaceAlert.build/Debug-iphonesimulator/SpaceAlert.build/Objects-normal/i386/AboutViewController.o /Users/jacob/Documents/iPhoneApps/SpaceAlert/Classes/AboutViewController.m normal i386 objective-c com.apple.compilers.gcc.4_2
-s314682143.951805
-e314682144.014072
-r1
-xCompileC
-xbuild/SpaceAlert.build/Debug-iphonesimulator/SpaceAlert.build/Objects-normal/i386/AboutViewController.o
-x/Users/jacob/Documents/iPhoneApps/SpaceAlert/Classes/AboutViewController.m
-xnormal
-xi386
-xobjective-c
-xcom.apple.compilers.gcc.4_2
-lSLF07#2@82"Compile /Users/jacob/Documents/iPhoneApps/SpaceAlert/Classes/AboutViewController.m314682143#314682144#0(0"0(0#0#74"/Users/jacob/Documents/iPhoneApps/SpaceAlert/Classes/AboutViewController.m8616345184#2078"    cd /Users/jacob/Documents/iPhoneApps/SpaceAlert    setenv LANG en_US.US-ASCII    setenv PATH "/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/bin:/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin"    /Developer/Platforms/iPhoneSimulator.platform/Developer/usr/bin/gcc-4.2 -x objective-c -arch i386 -fmessage-length=0 -pipe -std=c99 -Wno-trigraphs -fpascal-strings -fasm-blocks -O0 -Wreturn-type -Wunused-variable -isysroot /Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator4.1.sdk -fexceptions -fvisibility=hidden -mmacosx-version-min=10.6 -gdwarf-2 -fobjc-abi-version=2 -fobjc-legacy-dispatch -D__IPHONE_OS_VERSION_MIN_REQUIRED=40100 -iquote /Users/jacob/Documents/iPhoneApps/SpaceAlert/build/SpaceAlert.build/Debug-iphonesimulator/SpaceAlert.build/SpaceAlert-generated-files.hmap -I/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/SpaceAlert.build/Debug-iphonesimulator/SpaceAlert.build/SpaceAlert-own-target-headers.hmap -I/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/SpaceAlert.build/Debug-iphonesimulator/SpaceAlert.build/SpaceAlert-all-target-headers.hmap -iquote /Users/jacob/Documents/iPhoneApps/SpaceAlert/build/SpaceAlert.build/Debug-iphonesimulator/SpaceAlert.build/SpaceAlert-project-headers.hmap -F/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator -I/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/include -I/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/SpaceAlert.build/Debug-iphonesimulator/SpaceAlert.build/DerivedSources/i386 -I/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/SpaceAlert.build/Debug-iphonesimulator/SpaceAlert.build/DerivedSources -include /var/folders/cO/cOuZ75HLHnKB8BLdajuL5++++TI/-Caches-/com.apple.Xcode.501/SharedPrecompiledHeaders/SpaceAlert_Prefix-czobfreggqmxswcurpdhadflbrlq/SpaceAlert_Prefix.pch -c /Users/jacob/Documents/iPhoneApps/SpaceAlert/Classes/AboutViewController.m -o /Users/jacob/Documents/iPhoneApps/SpaceAlert/build/SpaceAlert.build/Debug-iphonesimulator/SpaceAlert.build/Objects-normal/i386/AboutViewController.o0#
-
-CCompileC build/SpaceAlert.build/Debug-iphonesimulator/SpaceAlert.build/Objects-normal/i386/FirstViewController.o /Users/jacob/Documents/iPhoneApps/SpaceAlert/Classes/FirstViewController.m normal i386 objective-c com.apple.compilers.gcc.4_2
-s309749471.794443
-e309749471.841382
-r1
-xCompileC
-xbuild/SpaceAlert.build/Debug-iphonesimulator/SpaceAlert.build/Objects-normal/i386/FirstViewController.o
-x/Users/jacob/Documents/iPhoneApps/SpaceAlert/Classes/FirstViewController.m
-xnormal
-xi386
-xobjective-c
-xcom.apple.compilers.gcc.4_2
-lSLF07#2@82"Compile /Users/jacob/Documents/iPhoneApps/SpaceAlert/Classes/FirstViewController.m309749471#309749471#0(0"0(0#0#74"/Users/jacob/Documents/iPhoneApps/SpaceAlert/Classes/FirstViewController.m8604408704#2078"    cd /Users/jacob/Documents/iPhoneApps/SpaceAlert    setenv LANG en_US.US-ASCII    setenv PATH "/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/bin:/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin"    /Developer/Platforms/iPhoneSimulator.platform/Developer/usr/bin/gcc-4.2 -x objective-c -arch i386 -fmessage-length=0 -pipe -std=c99 -Wno-trigraphs -fpascal-strings -fasm-blocks -O0 -Wreturn-type -Wunused-variable -isysroot /Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator4.1.sdk -fexceptions -fvisibility=hidden -mmacosx-version-min=10.6 -gdwarf-2 -fobjc-abi-version=2 -fobjc-legacy-dispatch -D__IPHONE_OS_VERSION_MIN_REQUIRED=40100 -iquote /Users/jacob/Documents/iPhoneApps/SpaceAlert/build/SpaceAlert.build/Debug-iphonesimulator/SpaceAlert.build/SpaceAlert-generated-files.hmap -I/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/SpaceAlert.build/Debug-iphonesimulator/SpaceAlert.build/SpaceAlert-own-target-headers.hmap -I/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/SpaceAlert.build/Debug-iphonesimulator/SpaceAlert.build/SpaceAlert-all-target-headers.hmap -iquote /Users/jacob/Documents/iPhoneApps/SpaceAlert/build/SpaceAlert.build/Debug-iphonesimulator/SpaceAlert.build/SpaceAlert-project-headers.hmap -F/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator -I/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/include -I/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/SpaceAlert.build/Debug-iphonesimulator/SpaceAlert.build/DerivedSources/i386 -I/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/SpaceAlert.build/Debug-iphonesimulator/SpaceAlert.build/DerivedSources -include /var/folders/cO/cOuZ75HLHnKB8BLdajuL5++++TI/-Caches-/com.apple.Xcode.501/SharedPrecompiledHeaders/SpaceAlert_Prefix-czobfreggqmxswcurpdhadflbrlq/SpaceAlert_Prefix.pch -c /Users/jacob/Documents/iPhoneApps/SpaceAlert/Classes/FirstViewController.m -o /Users/jacob/Documents/iPhoneApps/SpaceAlert/build/SpaceAlert.build/Debug-iphonesimulator/SpaceAlert.build/Objects-normal/i386/FirstViewController.o0#
-
-CCompileC build/SpaceAlert.build/Debug-iphonesimulator/SpaceAlert.build/Objects-normal/i386/MissionCalculator.o /Users/jacob/Documents/iPhoneApps/SpaceAlert/Classes/MissionCalculator.m normal i386 objective-c com.apple.compilers.gcc.4_2
-r0
-
-CCompileC build/SpaceAlert.build/Debug-iphonesimulator/SpaceAlert.build/Objects-normal/i386/RunningViewController.o /Users/jacob/Documents/iPhoneApps/SpaceAlert/Classes/RunningViewController.m normal i386 objective-c com.apple.compilers.gcc.4_2
-s314682143.951086
-e314682144.108639
-r1
-xCompileC
-xbuild/SpaceAlert.build/Debug-iphonesimulator/SpaceAlert.build/Objects-normal/i386/RunningViewController.o
-x/Users/jacob/Documents/iPhoneApps/SpaceAlert/Classes/RunningViewController.m
-xnormal
-xi386
-xobjective-c
-xcom.apple.compilers.gcc.4_2
-lSLF07#2@84"Compile /Users/jacob/Documents/iPhoneApps/SpaceAlert/Classes/RunningViewController.m314682143#314682144#0(0"0(0#0#76"/Users/jacob/Documents/iPhoneApps/SpaceAlert/Classes/RunningViewController.m8616870112#2082"    cd /Users/jacob/Documents/iPhoneApps/SpaceAlert    setenv LANG en_US.US-ASCII    setenv PATH "/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/bin:/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin"    /Developer/Platforms/iPhoneSimulator.platform/Developer/usr/bin/gcc-4.2 -x objective-c -arch i386 -fmessage-length=0 -pipe -std=c99 -Wno-trigraphs -fpascal-strings -fasm-blocks -O0 -Wreturn-type -Wunused-variable -isysroot /Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator4.1.sdk -fexceptions -fvisibility=hidden -mmacosx-version-min=10.6 -gdwarf-2 -fobjc-abi-version=2 -fobjc-legacy-dispatch -D__IPHONE_OS_VERSION_MIN_REQUIRED=40100 -iquote /Users/jacob/Documents/iPhoneApps/SpaceAlert/build/SpaceAlert.build/Debug-iphonesimulator/SpaceAlert.build/SpaceAlert-generated-files.hmap -I/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/SpaceAlert.build/Debug-iphonesimulator/SpaceAlert.build/SpaceAlert-own-target-headers.hmap -I/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/SpaceAlert.build/Debug-iphonesimulator/SpaceAlert.build/SpaceAlert-all-target-headers.hmap -iquote /Users/jacob/Documents/iPhoneApps/SpaceAlert/build/SpaceAlert.build/Debug-iphonesimulator/SpaceAlert.build/SpaceAlert-project-headers.hmap -F/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator -I/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/include -I/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/SpaceAlert.build/Debug-iphonesimulator/SpaceAlert.build/DerivedSources/i386 -I/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/SpaceAlert.build/Debug-iphonesimulator/SpaceAlert.build/DerivedSources -include /var/folders/cO/cOuZ75HLHnKB8BLdajuL5++++TI/-Caches-/com.apple.Xcode.501/SharedPrecompiledHeaders/SpaceAlert_Prefix-czobfreggqmxswcurpdhadflbrlq/SpaceAlert_Prefix.pch -c /Users/jacob/Documents/iPhoneApps/SpaceAlert/Classes/RunningViewController.m -o /Users/jacob/Documents/iPhoneApps/SpaceAlert/build/SpaceAlert.build/Debug-iphonesimulator/SpaceAlert.build/Objects-normal/i386/RunningViewController.o0#
-
-CCompileC build/SpaceAlert.build/Debug-iphonesimulator/SpaceAlert.build/Objects-normal/i386/SetupViewController.o /Users/jacob/Documents/iPhoneApps/SpaceAlert/Classes/SetupViewController.m normal i386 objective-c com.apple.compilers.gcc.4_2
-s314682143.950396
-e314682144.021587
-r1
-xCompileC
-xbuild/SpaceAlert.build/Debug-iphonesimulator/SpaceAlert.build/Objects-normal/i386/SetupViewController.o
-x/Users/jacob/Documents/iPhoneApps/SpaceAlert/Classes/SetupViewController.m
-xnormal
-xi386
-xobjective-c
-xcom.apple.compilers.gcc.4_2
-lSLF07#2@82"Compile /Users/jacob/Documents/iPhoneApps/SpaceAlert/Classes/SetupViewController.m314682143#314682144#0(0"0(0#0#74"/Users/jacob/Documents/iPhoneApps/SpaceAlert/Classes/SetupViewController.m8610069984#2078"    cd /Users/jacob/Documents/iPhoneApps/SpaceAlert    setenv LANG en_US.US-ASCII    setenv PATH "/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/bin:/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin"    /Developer/Platforms/iPhoneSimulator.platform/Developer/usr/bin/gcc-4.2 -x objective-c -arch i386 -fmessage-length=0 -pipe -std=c99 -Wno-trigraphs -fpascal-strings -fasm-blocks -O0 -Wreturn-type -Wunused-variable -isysroot /Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator4.1.sdk -fexceptions -fvisibility=hidden -mmacosx-version-min=10.6 -gdwarf-2 -fobjc-abi-version=2 -fobjc-legacy-dispatch -D__IPHONE_OS_VERSION_MIN_REQUIRED=40100 -iquote /Users/jacob/Documents/iPhoneApps/SpaceAlert/build/SpaceAlert.build/Debug-iphonesimulator/SpaceAlert.build/SpaceAlert-generated-files.hmap -I/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/SpaceAlert.build/Debug-iphonesimulator/SpaceAlert.build/SpaceAlert-own-target-headers.hmap -I/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/SpaceAlert.build/Debug-iphonesimulator/SpaceAlert.build/SpaceAlert-all-target-headers.hmap -iquote /Users/jacob/Documents/iPhoneApps/SpaceAlert/build/SpaceAlert.build/Debug-iphonesimulator/SpaceAlert.build/SpaceAlert-project-headers.hmap -F/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator -I/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/include -I/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/SpaceAlert.build/Debug-iphonesimulator/SpaceAlert.build/DerivedSources/i386 -I/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/SpaceAlert.build/Debug-iphonesimulator/SpaceAlert.build/DerivedSources -include /var/folders/cO/cOuZ75HLHnKB8BLdajuL5++++TI/-Caches-/com.apple.Xcode.501/SharedPrecompiledHeaders/SpaceAlert_Prefix-czobfreggqmxswcurpdhadflbrlq/SpaceAlert_Prefix.pch -c /Users/jacob/Documents/iPhoneApps/SpaceAlert/Classes/SetupViewController.m -o /Users/jacob/Documents/iPhoneApps/SpaceAlert/build/SpaceAlert.build/Debug-iphonesimulator/SpaceAlert.build/Objects-normal/i386/SetupViewController.o0#
-
-CCompileC build/SpaceAlert.build/Debug-iphonesimulator/SpaceAlert.build/Objects-normal/i386/SpaceAlertAppDelegate.o /Users/jacob/Documents/iPhoneApps/SpaceAlert/Classes/SpaceAlertAppDelegate.m normal i386 objective-c com.apple.compilers.gcc.4_2
-s314682143.949714
-e314682144.015026
-r1
-xCompileC
-xbuild/SpaceAlert.build/Debug-iphonesimulator/SpaceAlert.build/Objects-normal/i386/SpaceAlertAppDelegate.o
-x/Users/jacob/Documents/iPhoneApps/SpaceAlert/Classes/SpaceAlertAppDelegate.m
-xnormal
-xi386
-xobjective-c
-xcom.apple.compilers.gcc.4_2
-lSLF07#2@84"Compile /Users/jacob/Documents/iPhoneApps/SpaceAlert/Classes/SpaceAlertAppDelegate.m314682143#314682144#0(0"0(0#0#76"/Users/jacob/Documents/iPhoneApps/SpaceAlert/Classes/SpaceAlertAppDelegate.m8615414656#2082"    cd /Users/jacob/Documents/iPhoneApps/SpaceAlert    setenv LANG en_US.US-ASCII    setenv PATH "/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/bin:/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin"    /Developer/Platforms/iPhoneSimulator.platform/Developer/usr/bin/gcc-4.2 -x objective-c -arch i386 -fmessage-length=0 -pipe -std=c99 -Wno-trigraphs -fpascal-strings -fasm-blocks -O0 -Wreturn-type -Wunused-variable -isysroot /Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator4.1.sdk -fexceptions -fvisibility=hidden -mmacosx-version-min=10.6 -gdwarf-2 -fobjc-abi-version=2 -fobjc-legacy-dispatch -D__IPHONE_OS_VERSION_MIN_REQUIRED=40100 -iquote /Users/jacob/Documents/iPhoneApps/SpaceAlert/build/SpaceAlert.build/Debug-iphonesimulator/SpaceAlert.build/SpaceAlert-generated-files.hmap -I/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/SpaceAlert.build/Debug-iphonesimulator/SpaceAlert.build/SpaceAlert-own-target-headers.hmap -I/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/SpaceAlert.build/Debug-iphonesimulator/SpaceAlert.build/SpaceAlert-all-target-headers.hmap -iquote /Users/jacob/Documents/iPhoneApps/SpaceAlert/build/SpaceAlert.build/Debug-iphonesimulator/SpaceAlert.build/SpaceAlert-project-headers.hmap -F/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator -I/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/include -I/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/SpaceAlert.build/Debug-iphonesimulator/SpaceAlert.build/DerivedSources/i386 -I/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/SpaceAlert.build/Debug-iphonesimulator/SpaceAlert.build/DerivedSources -include /var/folders/cO/cOuZ75HLHnKB8BLdajuL5++++TI/-Caches-/com.apple.Xcode.501/SharedPrecompiledHeaders/SpaceAlert_Prefix-czobfreggqmxswcurpdhadflbrlq/SpaceAlert_Prefix.pch -c /Users/jacob/Documents/iPhoneApps/SpaceAlert/Classes/SpaceAlertAppDelegate.m -o /Users/jacob/Documents/iPhoneApps/SpaceAlert/build/SpaceAlert.build/Debug-iphonesimulator/SpaceAlert.build/Objects-normal/i386/SpaceAlertAppDelegate.o0#
-
-CCompileC build/SpaceAlert.build/Debug-iphonesimulator/SpaceAlert.build/Objects-normal/i386/UserValues.o /Users/jacob/Documents/iPhoneApps/SpaceAlert/Classes/UserValues.m normal i386 objective-c com.apple.compilers.gcc.4_2
-s314682143.952506
-e314682144.013744
-r1
-xCompileC
-xbuild/SpaceAlert.build/Debug-iphonesimulator/SpaceAlert.build/Objects-normal/i386/UserValues.o
-x/Users/jacob/Documents/iPhoneApps/SpaceAlert/Classes/UserValues.m
-xnormal
-xi386
-xobjective-c
-xcom.apple.compilers.gcc.4_2
-lSLF07#2@73"Compile /Users/jacob/Documents/iPhoneApps/SpaceAlert/Classes/UserValues.m314682143#314682144#0(0"0(0#0#65"/Users/jacob/Documents/iPhoneApps/SpaceAlert/Classes/UserValues.m8616134016#2060"    cd /Users/jacob/Documents/iPhoneApps/SpaceAlert    setenv LANG en_US.US-ASCII    setenv PATH "/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/bin:/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin"    /Developer/Platforms/iPhoneSimulator.platform/Developer/usr/bin/gcc-4.2 -x objective-c -arch i386 -fmessage-length=0 -pipe -std=c99 -Wno-trigraphs -fpascal-strings -fasm-blocks -O0 -Wreturn-type -Wunused-variable -isysroot /Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator4.1.sdk -fexceptions -fvisibility=hidden -mmacosx-version-min=10.6 -gdwarf-2 -fobjc-abi-version=2 -fobjc-legacy-dispatch -D__IPHONE_OS_VERSION_MIN_REQUIRED=40100 -iquote /Users/jacob/Documents/iPhoneApps/SpaceAlert/build/SpaceAlert.build/Debug-iphonesimulator/SpaceAlert.build/SpaceAlert-generated-files.hmap -I/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/SpaceAlert.build/Debug-iphonesimulator/SpaceAlert.build/SpaceAlert-own-target-headers.hmap -I/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/SpaceAlert.build/Debug-iphonesimulator/SpaceAlert.build/SpaceAlert-all-target-headers.hmap -iquote /Users/jacob/Documents/iPhoneApps/SpaceAlert/build/SpaceAlert.build/Debug-iphonesimulator/SpaceAlert.build/SpaceAlert-project-headers.hmap -F/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator -I/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/include -I/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/SpaceAlert.build/Debug-iphonesimulator/SpaceAlert.build/DerivedSources/i386 -I/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/SpaceAlert.build/Debug-iphonesimulator/SpaceAlert.build/DerivedSources -include /var/folders/cO/cOuZ75HLHnKB8BLdajuL5++++TI/-Caches-/com.apple.Xcode.501/SharedPrecompiledHeaders/SpaceAlert_Prefix-czobfreggqmxswcurpdhadflbrlq/SpaceAlert_Prefix.pch -c /Users/jacob/Documents/iPhoneApps/SpaceAlert/Classes/UserValues.m -o /Users/jacob/Documents/iPhoneApps/SpaceAlert/build/SpaceAlert.build/Debug-iphonesimulator/SpaceAlert.build/Objects-normal/i386/UserValues.o0#
-
-CCompileC build/SpaceAlert.build/Debug-iphonesimulator/SpaceAlert.build/Objects-normal/i386/main.o /Users/jacob/Documents/iPhoneApps/SpaceAlert/main.m normal i386 objective-c com.apple.compilers.gcc.4_2
-s314682143.948911
-e314682143.998539
-r1
-xCompileC
-xbuild/SpaceAlert.build/Debug-iphonesimulator/SpaceAlert.build/Objects-normal/i386/main.o
-x/Users/jacob/Documents/iPhoneApps/SpaceAlert/main.m
-xnormal
-xi386
-xobjective-c
-xcom.apple.compilers.gcc.4_2
-lSLF07#2@59"Compile /Users/jacob/Documents/iPhoneApps/SpaceAlert/main.m314682143#314682143#0(0"0(0#0#51"/Users/jacob/Documents/iPhoneApps/SpaceAlert/main.m8611011808#2040"    cd /Users/jacob/Documents/iPhoneApps/SpaceAlert    setenv LANG en_US.US-ASCII    setenv PATH "/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/bin:/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin"    /Developer/Platforms/iPhoneSimulator.platform/Developer/usr/bin/gcc-4.2 -x objective-c -arch i386 -fmessage-length=0 -pipe -std=c99 -Wno-trigraphs -fpascal-strings -fasm-blocks -O0 -Wreturn-type -Wunused-variable -isysroot /Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator4.1.sdk -fexceptions -fvisibility=hidden -mmacosx-version-min=10.6 -gdwarf-2 -fobjc-abi-version=2 -fobjc-legacy-dispatch -D__IPHONE_OS_VERSION_MIN_REQUIRED=40100 -iquote /Users/jacob/Documents/iPhoneApps/SpaceAlert/build/SpaceAlert.build/Debug-iphonesimulator/SpaceAlert.build/SpaceAlert-generated-files.hmap -I/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/SpaceAlert.build/Debug-iphonesimulator/SpaceAlert.build/SpaceAlert-own-target-headers.hmap -I/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/SpaceAlert.build/Debug-iphonesimulator/SpaceAlert.build/SpaceAlert-all-target-headers.hmap -iquote /Users/jacob/Documents/iPhoneApps/SpaceAlert/build/SpaceAlert.build/Debug-iphonesimulator/SpaceAlert.build/SpaceAlert-project-headers.hmap -F/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator -I/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/include -I/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/SpaceAlert.build/Debug-iphonesimulator/SpaceAlert.build/DerivedSources/i386 -I/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/SpaceAlert.build/Debug-iphonesimulator/SpaceAlert.build/DerivedSources -include /var/folders/cO/cOuZ75HLHnKB8BLdajuL5++++TI/-Caches-/com.apple.Xcode.501/SharedPrecompiledHeaders/SpaceAlert_Prefix-czobfreggqmxswcurpdhadflbrlq/SpaceAlert_Prefix.pch -c /Users/jacob/Documents/iPhoneApps/SpaceAlert/main.m -o /Users/jacob/Documents/iPhoneApps/SpaceAlert/build/SpaceAlert.build/Debug-iphonesimulator/SpaceAlert.build/Objects-normal/i386/main.o0#
-
-CCompileXIB /Users/jacob/Documents/iPhoneApps/SpaceAlert/Classes/AboutViewController.xib
-s314682142.048850
-e314682142.886189
-r1
-xCompileXIB
-x/Users/jacob/Documents/iPhoneApps/SpaceAlert/Classes/AboutViewController.xib
-lSLF07#2@42"CompileXIB Classes/AboutViewController.xib314682142#314682142#0(0"0(0#0#76"/Users/jacob/Documents/iPhoneApps/SpaceAlert/Classes/AboutViewController.xib8615351392#617"    cd /Users/jacob/Documents/iPhoneApps/SpaceAlert    setenv IBC_MINIMUM_COMPATIBILITY_VERSION 4.1    setenv PATH "/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/bin:/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin"    /Developer/usr/bin/ibtool --errors --warnings --notices --output-format human-readable-text --compile /Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app/AboutViewController.nib /Users/jacob/Documents/iPhoneApps/SpaceAlert/Classes/AboutViewController.xib --sdk /Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator4.1.sdk0#
-
-CCompileXIB /Users/jacob/Documents/iPhoneApps/SpaceAlert/Classes/RunningViewController.xib
-s314682142.048313
-e314682142.986251
-r1
-xCompileXIB
-x/Users/jacob/Documents/iPhoneApps/SpaceAlert/Classes/RunningViewController.xib
-lSLF07#2@44"CompileXIB Classes/RunningViewController.xib314682142#314682142#0(0"0(0#0#78"/Users/jacob/Documents/iPhoneApps/SpaceAlert/Classes/RunningViewController.xib8615157216#621"    cd /Users/jacob/Documents/iPhoneApps/SpaceAlert    setenv IBC_MINIMUM_COMPATIBILITY_VERSION 4.1    setenv PATH "/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/bin:/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin"    /Developer/usr/bin/ibtool --errors --warnings --notices --output-format human-readable-text --compile /Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app/RunningViewController.nib /Users/jacob/Documents/iPhoneApps/SpaceAlert/Classes/RunningViewController.xib --sdk /Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator4.1.sdk0#
-
-CCompileXIB /Users/jacob/Documents/iPhoneApps/SpaceAlert/Classes/SetupViewController.xib
-s314682142.047811
-e314682143.008255
-r1
-xCompileXIB
-x/Users/jacob/Documents/iPhoneApps/SpaceAlert/Classes/SetupViewController.xib
-lSLF07#2@42"CompileXIB Classes/SetupViewController.xib314682142#314682143#0(0"0(0#0#76"/Users/jacob/Documents/iPhoneApps/SpaceAlert/Classes/SetupViewController.xib8615399680#617"    cd /Users/jacob/Documents/iPhoneApps/SpaceAlert    setenv IBC_MINIMUM_COMPATIBILITY_VERSION 4.1    setenv PATH "/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/bin:/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin"    /Developer/usr/bin/ibtool --errors --warnings --notices --output-format human-readable-text --compile /Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app/SetupViewController.nib /Users/jacob/Documents/iPhoneApps/SpaceAlert/Classes/SetupViewController.xib --sdk /Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator4.1.sdk0#
-
-CCompileXIB /Users/jacob/Documents/iPhoneApps/SpaceAlert/FirstView.xib
-s309749470.864558
-e309749471.242820
-r1
-xCompileXIB
-x/Users/jacob/Documents/iPhoneApps/SpaceAlert/FirstView.xib
-lSLF07#2@24"CompileXIB FirstView.xib309749470#309749471#0(0"0(0#0#58"/Users/jacob/Documents/iPhoneApps/SpaceAlert/FirstView.xib8600173696#589"    cd /Users/jacob/Documents/iPhoneApps/SpaceAlert    setenv IBC_MINIMUM_COMPATIBILITY_VERSION 4.1    setenv PATH "/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/bin:/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin"    /Developer/usr/bin/ibtool --errors --warnings --notices --output-format human-readable-text --compile /Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app/FirstView.nib /Users/jacob/Documents/iPhoneApps/SpaceAlert/FirstView.xib --sdk /Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator4.1.sdk0#
-
-CCompileXIB /Users/jacob/Documents/iPhoneApps/SpaceAlert/MainWindow.xib
-s314682142.047269
-e314682143.000372
-r1
-xCompileXIB
-x/Users/jacob/Documents/iPhoneApps/SpaceAlert/MainWindow.xib
-lSLF07#2@25"CompileXIB MainWindow.xib314682142#314682143#0(0"0(0#0#59"/Users/jacob/Documents/iPhoneApps/SpaceAlert/MainWindow.xib8615581472#591"    cd /Users/jacob/Documents/iPhoneApps/SpaceAlert    setenv IBC_MINIMUM_COMPATIBILITY_VERSION 4.1    setenv PATH "/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/bin:/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin"    /Developer/usr/bin/ibtool --errors --warnings --notices --output-format human-readable-text --compile /Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app/MainWindow.nib /Users/jacob/Documents/iPhoneApps/SpaceAlert/MainWindow.xib --sdk /Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator4.1.sdk0#
-
-CCompileXIB /Users/jacob/Documents/iPhoneApps/SpaceAlert/SecondView.xib
-s309749470.864070
-e309749471.242989
-r1
-xCompileXIB
-x/Users/jacob/Documents/iPhoneApps/SpaceAlert/SecondView.xib
-lSLF07#2@25"CompileXIB SecondView.xib309749470#309749471#0(0"0(0#0#59"/Users/jacob/Documents/iPhoneApps/SpaceAlert/SecondView.xib8603037824#591"    cd /Users/jacob/Documents/iPhoneApps/SpaceAlert    setenv IBC_MINIMUM_COMPATIBILITY_VERSION 4.1    setenv PATH "/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/bin:/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin"    /Developer/usr/bin/ibtool --errors --warnings --notices --output-format human-readable-text --compile /Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app/SecondView.nib /Users/jacob/Documents/iPhoneApps/SpaceAlert/SecondView.xib --sdk /Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator4.1.sdk0#
-
-CCpResource build/Debug-iphonesimulator/SpaceAlert.app/Circle-Info.png Circle-Info.png
-s314682142.053628
-e314682142.146939
-r1
-xCpResource
-xbuild/Debug-iphonesimulator/SpaceAlert.app/Circle-Info.png
-xCircle-Info.png
-lSLF07#2@20"Copy Circle-Info.png314682142#314682142#0(0"0(0#0#60"/Users/jacob/Documents/iPhoneApps/SpaceAlert/Circle-Info.png8612808960#494"    cd /Users/jacob/Documents/iPhoneApps/SpaceAlert    setenv PATH "/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/bin:/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin"    /Developer/Library/PrivateFrameworks/DevToolsCore.framework/Resources/pbxcp -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -resolve-src-symlinks /Users/jacob/Documents/iPhoneApps/SpaceAlert/Circle-Info.png /Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app0#
-
-CCpResource build/Debug-iphonesimulator/SpaceAlert.app/Cross.png Cross.png
-s314682142.049658
-e314682142.145224
-r1
-xCpResource
-xbuild/Debug-iphonesimulator/SpaceAlert.app/Cross.png
-xCross.png
-lSLF07#2@14"Copy Cross.png314682142#314682142#0(0"0(0#0#54"/Users/jacob/Documents/iPhoneApps/SpaceAlert/Cross.png8615026880#488"    cd /Users/jacob/Documents/iPhoneApps/SpaceAlert    setenv PATH "/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/bin:/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin"    /Developer/Library/PrivateFrameworks/DevToolsCore.framework/Resources/pbxcp -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -resolve-src-symlinks /Users/jacob/Documents/iPhoneApps/SpaceAlert/Cross.png /Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app0#
-
-CCpResource build/Debug-iphonesimulator/SpaceAlert.app/CzechSounds CzechSounds
-s314682142.145503
-e314682142.378733
-r1
-xCpResource
-xbuild/Debug-iphonesimulator/SpaceAlert.app/CzechSounds
-xCzechSounds
-lSLF07#2@16"Copy CzechSounds314682142#314682142#0(0"0(0#0#56"/Users/jacob/Documents/iPhoneApps/SpaceAlert/CzechSounds8617378784#490"    cd /Users/jacob/Documents/iPhoneApps/SpaceAlert    setenv PATH "/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/bin:/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin"    /Developer/Library/PrivateFrameworks/DevToolsCore.framework/Resources/pbxcp -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -resolve-src-symlinks /Users/jacob/Documents/iPhoneApps/SpaceAlert/CzechSounds /Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app0#
-
-CCpResource build/Debug-iphonesimulator/SpaceAlert.app/Fast-Backward.png Fast-Backward.png
-s314682142.050452
-e314682142.145400
-r1
-xCpResource
-xbuild/Debug-iphonesimulator/SpaceAlert.app/Fast-Backward.png
-xFast-Backward.png
-lSLF07#2@22"Copy Fast-Backward.png314682142#314682142#0(0"0(0#0#62"/Users/jacob/Documents/iPhoneApps/SpaceAlert/Fast-Backward.png8613654080#496"    cd /Users/jacob/Documents/iPhoneApps/SpaceAlert    setenv PATH "/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/bin:/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin"    /Developer/Library/PrivateFrameworks/DevToolsCore.framework/Resources/pbxcp -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -resolve-src-symlinks /Users/jacob/Documents/iPhoneApps/SpaceAlert/Fast-Backward.png /Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app0#
-
-CCpResource build/Debug-iphonesimulator/SpaceAlert.app/Fast-Forward.png Fast-Forward.png
-s314682142.051317
-e314682142.146467
-r1
-xCpResource
-xbuild/Debug-iphonesimulator/SpaceAlert.app/Fast-Forward.png
-xFast-Forward.png
-lSLF07#2@21"Copy Fast-Forward.png314682142#314682142#0(0"0(0#0#61"/Users/jacob/Documents/iPhoneApps/SpaceAlert/Fast-Forward.png8607514272#495"    cd /Users/jacob/Documents/iPhoneApps/SpaceAlert    setenv PATH "/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/bin:/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin"    /Developer/Library/PrivateFrameworks/DevToolsCore.framework/Resources/pbxcp -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -resolve-src-symlinks /Users/jacob/Documents/iPhoneApps/SpaceAlert/Fast-Forward.png /Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app0#
-
-CCpResource build/Debug-iphonesimulator/SpaceAlert.app/Pause.png Pause.png
-s314682142.052091
-e314682142.146612
-r1
-xCpResource
-xbuild/Debug-iphonesimulator/SpaceAlert.app/Pause.png
-xPause.png
-lSLF07#2@14"Copy Pause.png314682142#314682142#0(0"0(0#0#54"/Users/jacob/Documents/iPhoneApps/SpaceAlert/Pause.png8616060320#488"    cd /Users/jacob/Documents/iPhoneApps/SpaceAlert    setenv PATH "/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/bin:/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin"    /Developer/Library/PrivateFrameworks/DevToolsCore.framework/Resources/pbxcp -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -resolve-src-symlinks /Users/jacob/Documents/iPhoneApps/SpaceAlert/Pause.png /Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app0#
-
-CCpResource build/Debug-iphonesimulator/SpaceAlert.app/Triangle-Right.png Triangle-Right.png
-s314682142.052861
-e314682142.146775
-r1
-xCpResource
-xbuild/Debug-iphonesimulator/SpaceAlert.app/Triangle-Right.png
-xTriangle-Right.png
-lSLF07#2@23"Copy Triangle-Right.png314682142#314682142#0(0"0(0#0#63"/Users/jacob/Documents/iPhoneApps/SpaceAlert/Triangle-Right.png8614933824#497"    cd /Users/jacob/Documents/iPhoneApps/SpaceAlert    setenv PATH "/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/bin:/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin"    /Developer/Library/PrivateFrameworks/DevToolsCore.framework/Resources/pbxcp -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -resolve-src-symlinks /Users/jacob/Documents/iPhoneApps/SpaceAlert/Triangle-Right.png /Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app0#
-
-CCpResource build/Debug-iphonesimulator/SpaceAlert.app/alert.mp3 alert.mp3
-s313295671.668663
-e313295671.683276
-r1
-xCpResource
-xbuild/Debug-iphonesimulator/SpaceAlert.app/alert.mp3
-xalert.mp3
-lSLF07#2@14"Copy alert.mp3313295671#313295671#0(0"0(0#0#54"/Users/jacob/Documents/iPhoneApps/SpaceAlert/alert.mp38628165312#474"    cd /Users/jacob/Documents/iPhoneApps/SpaceAlert    setenv PATH "/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/bin:/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin"    /Developer/Library/PrivateFrameworks/DevToolsCore.framework/Resources/pbxcp -exclude .DS_Store -exclude CVS -exclude .svn -resolve-src-symlinks /Users/jacob/Documents/iPhoneApps/SpaceAlert/alert.mp3 /Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app0#
-
-CCpResource build/Debug-iphonesimulator/SpaceAlert.app/begin_first_phase.mp3 begin_first_phase.mp3
-s313295671.541286
-e313295671.604149
-r1
-xCpResource
-xbuild/Debug-iphonesimulator/SpaceAlert.app/begin_first_phase.mp3
-xbegin_first_phase.mp3
-lSLF07#2@26"Copy begin_first_phase.mp3313295671#313295671#0(0"0(0#0#66"/Users/jacob/Documents/iPhoneApps/SpaceAlert/begin_first_phase.mp38620780320#486"    cd /Users/jacob/Documents/iPhoneApps/SpaceAlert    setenv PATH "/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/bin:/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin"    /Developer/Library/PrivateFrameworks/DevToolsCore.framework/Resources/pbxcp -exclude .DS_Store -exclude CVS -exclude .svn -resolve-src-symlinks /Users/jacob/Documents/iPhoneApps/SpaceAlert/begin_first_phase.mp3 /Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app0#
-
-CCpResource build/Debug-iphonesimulator/SpaceAlert.app/communications_down.mp3 communications_down.mp3
-s313295671.604210
-e313295671.653723
-r1
-xCpResource
-xbuild/Debug-iphonesimulator/SpaceAlert.app/communications_down.mp3
-xcommunications_down.mp3
-lSLF07#2@28"Copy communications_down.mp3313295671#313295671#0(0"0(0#0#68"/Users/jacob/Documents/iPhoneApps/SpaceAlert/communications_down.mp38624702208#488"    cd /Users/jacob/Documents/iPhoneApps/SpaceAlert    setenv PATH "/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/bin:/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin"    /Developer/Library/PrivateFrameworks/DevToolsCore.framework/Resources/pbxcp -exclude .DS_Store -exclude CVS -exclude .svn -resolve-src-symlinks /Users/jacob/Documents/iPhoneApps/SpaceAlert/communications_down.mp3 /Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app0#
-
-CCpResource build/Debug-iphonesimulator/SpaceAlert.app/communications_restored.mp3 communications_restored.mp3
-s313295671.603575
-e313295671.649638
-r1
-xCpResource
-xbuild/Debug-iphonesimulator/SpaceAlert.app/communications_restored.mp3
-xcommunications_restored.mp3
-lSLF07#2@32"Copy communications_restored.mp3313295671#313295671#0(0"0(0#0#72"/Users/jacob/Documents/iPhoneApps/SpaceAlert/communications_restored.mp38615779712#492"    cd /Users/jacob/Documents/iPhoneApps/SpaceAlert    setenv PATH "/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/bin:/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin"    /Developer/Library/PrivateFrameworks/DevToolsCore.framework/Resources/pbxcp -exclude .DS_Store -exclude CVS -exclude .svn -resolve-src-symlinks /Users/jacob/Documents/iPhoneApps/SpaceAlert/communications_restored.mp3 /Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app0#
-
-CCpResource build/Debug-iphonesimulator/SpaceAlert.app/data_transfer.mp3 data_transfer.mp3
-s313295671.659105
-e313295671.685796
-r1
-xCpResource
-xbuild/Debug-iphonesimulator/SpaceAlert.app/data_transfer.mp3
-xdata_transfer.mp3
-lSLF07#2@22"Copy data_transfer.mp3313295671#313295671#0(0"0(0#0#62"/Users/jacob/Documents/iPhoneApps/SpaceAlert/data_transfer.mp38624470080#482"    cd /Users/jacob/Documents/iPhoneApps/SpaceAlert    setenv PATH "/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/bin:/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin"    /Developer/Library/PrivateFrameworks/DevToolsCore.framework/Resources/pbxcp -exclude .DS_Store -exclude CVS -exclude .svn -resolve-src-symlinks /Users/jacob/Documents/iPhoneApps/SpaceAlert/data_transfer.mp3 /Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app0#
-
-CCpResource build/Debug-iphonesimulator/SpaceAlert.app/first_phase_ends.mp3 first_phase_ends.mp3
-s313295671.538886
-e313295671.618298
-r1
-xCpResource
-xbuild/Debug-iphonesimulator/SpaceAlert.app/first_phase_ends.mp3
-xfirst_phase_ends.mp3
-lSLF07#2@25"Copy first_phase_ends.mp3313295671#313295671#0(0"0(0#0#65"/Users/jacob/Documents/iPhoneApps/SpaceAlert/first_phase_ends.mp38623765088#485"    cd /Users/jacob/Documents/iPhoneApps/SpaceAlert    setenv PATH "/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/bin:/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin"    /Developer/Library/PrivateFrameworks/DevToolsCore.framework/Resources/pbxcp -exclude .DS_Store -exclude CVS -exclude .svn -resolve-src-symlinks /Users/jacob/Documents/iPhoneApps/SpaceAlert/first_phase_ends.mp3 /Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app0#
-
-CCpResource build/Debug-iphonesimulator/SpaceAlert.app/first_phase_ends_in_1_minute.mp3 first_phase_ends_in_1_minute.mp3
-s313295671.657036
-e313295671.667664
-r1
-xCpResource
-xbuild/Debug-iphonesimulator/SpaceAlert.app/first_phase_ends_in_1_minute.mp3
-xfirst_phase_ends_in_1_minute.mp3
-lSLF07#2@37"Copy first_phase_ends_in_1_minute.mp3313295671#313295671#0(0"0(0#0#77"/Users/jacob/Documents/iPhoneApps/SpaceAlert/first_phase_ends_in_1_minute.mp38612721888#497"    cd /Users/jacob/Documents/iPhoneApps/SpaceAlert    setenv PATH "/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/bin:/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin"    /Developer/Library/PrivateFrameworks/DevToolsCore.framework/Resources/pbxcp -exclude .DS_Store -exclude CVS -exclude .svn -resolve-src-symlinks /Users/jacob/Documents/iPhoneApps/SpaceAlert/first_phase_ends_in_1_minute.mp3 /Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app0#
-
-CCpResource build/Debug-iphonesimulator/SpaceAlert.app/first_phase_ends_in_20_seconds.mp3 first_phase_ends_in_20_seconds.mp3
-s313295671.656339
-e313295671.667453
-r1
-xCpResource
-xbuild/Debug-iphonesimulator/SpaceAlert.app/first_phase_ends_in_20_seconds.mp3
-xfirst_phase_ends_in_20_seconds.mp3
-lSLF07#2@39"Copy first_phase_ends_in_20_seconds.mp3313295671#313295671#0(0"0(0#0#79"/Users/jacob/Documents/iPhoneApps/SpaceAlert/first_phase_ends_in_20_seconds.mp38626083040#499"    cd /Users/jacob/Documents/iPhoneApps/SpaceAlert    setenv PATH "/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/bin:/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin"    /Developer/Library/PrivateFrameworks/DevToolsCore.framework/Resources/pbxcp -exclude .DS_Store -exclude CVS -exclude .svn -resolve-src-symlinks /Users/jacob/Documents/iPhoneApps/SpaceAlert/first_phase_ends_in_20_seconds.mp3 /Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app0#
-
-CCpResource build/Debug-iphonesimulator/SpaceAlert.app/incoming_data.mp3 incoming_data.mp3
-s313295671.655618
-e313295671.667134
-r1
-xCpResource
-xbuild/Debug-iphonesimulator/SpaceAlert.app/incoming_data.mp3
-xincoming_data.mp3
-lSLF07#2@22"Copy incoming_data.mp3313295671#313295671#0(0"0(0#0#62"/Users/jacob/Documents/iPhoneApps/SpaceAlert/incoming_data.mp38615797280#482"    cd /Users/jacob/Documents/iPhoneApps/SpaceAlert    setenv PATH "/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/bin:/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin"    /Developer/Library/PrivateFrameworks/DevToolsCore.framework/Resources/pbxcp -exclude .DS_Store -exclude CVS -exclude .svn -resolve-src-symlinks /Users/jacob/Documents/iPhoneApps/SpaceAlert/incoming_data.mp3 /Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app0#
-
-CCpResource build/Debug-iphonesimulator/SpaceAlert.app/internal_threat.mp3 internal_threat.mp3
-s313295671.651308
-e313295671.658318
-r1
-xCpResource
-xbuild/Debug-iphonesimulator/SpaceAlert.app/internal_threat.mp3
-xinternal_threat.mp3
-lSLF07#2@24"Copy internal_threat.mp3313295671#313295671#0(0"0(0#0#64"/Users/jacob/Documents/iPhoneApps/SpaceAlert/internal_threat.mp38627889824#484"    cd /Users/jacob/Documents/iPhoneApps/SpaceAlert    setenv PATH "/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/bin:/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin"    /Developer/Library/PrivateFrameworks/DevToolsCore.framework/Resources/pbxcp -exclude .DS_Store -exclude CVS -exclude .svn -resolve-src-symlinks /Users/jacob/Documents/iPhoneApps/SpaceAlert/internal_threat.mp3 /Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app0#
-
-CCpResource build/Debug-iphonesimulator/SpaceAlert.app/operation_ends.mp3 operation_ends.mp3
-s313295671.652095
-e313295671.667345
-r1
-xCpResource
-xbuild/Debug-iphonesimulator/SpaceAlert.app/operation_ends.mp3
-xoperation_ends.mp3
-lSLF07#2@23"Copy operation_ends.mp3313295671#313295671#0(0"0(0#0#63"/Users/jacob/Documents/iPhoneApps/SpaceAlert/operation_ends.mp38618707552#483"    cd /Users/jacob/Documents/iPhoneApps/SpaceAlert    setenv PATH "/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/bin:/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin"    /Developer/Library/PrivateFrameworks/DevToolsCore.framework/Resources/pbxcp -exclude .DS_Store -exclude CVS -exclude .svn -resolve-src-symlinks /Users/jacob/Documents/iPhoneApps/SpaceAlert/operation_ends.mp3 /Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app0#
-
-CCpResource build/Debug-iphonesimulator/SpaceAlert.app/operation_ends_in_1_minute.mp3 operation_ends_in_1_minute.mp3
-s313295671.654738
-e313295671.667027
-r1
-xCpResource
-xbuild/Debug-iphonesimulator/SpaceAlert.app/operation_ends_in_1_minute.mp3
-xoperation_ends_in_1_minute.mp3
-lSLF07#2@35"Copy operation_ends_in_1_minute.mp3313295671#313295671#0(0"0(0#0#75"/Users/jacob/Documents/iPhoneApps/SpaceAlert/operation_ends_in_1_minute.mp38627517088#495"    cd /Users/jacob/Documents/iPhoneApps/SpaceAlert    setenv PATH "/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/bin:/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin"    /Developer/Library/PrivateFrameworks/DevToolsCore.framework/Resources/pbxcp -exclude .DS_Store -exclude CVS -exclude .svn -resolve-src-symlinks /Users/jacob/Documents/iPhoneApps/SpaceAlert/operation_ends_in_1_minute.mp3 /Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app0#
-
-CCpResource build/Debug-iphonesimulator/SpaceAlert.app/operation_ends_in_20_seconds.mp3 operation_ends_in_20_seconds.mp3
-s313295671.653984
-e313295671.666907
-r1
-xCpResource
-xbuild/Debug-iphonesimulator/SpaceAlert.app/operation_ends_in_20_seconds.mp3
-xoperation_ends_in_20_seconds.mp3
-lSLF07#2@37"Copy operation_ends_in_20_seconds.mp3313295671#313295671#0(0"0(0#0#77"/Users/jacob/Documents/iPhoneApps/SpaceAlert/operation_ends_in_20_seconds.mp38627508448#497"    cd /Users/jacob/Documents/iPhoneApps/SpaceAlert    setenv PATH "/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/bin:/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin"    /Developer/Library/PrivateFrameworks/DevToolsCore.framework/Resources/pbxcp -exclude .DS_Store -exclude CVS -exclude .svn -resolve-src-symlinks /Users/jacob/Documents/iPhoneApps/SpaceAlert/operation_ends_in_20_seconds.mp3 /Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app0#
-
-CCpResource build/Debug-iphonesimulator/SpaceAlert.app/red_alert_0.mp3 red_alert_0.mp3
-s313295671.539365
-e313295671.599844
-r1
-xCpResource
-xbuild/Debug-iphonesimulator/SpaceAlert.app/red_alert_0.mp3
-xred_alert_0.mp3
-lSLF07#2@20"Copy red_alert_0.mp3313295671#313295671#0(0"0(0#0#60"/Users/jacob/Documents/iPhoneApps/SpaceAlert/red_alert_0.mp38622393152#480"    cd /Users/jacob/Documents/iPhoneApps/SpaceAlert    setenv PATH "/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/bin:/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin"    /Developer/Library/PrivateFrameworks/DevToolsCore.framework/Resources/pbxcp -exclude .DS_Store -exclude CVS -exclude .svn -resolve-src-symlinks /Users/jacob/Documents/iPhoneApps/SpaceAlert/red_alert_0.mp3 /Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app0#
-
-CCpResource build/Debug-iphonesimulator/SpaceAlert.app/red_alert_1.mp3 red_alert_1.mp3
-s313295671.539842
-e313295671.600791
-r1
-xCpResource
-xbuild/Debug-iphonesimulator/SpaceAlert.app/red_alert_1.mp3
-xred_alert_1.mp3
-lSLF07#2@20"Copy red_alert_1.mp3313295671#313295671#0(0"0(0#0#60"/Users/jacob/Documents/iPhoneApps/SpaceAlert/red_alert_1.mp38622073440#480"    cd /Users/jacob/Documents/iPhoneApps/SpaceAlert    setenv PATH "/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/bin:/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin"    /Developer/Library/PrivateFrameworks/DevToolsCore.framework/Resources/pbxcp -exclude .DS_Store -exclude CVS -exclude .svn -resolve-src-symlinks /Users/jacob/Documents/iPhoneApps/SpaceAlert/red_alert_1.mp3 /Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app0#
-
-CCpResource build/Debug-iphonesimulator/SpaceAlert.app/red_alert_2.mp3 red_alert_2.mp3
-s313295671.540326
-e313295671.600890
-r1
-xCpResource
-xbuild/Debug-iphonesimulator/SpaceAlert.app/red_alert_2.mp3
-xred_alert_2.mp3
-lSLF07#2@20"Copy red_alert_2.mp3313295671#313295671#0(0"0(0#0#60"/Users/jacob/Documents/iPhoneApps/SpaceAlert/red_alert_2.mp38621905280#480"    cd /Users/jacob/Documents/iPhoneApps/SpaceAlert    setenv PATH "/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/bin:/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin"    /Developer/Library/PrivateFrameworks/DevToolsCore.framework/Resources/pbxcp -exclude .DS_Store -exclude CVS -exclude .svn -resolve-src-symlinks /Users/jacob/Documents/iPhoneApps/SpaceAlert/red_alert_2.mp3 /Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app0#
-
-CCpResource build/Debug-iphonesimulator/SpaceAlert.app/red_alert_3.mp3 red_alert_3.mp3
-s313295671.540804
-e313295671.600988
-r1
-xCpResource
-xbuild/Debug-iphonesimulator/SpaceAlert.app/red_alert_3.mp3
-xred_alert_3.mp3
-lSLF07#2@20"Copy red_alert_3.mp3313295671#313295671#0(0"0(0#0#60"/Users/jacob/Documents/iPhoneApps/SpaceAlert/red_alert_3.mp38621476032#480"    cd /Users/jacob/Documents/iPhoneApps/SpaceAlert    setenv PATH "/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/bin:/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin"    /Developer/Library/PrivateFrameworks/DevToolsCore.framework/Resources/pbxcp -exclude .DS_Store -exclude CVS -exclude .svn -resolve-src-symlinks /Users/jacob/Documents/iPhoneApps/SpaceAlert/red_alert_3.mp3 /Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app0#
-
-CCpResource build/Debug-iphonesimulator/SpaceAlert.app/repeat.mp3 repeat.mp3
-s313295671.665993
-e313295671.682974
-r1
-xCpResource
-xbuild/Debug-iphonesimulator/SpaceAlert.app/repeat.mp3
-xrepeat.mp3
-lSLF07#2@15"Copy repeat.mp3313295671#313295671#0(0"0(0#0#55"/Users/jacob/Documents/iPhoneApps/SpaceAlert/repeat.mp38618147680#475"    cd /Users/jacob/Documents/iPhoneApps/SpaceAlert    setenv PATH "/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/bin:/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin"    /Developer/Library/PrivateFrameworks/DevToolsCore.framework/Resources/pbxcp -exclude .DS_Store -exclude CVS -exclude .svn -resolve-src-symlinks /Users/jacob/Documents/iPhoneApps/SpaceAlert/repeat.mp3 /Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app0#
-
-CCpResource build/Debug-iphonesimulator/SpaceAlert.app/second_phase_begins.mp3 second_phase_begins.mp3
-s313295671.538398
-e313295671.600692
-r1
-xCpResource
-xbuild/Debug-iphonesimulator/SpaceAlert.app/second_phase_begins.mp3
-xsecond_phase_begins.mp3
-lSLF07#2@28"Copy second_phase_begins.mp3313295671#313295671#0(0"0(0#0#68"/Users/jacob/Documents/iPhoneApps/SpaceAlert/second_phase_begins.mp38624334560#488"    cd /Users/jacob/Documents/iPhoneApps/SpaceAlert    setenv PATH "/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/bin:/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin"    /Developer/Library/PrivateFrameworks/DevToolsCore.framework/Resources/pbxcp -exclude .DS_Store -exclude CVS -exclude .svn -resolve-src-symlinks /Users/jacob/Documents/iPhoneApps/SpaceAlert/second_phase_begins.mp3 /Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app0#
-
-CCpResource build/Debug-iphonesimulator/SpaceAlert.app/second_phase_ends.mp3 second_phase_ends.mp3
-s313295671.537915
-e313295671.617291
-r1
-xCpResource
-xbuild/Debug-iphonesimulator/SpaceAlert.app/second_phase_ends.mp3
-xsecond_phase_ends.mp3
-lSLF07#2@26"Copy second_phase_ends.mp3313295671#313295671#0(0"0(0#0#66"/Users/jacob/Documents/iPhoneApps/SpaceAlert/second_phase_ends.mp38624581856#486"    cd /Users/jacob/Documents/iPhoneApps/SpaceAlert    setenv PATH "/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/bin:/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin"    /Developer/Library/PrivateFrameworks/DevToolsCore.framework/Resources/pbxcp -exclude .DS_Store -exclude CVS -exclude .svn -resolve-src-symlinks /Users/jacob/Documents/iPhoneApps/SpaceAlert/second_phase_ends.mp3 /Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app0#
-
-CCpResource build/Debug-iphonesimulator/SpaceAlert.app/second_phase_ends_in_1_minute.mp3 second_phase_ends_in_1_minute.mp3
-s313295671.602804
-e313295671.649456
-r1
-xCpResource
-xbuild/Debug-iphonesimulator/SpaceAlert.app/second_phase_ends_in_1_minute.mp3
-xsecond_phase_ends_in_1_minute.mp3
-lSLF07#2@38"Copy second_phase_ends_in_1_minute.mp3313295671#313295671#0(0"0(0#0#78"/Users/jacob/Documents/iPhoneApps/SpaceAlert/second_phase_ends_in_1_minute.mp38604361952#498"    cd /Users/jacob/Documents/iPhoneApps/SpaceAlert    setenv PATH "/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/bin:/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin"    /Developer/Library/PrivateFrameworks/DevToolsCore.framework/Resources/pbxcp -exclude .DS_Store -exclude CVS -exclude .svn -resolve-src-symlinks /Users/jacob/Documents/iPhoneApps/SpaceAlert/second_phase_ends_in_1_minute.mp3 /Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app0#
-
-CCpResource build/Debug-iphonesimulator/SpaceAlert.app/second_phase_ends_in_20_seconds.mp3 second_phase_ends_in_20_seconds.mp3
-s313295671.602211
-e313295671.649276
-r1
-xCpResource
-xbuild/Debug-iphonesimulator/SpaceAlert.app/second_phase_ends_in_20_seconds.mp3
-xsecond_phase_ends_in_20_seconds.mp3
-lSLF07#2@40"Copy second_phase_ends_in_20_seconds.mp3313295671#313295671#0(0"0(0#0#80"/Users/jacob/Documents/iPhoneApps/SpaceAlert/second_phase_ends_in_20_seconds.mp38613626688#500"    cd /Users/jacob/Documents/iPhoneApps/SpaceAlert    setenv PATH "/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/bin:/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin"    /Developer/Library/PrivateFrameworks/DevToolsCore.framework/Resources/pbxcp -exclude .DS_Store -exclude CVS -exclude .svn -resolve-src-symlinks /Users/jacob/Documents/iPhoneApps/SpaceAlert/second_phase_ends_in_20_seconds.mp3 /Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app0#
-
-CCpResource build/Debug-iphonesimulator/SpaceAlert.app/serious_internal_threat.mp3 serious_internal_threat.mp3
-s313295671.601527
-e313295671.649085
-r1
-xCpResource
-xbuild/Debug-iphonesimulator/SpaceAlert.app/serious_internal_threat.mp3
-xserious_internal_threat.mp3
-lSLF07#2@32"Copy serious_internal_threat.mp3313295671#313295671#0(0"0(0#0#72"/Users/jacob/Documents/iPhoneApps/SpaceAlert/serious_internal_threat.mp38617876768#492"    cd /Users/jacob/Documents/iPhoneApps/SpaceAlert    setenv PATH "/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/bin:/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin"    /Developer/Library/PrivateFrameworks/DevToolsCore.framework/Resources/pbxcp -exclude .DS_Store -exclude CVS -exclude .svn -resolve-src-symlinks /Users/jacob/Documents/iPhoneApps/SpaceAlert/serious_internal_threat.mp3 /Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app0#
-
-CCpResource build/Debug-iphonesimulator/SpaceAlert.app/serious_threat.mp3 serious_threat.mp3
-s313295671.618390
-e313295671.646243
-r1
-xCpResource
-xbuild/Debug-iphonesimulator/SpaceAlert.app/serious_threat.mp3
-xserious_threat.mp3
-lSLF07#2@23"Copy serious_threat.mp3313295671#313295671#0(0"0(0#0#63"/Users/jacob/Documents/iPhoneApps/SpaceAlert/serious_threat.mp38615668800#483"    cd /Users/jacob/Documents/iPhoneApps/SpaceAlert    setenv PATH "/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/bin:/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin"    /Developer/Library/PrivateFrameworks/DevToolsCore.framework/Resources/pbxcp -exclude .DS_Store -exclude CVS -exclude .svn -resolve-src-symlinks /Users/jacob/Documents/iPhoneApps/SpaceAlert/serious_threat.mp3 /Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app0#
-
-CCpResource build/Debug-iphonesimulator/SpaceAlert.app/third_phase_begins.mp3 third_phase_begins.mp3
-s313295671.537444
-e313295671.600583
-r1
-xCpResource
-xbuild/Debug-iphonesimulator/SpaceAlert.app/third_phase_begins.mp3
-xthird_phase_begins.mp3
-lSLF07#2@27"Copy third_phase_begins.mp3313295671#313295671#0(0"0(0#0#67"/Users/jacob/Documents/iPhoneApps/SpaceAlert/third_phase_begins.mp38624757248#487"    cd /Users/jacob/Documents/iPhoneApps/SpaceAlert    setenv PATH "/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/bin:/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin"    /Developer/Library/PrivateFrameworks/DevToolsCore.framework/Resources/pbxcp -exclude .DS_Store -exclude CVS -exclude .svn -resolve-src-symlinks /Users/jacob/Documents/iPhoneApps/SpaceAlert/third_phase_begins.mp3 /Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app0#
-
-CCpResource build/Debug-iphonesimulator/SpaceAlert.app/threat.mp3 threat.mp3
-s313295671.668193
-e313295671.683693
-r1
-xCpResource
-xbuild/Debug-iphonesimulator/SpaceAlert.app/threat.mp3
-xthreat.mp3
-lSLF07#2@15"Copy threat.mp3313295671#313295671#0(0"0(0#0#55"/Users/jacob/Documents/iPhoneApps/SpaceAlert/threat.mp38628423840#475"    cd /Users/jacob/Documents/iPhoneApps/SpaceAlert    setenv PATH "/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/bin:/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin"    /Developer/Library/PrivateFrameworks/DevToolsCore.framework/Resources/pbxcp -exclude .DS_Store -exclude CVS -exclude .svn -resolve-src-symlinks /Users/jacob/Documents/iPhoneApps/SpaceAlert/threat.mp3 /Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app0#
-
-CCpResource build/Debug-iphonesimulator/SpaceAlert.app/time_t_plus_1.mp3 time_t_plus_1.mp3
-s313295671.649732
-e313295671.657861
-r1
-xCpResource
-xbuild/Debug-iphonesimulator/SpaceAlert.app/time_t_plus_1.mp3
-xtime_t_plus_1.mp3
-lSLF07#2@22"Copy time_t_plus_1.mp3313295671#313295671#0(0"0(0#0#62"/Users/jacob/Documents/iPhoneApps/SpaceAlert/time_t_plus_1.mp38623907744#482"    cd /Users/jacob/Documents/iPhoneApps/SpaceAlert    setenv PATH "/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/bin:/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin"    /Developer/Library/PrivateFrameworks/DevToolsCore.framework/Resources/pbxcp -exclude .DS_Store -exclude CVS -exclude .svn -resolve-src-symlinks /Users/jacob/Documents/iPhoneApps/SpaceAlert/time_t_plus_1.mp3 /Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app0#
-
-CCpResource build/Debug-iphonesimulator/SpaceAlert.app/time_t_plus_2.mp3 time_t_plus_2.mp3
-s313295671.650525
-e313295671.658174
-r1
-xCpResource
-xbuild/Debug-iphonesimulator/SpaceAlert.app/time_t_plus_2.mp3
-xtime_t_plus_2.mp3
-lSLF07#2@22"Copy time_t_plus_2.mp3313295671#313295671#0(0"0(0#0#62"/Users/jacob/Documents/iPhoneApps/SpaceAlert/time_t_plus_2.mp38622085856#482"    cd /Users/jacob/Documents/iPhoneApps/SpaceAlert    setenv PATH "/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/bin:/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin"    /Developer/Library/PrivateFrameworks/DevToolsCore.framework/Resources/pbxcp -exclude .DS_Store -exclude CVS -exclude .svn -resolve-src-symlinks /Users/jacob/Documents/iPhoneApps/SpaceAlert/time_t_plus_2.mp3 /Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app0#
-
-CCpResource build/Debug-iphonesimulator/SpaceAlert.app/time_t_plus_3.mp3 time_t_plus_3.mp3
-s313295671.647914
-e313295671.658017
-r1
-xCpResource
-xbuild/Debug-iphonesimulator/SpaceAlert.app/time_t_plus_3.mp3
-xtime_t_plus_3.mp3
-lSLF07#2@22"Copy time_t_plus_3.mp3313295671#313295671#0(0"0(0#0#62"/Users/jacob/Documents/iPhoneApps/SpaceAlert/time_t_plus_3.mp38625033248#482"    cd /Users/jacob/Documents/iPhoneApps/SpaceAlert    setenv PATH "/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/bin:/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin"    /Developer/Library/PrivateFrameworks/DevToolsCore.framework/Resources/pbxcp -exclude .DS_Store -exclude CVS -exclude .svn -resolve-src-symlinks /Users/jacob/Documents/iPhoneApps/SpaceAlert/time_t_plus_3.mp3 /Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app0#
-
-CCpResource build/Debug-iphonesimulator/SpaceAlert.app/time_t_plus_4.mp3 time_t_plus_4.mp3
-s313295671.647310
-e313295671.653387
-r1
-xCpResource
-xbuild/Debug-iphonesimulator/SpaceAlert.app/time_t_plus_4.mp3
-xtime_t_plus_4.mp3
-lSLF07#2@22"Copy time_t_plus_4.mp3313295671#313295671#0(0"0(0#0#62"/Users/jacob/Documents/iPhoneApps/SpaceAlert/time_t_plus_4.mp38626363872#482"    cd /Users/jacob/Documents/iPhoneApps/SpaceAlert    setenv PATH "/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/bin:/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin"    /Developer/Library/PrivateFrameworks/DevToolsCore.framework/Resources/pbxcp -exclude .DS_Store -exclude CVS -exclude .svn -resolve-src-symlinks /Users/jacob/Documents/iPhoneApps/SpaceAlert/time_t_plus_4.mp3 /Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app0#
-
-CCpResource build/Debug-iphonesimulator/SpaceAlert.app/time_t_plus_5.mp3 time_t_plus_5.mp3
-s313295671.646317
-e313295671.653553
-r1
-xCpResource
-xbuild/Debug-iphonesimulator/SpaceAlert.app/time_t_plus_5.mp3
-xtime_t_plus_5.mp3
-lSLF07#2@22"Copy time_t_plus_5.mp3313295671#313295671#0(0"0(0#0#62"/Users/jacob/Documents/iPhoneApps/SpaceAlert/time_t_plus_5.mp38607637216#482"    cd /Users/jacob/Documents/iPhoneApps/SpaceAlert    setenv PATH "/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/bin:/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin"    /Developer/Library/PrivateFrameworks/DevToolsCore.framework/Resources/pbxcp -exclude .DS_Store -exclude CVS -exclude .svn -resolve-src-symlinks /Users/jacob/Documents/iPhoneApps/SpaceAlert/time_t_plus_5.mp3 /Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app0#
-
-CCpResource build/Debug-iphonesimulator/SpaceAlert.app/time_t_plus_6.mp3 time_t_plus_6.mp3
-s313295671.601044
-e313295671.647027
-r1
-xCpResource
-xbuild/Debug-iphonesimulator/SpaceAlert.app/time_t_plus_6.mp3
-xtime_t_plus_6.mp3
-lSLF07#2@22"Copy time_t_plus_6.mp3313295671#313295671#0(0"0(0#0#62"/Users/jacob/Documents/iPhoneApps/SpaceAlert/time_t_plus_6.mp38618938016#482"    cd /Users/jacob/Documents/iPhoneApps/SpaceAlert    setenv PATH "/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/bin:/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin"    /Developer/Library/PrivateFrameworks/DevToolsCore.framework/Resources/pbxcp -exclude .DS_Store -exclude CVS -exclude .svn -resolve-src-symlinks /Users/jacob/Documents/iPhoneApps/SpaceAlert/time_t_plus_6.mp3 /Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app0#
-
-CCpResource build/Debug-iphonesimulator/SpaceAlert.app/time_t_plus_7.mp3 time_t_plus_7.mp3
-s313295671.617388
-e313295671.653890
-r1
-xCpResource
-xbuild/Debug-iphonesimulator/SpaceAlert.app/time_t_plus_7.mp3
-xtime_t_plus_7.mp3
-lSLF07#2@22"Copy time_t_plus_7.mp3313295671#313295671#0(0"0(0#0#62"/Users/jacob/Documents/iPhoneApps/SpaceAlert/time_t_plus_7.mp38622428864#482"    cd /Users/jacob/Documents/iPhoneApps/SpaceAlert    setenv PATH "/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/bin:/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin"    /Developer/Library/PrivateFrameworks/DevToolsCore.framework/Resources/pbxcp -exclude .DS_Store -exclude CVS -exclude .svn -resolve-src-symlinks /Users/jacob/Documents/iPhoneApps/SpaceAlert/time_t_plus_7.mp3 /Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app0#
-
-CCpResource build/Debug-iphonesimulator/SpaceAlert.app/time_t_plus_8.mp3 time_t_plus_8.mp3
-s313295671.599920
-e313295671.647217
-r1
-xCpResource
-xbuild/Debug-iphonesimulator/SpaceAlert.app/time_t_plus_8.mp3
-xtime_t_plus_8.mp3
-lSLF07#2@22"Copy time_t_plus_8.mp3313295671#313295671#0(0"0(0#0#62"/Users/jacob/Documents/iPhoneApps/SpaceAlert/time_t_plus_8.mp38620549216#482"    cd /Users/jacob/Documents/iPhoneApps/SpaceAlert    setenv PATH "/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/bin:/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin"    /Developer/Library/PrivateFrameworks/DevToolsCore.framework/Resources/pbxcp -exclude .DS_Store -exclude CVS -exclude .svn -resolve-src-symlinks /Users/jacob/Documents/iPhoneApps/SpaceAlert/time_t_plus_8.mp3 /Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app0#
-
-CCpResource build/Debug-iphonesimulator/SpaceAlert.app/unconfirmed_report.mp3 unconfirmed_report.mp3
-r0
-
-CCpResource build/Debug-iphonesimulator/SpaceAlert.app/white_noise.mp3 white_noise.mp3
-s313295671.533321
-e313295671.653204
-r1
-xCpResource
-xbuild/Debug-iphonesimulator/SpaceAlert.app/white_noise.mp3
-xwhite_noise.mp3
-lSLF07#2@20"Copy white_noise.mp3313295671#313295671#0(0"0(0#0#60"/Users/jacob/Documents/iPhoneApps/SpaceAlert/white_noise.mp38624913312#480"    cd /Users/jacob/Documents/iPhoneApps/SpaceAlert    setenv PATH "/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/bin:/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin"    /Developer/Library/PrivateFrameworks/DevToolsCore.framework/Resources/pbxcp -exclude .DS_Store -exclude CVS -exclude .svn -resolve-src-symlinks /Users/jacob/Documents/iPhoneApps/SpaceAlert/white_noise.mp3 /Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app0#
-
-CCpResource build/Debug-iphonesimulator/SpaceAlert.app/zone_blue.mp3 zone_blue.mp3
-s313295671.667717
-e313295671.683568
-r1
-xCpResource
-xbuild/Debug-iphonesimulator/SpaceAlert.app/zone_blue.mp3
-xzone_blue.mp3
-lSLF07#2@18"Copy zone_blue.mp3313295671#313295671#0(0"0(0#0#58"/Users/jacob/Documents/iPhoneApps/SpaceAlert/zone_blue.mp38628635744#478"    cd /Users/jacob/Documents/iPhoneApps/SpaceAlert    setenv PATH "/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/bin:/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin"    /Developer/Library/PrivateFrameworks/DevToolsCore.framework/Resources/pbxcp -exclude .DS_Store -exclude CVS -exclude .svn -resolve-src-symlinks /Users/jacob/Documents/iPhoneApps/SpaceAlert/zone_blue.mp3 /Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app0#
-
-CCpResource build/Debug-iphonesimulator/SpaceAlert.app/zone_red.mp3 zone_red.mp3
-s313295671.658400
-e313295671.667239
-r1
-xCpResource
-xbuild/Debug-iphonesimulator/SpaceAlert.app/zone_red.mp3
-xzone_red.mp3
-lSLF07#2@17"Copy zone_red.mp3313295671#313295671#0(0"0(0#0#57"/Users/jacob/Documents/iPhoneApps/SpaceAlert/zone_red.mp38625000352#477"    cd /Users/jacob/Documents/iPhoneApps/SpaceAlert    setenv PATH "/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/bin:/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin"    /Developer/Library/PrivateFrameworks/DevToolsCore.framework/Resources/pbxcp -exclude .DS_Store -exclude CVS -exclude .svn -resolve-src-symlinks /Users/jacob/Documents/iPhoneApps/SpaceAlert/zone_red.mp3 /Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app0#
-
-CCpResource build/Debug-iphonesimulator/SpaceAlert.app/zone_white.mp3 zone_white.mp3
-s313295671.659860
-e313295671.683409
-r1
-xCpResource
-xbuild/Debug-iphonesimulator/SpaceAlert.app/zone_white.mp3
-xzone_white.mp3
-lSLF07#2@19"Copy zone_white.mp3313295671#313295671#0(0"0(0#0#59"/Users/jacob/Documents/iPhoneApps/SpaceAlert/zone_white.mp38622424000#479"    cd /Users/jacob/Documents/iPhoneApps/SpaceAlert    setenv PATH "/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/bin:/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin"    /Developer/Library/PrivateFrameworks/DevToolsCore.framework/Resources/pbxcp -exclude .DS_Store -exclude CVS -exclude .svn -resolve-src-symlinks /Users/jacob/Documents/iPhoneApps/SpaceAlert/zone_white.mp3 /Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app0#
-
-CGenerateDSYMFile /Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app.dSYM /Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app/SpaceAlert
-s314682144.183515
-e314682144.215844
-r1
-xGenerateDSYMFile
-x/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app.dSYM
-x/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app/SpaceAlert
-lSLF07#2@118"GenerateDSYMFile build/Debug-iphonesimulator/SpaceAlert.app.dSYM build/Debug-iphonesimulator/SpaceAlert.app/SpaceAlert314682144#314682144#0(0"0(0#0#98"/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app/SpaceAlert8615914560#410"    cd /Users/jacob/Documents/iPhoneApps/SpaceAlert    setenv PATH "/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/bin:/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin"    /Developer/usr/bin/dsymutil /Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app/SpaceAlert -o /Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app.dSYM0#
-
-CLd /Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app/SpaceAlert normal i386
-s314682144.108717
-e314682144.183438
-r1
-xLd
-x/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app/SpaceAlert
-xnormal
-xi386
-lSLF07#2@103"Link /Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app/SpaceAlert314682144#314682144#0(0"0(0#0#0"8616724608#969"    cd /Users/jacob/Documents/iPhoneApps/SpaceAlert    setenv MACOSX_DEPLOYMENT_TARGET 10.6    setenv PATH "/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/bin:/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin"    /Developer/Platforms/iPhoneSimulator.platform/Developer/usr/bin/gcc-4.2 -arch i386 -isysroot /Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator4.1.sdk -L/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator -F/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator -filelist /Users/jacob/Documents/iPhoneApps/SpaceAlert/build/SpaceAlert.build/Debug-iphonesimulator/SpaceAlert.build/Objects-normal/i386/SpaceAlert.LinkFileList -mmacosx-version-min=10.6 -Xlinker -objc_abi_version -Xlinker 2 -framework Foundation -framework UIKit -framework CoreGraphics -framework AVFoundation -o /Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app/SpaceAlert0#
-
-CProcessInfoPlistFile /Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app/Info.plist SpaceAlert-Info.plist
-s314682142.044482
-e314682142.047184
-r1
-xProcessInfoPlistFile
-x/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app/Info.plist
-xSpaceAlert-Info.plist
-lSLF07#2@29"Process SpaceAlert-Info.plist314682142#314682142#0(0"0(0#0#66"/Users/jacob/Documents/iPhoneApps/SpaceAlert/SpaceAlert-Info.plist8615953824#506"    cd /Users/jacob/Documents/iPhoneApps/SpaceAlert    setenv PATH "/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/bin:/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin"    builtin-infoPlistUtility SpaceAlert-Info.plist -genpkginfo /Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app/PkgInfo -expandbuildsettings -format binary -platform iphonesimulator -o /Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app/Info.plist0#
-
-CProcessPCH /var/folders/cO/cOuZ75HLHnKB8BLdajuL5++++TI/-Caches-/com.apple.Xcode.501/SharedPrecompiledHeaders/SpaceAlert_Prefix-czobfreggqmxswcurpdhadflbrlq/SpaceAlert_Prefix.pch.gch SpaceAlert_Prefix.pch normal i386 objective-c com.apple.compilers.gcc.4_2
-s314682143.008338
-e314682143.948742
-r1
-xProcessPCH
-x/var/folders/cO/cOuZ75HLHnKB8BLdajuL5++++TI/-Caches-/com.apple.Xcode.501/SharedPrecompiledHeaders/SpaceAlert_Prefix-czobfreggqmxswcurpdhadflbrlq/SpaceAlert_Prefix.pch.gch
-xSpaceAlert_Prefix.pch
-xnormal
-xi386
-xobjective-c
-xcom.apple.compilers.gcc.4_2
-lSLF07#2@32"Precompile SpaceAlert_Prefix.pch314682143#314682143#0(0"0(0#0#66"/Users/jacob/Documents/iPhoneApps/SpaceAlert/SpaceAlert_Prefix.pch8616061120#1923"    cd /Users/jacob/Documents/iPhoneApps/SpaceAlert    setenv LANG en_US.US-ASCII    setenv PATH "/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/bin:/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin"    /Developer/Platforms/iPhoneSimulator.platform/Developer/usr/bin/gcc-4.2 -x objective-c-header -arch i386 -fmessage-length=0 -pipe -std=c99 -Wno-trigraphs -fpascal-strings -fasm-blocks -O0 -Wreturn-type -Wunused-variable -isysroot /Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator4.1.sdk -fexceptions -fvisibility=hidden -mmacosx-version-min=10.6 -gdwarf-2 -fobjc-abi-version=2 -fobjc-legacy-dispatch -D__IPHONE_OS_VERSION_MIN_REQUIRED=40100 -iquote /Users/jacob/Documents/iPhoneApps/SpaceAlert/build/SpaceAlert.build/Debug-iphonesimulator/SpaceAlert.build/SpaceAlert-generated-files.hmap -I/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/SpaceAlert.build/Debug-iphonesimulator/SpaceAlert.build/SpaceAlert-own-target-headers.hmap -I/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/SpaceAlert.build/Debug-iphonesimulator/SpaceAlert.build/SpaceAlert-all-target-headers.hmap -iquote /Users/jacob/Documents/iPhoneApps/SpaceAlert/build/SpaceAlert.build/Debug-iphonesimulator/SpaceAlert.build/SpaceAlert-project-headers.hmap -F/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator -I/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/include -I/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/SpaceAlert.build/Debug-iphonesimulator/SpaceAlert.build/DerivedSources/i386 -I/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/SpaceAlert.build/Debug-iphonesimulator/SpaceAlert.build/DerivedSources -c /Users/jacob/Documents/iPhoneApps/SpaceAlert/SpaceAlert_Prefix.pch -o /var/folders/cO/cOuZ75HLHnKB8BLdajuL5++++TI/-Caches-/com.apple.Xcode.501/SharedPrecompiledHeaders/SpaceAlert_Prefix-czobfreggqmxswcurpdhadflbrlq/SpaceAlert_Prefix.pch.gch0#
-
-CTouch /Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app
-s314682144.215910
-e314682144.218465
-r1
-xTouch
-x/Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app
-lSLF07#2@93"Touch /Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app314682144#314682144#0(0"0(0#0#0"8598770560#293"    cd /Users/jacob/Documents/iPhoneApps/SpaceAlert    setenv PATH "/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/bin:/Developer/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin"    /usr/bin/touch -c /Users/jacob/Documents/iPhoneApps/SpaceAlert/build/Debug-iphonesimulator/SpaceAlert.app0#
-
