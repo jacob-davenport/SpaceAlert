@@ -35,7 +35,8 @@ final class MissionPlayer {
     /// The newest event, shown separately.
     var currentEvent: MissionEvent? { log.last }
 
-    @ObservationIgnored private let timeline: MissionTimeline
+    /// Everything the mission plays, also what has not fired yet.
+    @ObservationIgnored let timeline: MissionTimeline
     @ObservationIgnored private let clock: any MissionClock
     @ObservationIgnored private let output: any MissionAudioOutput
     @ObservationIgnored private var tickTask: Task<Void, Never>?
@@ -146,7 +147,47 @@ final class MissionPlayer {
         alarmVolume = nil
     }
 
+    /// For debugging: jumps to `target` (clamped to 0...`end`).
+    ///
+    /// The running announcement stops. Events before `target` go to the log at once, sounds
+    /// before it are skipped. Events and sounds exactly at `target` fire as if reached normally,
+    /// so jumping to an event's time plays its announcement. A playing mission keeps playing, a
+    /// paused one stays paused, a finished one becomes paused. Does nothing before `start()`.
+    func seek(to target: Duration) {
+        guard status != .ready else { return }
+        let target = min(max(target, .zero), mission.phases.end)
+
+        if isSoundPlaying {
+            output.stop(.announcement)
+        }
+        isSoundPlaying = false
+        isSoundPaused = false
+        soundGeneration += 1
+
+        firedEventCount = timeline.eventCount(before: target)
+        log = Array(timeline.events[..<firedEventCount])
+        startedSoundCount = timeline.soundCount(before: target)
+        elapsedBeforeRun = target
+        time = Self.wholeSeconds(target)
+
+        switch status {
+        case .playing:
+            runningSince = clock.now
+            update()
+        case .finished:
+            // `finish()` already stopped the alarm; `resume()` starts the right one again.
+            runningSince = nil
+            status = .paused
+        case .paused, .ready:
+            runningSince = nil
+        }
+    }
+
     // MARK: Update
+
+    private static func wholeSeconds(_ time: Duration) -> Duration {
+        .seconds(time.components.seconds)
+    }
 
     /// Brings events, sounds, alarm and `time` up to the current mission time.
     func update() {
@@ -166,7 +207,7 @@ final class MissionPlayer {
             startedSoundCount = sounds
         }
 
-        let wholeSeconds = Duration.seconds(now.components.seconds)
+        let wholeSeconds = Self.wholeSeconds(now)
         if time != wholeSeconds {
             time = wholeSeconds
         }

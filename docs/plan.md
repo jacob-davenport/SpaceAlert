@@ -61,6 +61,7 @@ Bewusst anders als im Original:
 - Die Mission wird auf dem Setup-Bildschirm vorbereitet: „Start Mission“ zeigt dabei einen Fortschrittsindikator, der Missionsbildschirm öffnet sich erst mit fertiger Mission. Das Original wechselt sofort und zeigt „. . .“ und „preparing mission“; dieser Text entfällt.
 - Lassen sich die Sounds nicht laden, erscheint auf dem Setup-Bildschirm eine Meldung.
 - Russisch „синий сектор“ mit kyrillischem „с“; das Original hat dort ein lateinisches „c“.
+- Nur in Debug-Builds: Eine Schaltfläche oben rechts öffnet die ganze Zeitleiste mit allen Ereignissen und ihren Sounds. Ein Tipp auf ein Ereignis springt dorthin, ein Slider an jede Sekunde (`MissionPlayer.seek(to:)`). Die laufende Ansage bricht dabei ab, alles vor dem Ziel landet ohne Ton im Log.
 
 ## Offen
 

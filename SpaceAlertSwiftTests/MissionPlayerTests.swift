@@ -319,6 +319,80 @@ struct MissionPlayerTests {
         #expect(output.calls == [.stop(.announcement), .stop(.alarm)])
         #expect(player.status == .ready)
     }
+
+    // MARK: Seek (debug)
+
+    @Test func seekToAnEventPlaysItAndSkipsEverythingBefore() {
+        player.start()
+        output.removeAllCalls()
+
+        player.seek(to: .seconds(20))
+        #expect(output.announcementCalls == [
+            .stop(.announcement),
+            .play(.communicationsDown, .announcement, loops: false, volume: 1),
+        ])
+        #expect(player.log.map(\.kind) == [.firstPhaseBegins, .incomingData, .communicationsDown])
+        #expect(player.status == .playing)
+        #expect(player.missionTime == .seconds(20))
+
+        // The clock runs on from the new time.
+        advance(.seconds(2))
+        #expect(output.announcementCalls.last == .play(.whiteNoise, .announcement, loops: true, volume: 0.4))
+    }
+
+    @Test func seekBetweenEventsStartsNothing() {
+        player.start()
+        output.removeAllCalls()
+
+        player.seek(to: .seconds(25))
+        #expect(output.announcementCalls == [.stop(.announcement)])
+        #expect(player.log.count == 3)
+        #expect(player.clockText == "0:25")
+    }
+
+    @Test func seekBackShortensTheLog() {
+        player.start()
+        advance(.seconds(35))
+
+        player.seek(to: .seconds(10))
+        #expect(player.log.map(\.kind) == [.firstPhaseBegins, .incomingData])
+        #expect(player.currentEvent?.kind == .incomingData)
+    }
+
+    @Test func seekWhilePausedStaysPausedAndFiresOnResume() {
+        player.start()
+        player.pause()
+        output.removeAllCalls()
+
+        player.seek(to: .seconds(10))
+        #expect(player.status == .paused)
+        #expect(player.log.count == 1)
+        #expect(player.missionTime == .seconds(10))
+
+        player.resume()
+        #expect(player.log.last?.kind == .incomingData)
+        #expect(output.announcementCalls.last == .play(.incomingData, .announcement, loops: false, volume: 1))
+    }
+
+    @Test func seekAfterEndPausesAndResumeRestartsTheAlarm() {
+        player.start()
+        advance(.seconds(600))
+        #expect(player.status == .finished)
+        output.removeAllCalls()
+
+        player.seek(to: .seconds(400))
+        #expect(player.status == .paused)
+        player.resume()
+        #expect(player.status == .playing)
+        #expect(output.alarmCues == [BackgroundAlert.cue(at: .seconds(400), phases: PlayerTestMission.phases)])
+    }
+
+    @Test func seekBeforeStartDoesNothing() {
+        player.seek(to: .seconds(10))
+        #expect(player.status == .ready)
+        #expect(player.log.isEmpty)
+        #expect(output.calls.isEmpty)
+    }
 }
 
 /// Keeps every finish handler, so a test can call an old one late.

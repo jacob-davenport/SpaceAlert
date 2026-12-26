@@ -37,6 +37,16 @@ nonisolated struct MissionTimeline: Sendable {
         sounds.firstIndex { $0.start > time } ?? sounds.count
     }
 
+    /// The number of events strictly before `time`, so one exactly at `time` has not fired yet.
+    func eventCount(before time: Duration) -> Int {
+        events.firstIndex { $0.time >= time } ?? events.count
+    }
+
+    /// The number of sounds starting strictly before `time`.
+    func soundCount(before time: Duration) -> Int {
+        sounds.firstIndex { $0.start >= time } ?? sounds.count
+    }
+
     /// The sound started last by `time`. Each sound stops the one before, so this is the only one
     /// that can still be playing. Whether it has already ended depends on its length, which only
     /// the audio output knows.

@@ -10,6 +10,9 @@ import SwiftUI
 struct MissionView: View {
     let session: MissionSession
     @State private var isConfirmingAbort = false
+    #if DEBUG
+    @State private var isShowingTimeline = false
+    #endif
     @Environment(\.dismiss) private var dismiss
 
     private var player: MissionPlayer { session.player }
@@ -55,6 +58,21 @@ struct MissionView: View {
         }
         .padding()
         .frame(maxWidth: .infinity)
+        #if DEBUG
+        .overlay(alignment: .topTrailing) {
+            Button {
+                isShowingTimeline = true
+            } label: {
+                Label("Timeline", systemImage: "list.bullet.below.rectangle")
+                    .labelStyle(.iconOnly)
+            }
+            .buttonStyle(.bordered)
+            .padding()
+            .sheet(isPresented: $isShowingTimeline) {
+                MissionTimelineView(player: player, texts: session.texts)
+            }
+        }
+        #endif
     }
 
     private var isPaused: Bool {
