@@ -16,7 +16,7 @@ import os
 /// restarted after route changes.
 final class AVMissionAudioOutput: NSObject, MissionAudioOutput, AVAudioPlayerDelegate {
 
-    private static let logger = Logger(subsystem: "SpaceAlertSwift", category: "Audio")
+    private nonisolated static let logger = Logger(subsystem: "SpaceAlertSwift", category: "Audio")
 
     let voice: VoicePack
     private let bundle: Bundle
@@ -29,14 +29,13 @@ final class AVMissionAudioOutput: NSObject, MissionAudioOutput, AVAudioPlayerDel
     var systemPaused: (() -> Void)?
 
     /// Sets up the audio session with the playback category, so sound keeps playing when the
-    /// ring/silent switch is set to silent or the screen is locked.
+    /// ring/silent switch is set to silent or the screen is locked. `preload(for:)` activates it.
     init(voice: VoicePack, bundle: Bundle = .main) throws {
         self.voice = voice
         self.bundle = bundle
         super.init()
         let session = AVAudioSession.sharedInstance()
         try session.setCategory(.playback)
-        try session.setActive(true)
         // Selector-based observers are removed automatically when the output goes away.
         NotificationCenter.default.addObserver(self, selector: #selector(sessionWasInterrupted(_:)),
                                                name: AVAudioSession.interruptionNotification, object: session)
@@ -44,12 +43,25 @@ final class AVMissionAudioOutput: NSObject, MissionAudioOutput, AVAudioPlayerDel
                                                name: AVAudioSession.routeChangeNotification, object: session)
     }
 
-    /// Loads every sound of `mission` and all alarm sounds now, so starting them later is quick.
-    func preload(for mission: Mission) {
+    /// Activates the audio session and loads every sound of `mission` and all alarm sounds, so
+    /// starting them later is quick. Call before the mission starts. Both steps run off the main
+    /// thread, because activating the session (also implicitly through `prepareToPlay()`) can block.
+    func preload(for mission: Mission) async throws {
+        try await Self.activateSession()
+
         let cues = Set(mission.events.flatMap(\.sounds).map(\.cue))
             .union(SoundCue.phases.map { .redAlert(phase: $0) })
-        for cue in cues {
-            _ = player(for: cue)
+            .subtracting(players.keys)
+        let recordings: [(cue: SoundCue, url: URL)] = cues.compactMap { cue in
+            guard let url = url(for: cue) else { return nil }
+            return (cue, url)
+        }
+        let loaded = await Self.makePlayers(recordings.map(\.url))
+        for (recording, player) in zip(recordings, loaded) {
+            // `play` may have loaded the cue in the meantime; keep that player.
+            guard let player, players[recording.cue] == nil else { continue }
+            player.delegate = self
+            players[recording.cue] = player
         }
     }
 
@@ -88,12 +100,17 @@ final class AVMissionAudioOutput: NSObject, MissionAudioOutput, AVAudioPlayerDel
     func resume(_ channel: AudioChannel) {
         guard paused.remove(channel) != nil, let player = current[channel] else { return }
         // An interruption deactivates the session; resuming after it needs it active again.
-        do {
-            try AVAudioSession.sharedInstance().setActive(true)
-        } catch {
-            Self.logger.error("Cannot activate the audio session: \(error, privacy: .public)")
+        // Activating can block, so it runs off the main thread and the sound starts afterwards.
+        Task {
+            do {
+                try await Self.activateSession()
+            } catch {
+                Self.logger.error("Cannot activate the audio session: \(error, privacy: .public)")
+            }
+            // Skip if the channel was paused, stopped or given another sound in the meantime.
+            guard current[channel] === player, !paused.contains(channel) else { return }
+            player.play()
         }
-        player.play()
     }
 
     func setVolume(_ volume: Double, on channel: AudioChannel) {
@@ -143,23 +160,44 @@ final class AVMissionAudioOutput: NSObject, MissionAudioOutput, AVAudioPlayerDel
 
     // MARK: Players
 
+    /// Returns the player for `cue`, loading it on the main thread if `preload(for:)` has not.
     private func player(for cue: SoundCue) -> AVAudioPlayer? {
         if let player = players[cue] {
             return player
         }
+        guard let url = url(for: cue), let player = Self.makePlayer(url) else { return nil }
+        player.delegate = self
+        players[cue] = player
+        return player
+    }
+
+    private func url(for cue: SoundCue) -> URL? {
         guard let url = voice.url(for: cue, in: bundle) else {
             Self.logger.error("No recording of \(cue.fileName, privacy: .public) in \(self.voice.directoryName, privacy: .public)")
             return nil
         }
+        return url
+    }
+
+    private nonisolated static func makePlayer(_ url: URL) -> AVAudioPlayer? {
         do {
             let player = try AVAudioPlayer(contentsOf: url)
-            player.delegate = self
             player.prepareToPlay()
-            players[cue] = player
             return player
         } catch {
-            Self.logger.error("Cannot load \(url.lastPathComponent, privacy: .public): \(error, privacy: .public)")
+            logger.error("Cannot load \(url.lastPathComponent, privacy: .public): \(error, privacy: .public)")
             return nil
         }
+    }
+
+    /// Loads one player per URL off the main thread, `nil` where loading failed.
+    @concurrent
+    private nonisolated static func makePlayers(_ urls: [URL]) async -> sending [AVAudioPlayer?] {
+        urls.map(makePlayer)
+    }
+
+    @concurrent
+    private nonisolated static func activateSession() async throws {
+        try AVAudioSession.sharedInstance().setActive(true)
     }
 }
