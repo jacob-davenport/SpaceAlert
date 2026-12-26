@@ -8,6 +8,8 @@ import SwiftUI
 /// Mission type, the five mission settings, the voice, and the button that starts the mission.
 struct SetupView: View {
     @Bindable var setup: MissionSetup
+    /// True while the mission is being prepared; the Start button shows progress and is disabled.
+    var isPreparing = false
     var startMission: () -> Void
 
     var body: some View {
@@ -64,11 +66,17 @@ struct SetupView: View {
         .navigationTitle("Prepare mission")
         .safeAreaInset(edge: .bottom) {
             Button(action: startMission) {
-                Text("Start Mission")
-                    .frame(maxWidth: .infinity)
+                HStack(spacing: 8) {
+                    if isPreparing {
+                        ProgressView()
+                    }
+                    Text(isPreparing ? "Preparing Mission…" : "Start Mission")
+                }
+                .frame(maxWidth: .infinity)
             }
             .buttonStyle(.borderedProminent)
             .controlSize(.large)
+            .disabled(isPreparing)
             .padding()
         }
     }

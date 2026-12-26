@@ -18,7 +18,7 @@ struct AboutView: View {
                 Text("The Space Alert board game and The New Frontier expansion are designed by Vlaada Chvátil and published by Czech Games.")
                 Link("Space Alert", destination: Links.spaceAlert)
                 Link("The New Frontier", destination: Links.newFrontier)
-                Link("More About This App", destination: Links.app)
+                Link("About This App", destination: Links.app)
             }
 
             Section {

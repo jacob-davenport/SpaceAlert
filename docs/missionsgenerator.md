@@ -353,6 +353,20 @@ Empfehlung: `first_phase_ends` bei `p2 − Dauer(first_phase_ends)` starten, `se
 
 Die Ansage „endet in 20 Sekunden“ bleibt frei: Sie dauert höchstens 4,83 s und endet damit spätestens bei `p − 18`, der längste Countdown beginnt bei `p − 11,42`.
 
+### Würfe ohne Raster
+
+Alle Würfe liegen im Raster von 0,01 s, weil das Original in Hundertstelsekunden rechnet. Hörbar ist das nicht. Es kostet aber Code: Die Platzsuche zählt Startzeiten auf dem Raster und braucht dafür exakte Ganzzahl-Arithmetik auf `Duration` (`floorSteps`, `ceilSteps`), weil `Duration / Duration` nur einen `Double` liefert. Jedes feste Raster bräuchte diese Rechnung, egal wie fein.
+
+Vorschlag: Das Raster ganz weglassen. `r(x)` liefert dann eine beliebige Dauer von 0 bis unter `x`. Die Platzsuche bildet die freien Startbereiche als `Duration`-Intervalle, addiert ihre Längen und wählt darin einen Punkt gleichverteilt. Nachteil: Würfe laufen über `Double`, Tests können keine exakten Werte wie 35,99 s mehr erwarten, sondern nur Bereiche. Der Gewinn ist bescheiden, deshalb niedrige Priorität.
+
+Der Zuschlag von 0,1 s nach jedem Sound bleibt. Er ist die einzige Pause zwischen den Sounds einer Ansage und eine Reserve dafür, dass der Player jeden Sound beim Start des nächsten stoppt: Ohne ihn könnte das Ende eines Sounds durch Messungenauigkeit oder Audio-Latenz abgeschnitten werden.
+
+Testfälle:
+
+- [ ] Ein Fenster mit genau einem freien Bereich liefert immer eine Startzeit in diesem Bereich
+- [ ] Über viele Seeds verteilen sich die Startzeiten auf zwei gleich lange freie Bereiche etwa je zur Hälfte
+- [ ] Ohne freien Bereich: „kein Platz“, ohne zu würfeln
+
 ### Ergebnis in der Nachbildung
 
 Mit allen Korrekturen, den Zeitfenstern und den längeren Funkausfällen gab es keine Überschneidungen, keine Ereignisse nach Missionsende und keine Verstöße gegen die Zeitfenster. Geprüft wurden 33.600 Missionen über alle Längen und Schwierigkeiten mit den deutschen Sounds von Claudia.

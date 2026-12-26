@@ -9,6 +9,7 @@ Stand der Migration und offene Schritte. Erledigte Schritte bleiben als Überbli
 - Missionsplayer: Uhr, Zeitplan, Audioausgabe
 - Setup-Bildschirm (`SetupViewController`), siehe unten
 - About (`AboutViewController`), siehe unten
+- Missionsbildschirm (`RunningViewController` ohne Auswertung), siehe unten
 
 ## Setup-Bildschirm
 
@@ -42,10 +43,28 @@ Bewusst anders als im Original:
 - Hörproben spielen auch bei stummgeschaltetem Telefon, wie die Mission. Schließen des Sheets beendet die Hörprobe.
 - About pausiert keine laufende Mission mehr, weil About während der Mission nicht erreichbar ist.
 
+## Missionsbildschirm
+
+Übernommen wie im Original:
+
+- Die Mission startet direkt nach dem Erzeugen, ohne weiteren Tipp.
+- Uhr in `m:ss`, aktuelles Ereignis in einer Zeile, darunter das Log mit `m:ss` vor jedem Eintrag, neuester unten.
+- Ereignistexte in der Sprache der Stimme, nicht des Geräts: Französisch, Deutsch, Spanisch, Italienisch, Tschechisch, Russisch, alle anderen Stimmen Englisch (auch Schwedisch). Die Tabellen und der Aufbau der Bedrohungstexte („T+3 Threat zone red“) stammen aus dem Original.
+- Pause hält Uhr und Sounds an, „Paused“ wird angezeigt. Der Bildschirm bleibt an, solange die Mission läuft.
+
+Bewusst anders als im Original:
+
+- Bildschirmfüllend statt als Tab. Abbrechen und Pause/Fortsetzen sind Schaltflächen unten statt Tabs.
+- Abbrechen fragt nach. Im Original bricht ein Tipp auf den Setup-Tab sofort ab.
+- Nach „Operation has ended“ bleibt der Bildschirm mit dem ganzen Log stehen, „Close“ führt zum Setup zurück. Das Original startet nach 10 Sekunden die Auswertung und zeigt ab Phase 3 eine Hyperspace-Schaltfläche; beides gehört zur Auswertung (siehe unten).
+- Das Log füllt sich von oben. Das Original füllt 100 leere Zeilen vor, damit die ersten Einträge unten stehen.
+- Die Mission wird auf dem Setup-Bildschirm vorbereitet: „Start Mission“ zeigt dabei einen Fortschrittsindikator, der Missionsbildschirm öffnet sich erst mit fertiger Mission. Das Original wechselt sofort und zeigt „. . .“ und „preparing mission“; dieser Text entfällt.
+- Lassen sich die Sounds nicht laden, erscheint auf dem Setup-Bildschirm eine Meldung.
+- Russisch „синий сектор“ mit kyrillischem „с“; das Original hat dort ein lateinisches „c“.
+
 ## Offen
 
-1. **Missionsbildschirm** (`RunningViewController`): kein eigener Tab mehr, sondern bildschirmfüllend nach dem Start. Timer, aktuelles Ereignis, Log, Pause, Fortsetzen, Abbrechen.
-2. **Schwedische Stimme**: die nummerierten Aufnahmen `01.mp3` bis `32.mp3` den Cues zuordnen (TODO in `VoicePack.swift`).
+1. **Schwedische Stimme**: die nummerierten Aufnahmen `01.mp3` bis `32.mp3` den Cues zuordnen (TODO in `VoicePack.swift`).
 
 ## Offene Entscheidung: Auswertung nach der Mission
 
