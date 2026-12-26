@@ -1,0 +1,17 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="1024" height="1024" fill="url(#paint0_linear_62_46)"/>
+<ellipse cx="512" cy="408" rx="421" ry="312" fill="url(#paint1_radial_62_46)"/>
+<defs>
+<linearGradient id="paint0_linear_62_46" x1="512" y1="0" x2="512" y2="1024" gradientUnits="userSpaceOnUse">
+<stop stop-color="#15223D"/>
+<stop offset="0.48" stop-color="#0B1428"/>
+<stop offset="1" stop-color="#040710"/>
+</linearGradient>
+<radialGradient id="paint1_radial_62_46" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(512 408) scale(421 312)">
+<stop stop-color="#456AB7" stop-opacity="0.215"/>
+<stop offset="0.37" stop-color="#456AB7" stop-opacity="0.14"/>
+<stop offset="0.69" stop-color="#456AB7" stop-opacity="0.042"/>
+<stop offset="1" stop-color="#456AB7" stop-opacity="0"/>
+</radialGradient>
+</defs>
+</svg>
