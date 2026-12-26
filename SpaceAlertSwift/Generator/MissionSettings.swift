@@ -50,7 +50,8 @@ nonisolated struct MissionSettings: Hashable, Sendable {
 }
 
 /// Preset mission types. The case order is the display order.
-nonisolated enum MissionPreset: CaseIterable, Sendable {
+/// The raw value is the key for storing the selection.
+nonisolated enum MissionPreset: String, CaseIterable, Sendable {
     case standard4Players
     case standard5Players
     case advanced4Players

@@ -1,5 +1,6 @@
 # Dokumentation
 
+- [Migrationsplan](plan.md)
 - [Missionsgenerator: Spezifikation und Testfälle](missionsgenerator.md)
 - [Vergleich der Missionslogik: iOS und Android](vergleich-android.md)
 

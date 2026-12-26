@@ -1,0 +1,41 @@
+# Migrationsplan
+
+Stand der Migration und offene Schritte. Erledigte Schritte bleiben als Überblick stehen.
+
+## Erledigt
+
+- Missionsgenerator mit allen Regeln aus der [Spezifikation](missionsgenerator.md)
+- Sound-Längen je Stimme aus den echten Aufnahmen
+- Missionsplayer: Uhr, Zeitplan, Audioausgabe
+
+- Setup-Bildschirm (`SetupViewController`), siehe unten
+
+## Setup-Bildschirm
+
+Übernommen wie im Original:
+
+- Ein Missionstyp setzt alle fünf Werte, „Custom Mission“ ändert nichts.
+- Jede Änderung eines einzelnen Werts schaltet auf „Custom Mission“, auch wenn die Werte danach einem Missionstyp entsprechen.
+- In kurzen Missionen (bis 8 Minuten) ist die Bedrohungsstufe höchstens 4. Wird die Mission verkürzt, sinkt sie auf 4 und steigt beim Verlängern nicht wieder.
+- Standard beim ersten Start: Standard Mission, 5 Players, Stimme English – Simone.
+
+Bewusst anders als im Original:
+
+- Kein Schwierigkeitsbonus. Das Original zeigt ihn nur an, er wirkt nicht auf die Mission.
+- Einstellungen, Missionstyp und Stimme werden gespeichert und beim nächsten Start wiederhergestellt. Das Original setzt sie bei jedem Start zurück.
+- Native Bedienelemente: Stepper für Länge, Bedrohungsstufe, Daten und Transfers, ein Slider für den Funkausfall. Die möglichen Werte sind dieselben wie im Original.
+- Missionstyp und Stimme werden in einer eigenen Liste gewählt. „Custom Mission“ steht dort für sich ganz oben, im Original zwischen „Lone Wolf“ und „Training Mission“.
+- Die Bedrohungsstufe zeigt das aktuelle Maximum mit an, z. B. „8/16“ oder in kurzen Missionen „3/4“.
+- Kein Tab für die Mission. Setup ist der einzige Bildschirm, About öffnet sich als Sheet, die Mission bildschirmfüllend.
+
+## Offen
+
+1. **Missionsbildschirm** (`RunningViewController`): kein eigener Tab mehr, sondern bildschirmfüllend nach dem Start. Timer, aktuelles Ereignis, Log, Pause, Fortsetzen, Abbrechen.
+2. **About** (`AboutViewController`): Hörprobe und Kauflink.
+3. **Schwedische Stimme**: die nummerierten Aufnahmen `01.mp3` bis `32.mp3` den Cues zuordnen (TODO in `VoicePack.swift`).
+
+## Offene Entscheidung: Auswertung nach der Mission
+
+Das Original führt nach der Mission Schritt für Schritt durch die Auswertung (`walkThrough`, `nextStep`, `showMultiButton`, `hyperspaceButton`). Bisher ist davon nur die Stimmenwahl (`VoicePack.walkthroughVoice`) übernommen.
+
+Noch nicht entschieden, ob die Auswertung nachgebaut wird. Sie kann auch ganz entfallen. Falls sie nachgebaut wird, zuerst die Logik spezifizieren wie beim Missionsgenerator.
