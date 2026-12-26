@@ -25,12 +25,8 @@ struct RootView: View {
             }
         }
         .sheet(isPresented: $isShowingAbout) {
-            // Placeholder until the About screen is migrated.
             NavigationStack {
-                Text("About")
-                    .toolbar {
-                        Button("Done") { isShowingAbout = false }
-                    }
+                AboutView(voice: setup.voice)
             }
         }
         .fullScreenCover(isPresented: $isMissionRunning) {

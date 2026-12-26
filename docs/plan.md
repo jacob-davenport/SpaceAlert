@@ -7,8 +7,8 @@ Stand der Migration und offene Schritte. Erledigte Schritte bleiben als Überbli
 - Missionsgenerator mit allen Regeln aus der [Spezifikation](missionsgenerator.md)
 - Sound-Längen je Stimme aus den echten Aufnahmen
 - Missionsplayer: Uhr, Zeitplan, Audioausgabe
-
 - Setup-Bildschirm (`SetupViewController`), siehe unten
+- About (`AboutViewController`), siehe unten
 
 ## Setup-Bildschirm
 
@@ -28,11 +28,24 @@ Bewusst anders als im Original:
 - Die Bedrohungsstufe zeigt das aktuelle Maximum mit an, z. B. „8/16“ oder in kurzen Missionen „3/4“.
 - Kein Tab für die Mission. Setup ist der einzige Bildschirm, About öffnet sich als Sheet, die Mission bildschirmfüllend.
 
+## About
+
+Übernommen wie im Original:
+
+- Hinweis auf Autor und Verlag, Links zu Space Alert, The New Frontier und der Seite der App.
+- Fünf Hörproben in der gewählten Stimme mit denselben Folgen von Ansagen. Beim Rauschen fehlen wie im Original die ersten 14 Sekunden.
+- Eine neue Hörprobe beendet die laufende.
+
+Bewusst anders als im Original:
+
+- Links über `https` statt `http`.
+- Hörproben spielen auch bei stummgeschaltetem Telefon, wie die Mission. Schließen des Sheets beendet die Hörprobe.
+- About pausiert keine laufende Mission mehr, weil About während der Mission nicht erreichbar ist.
+
 ## Offen
 
 1. **Missionsbildschirm** (`RunningViewController`): kein eigener Tab mehr, sondern bildschirmfüllend nach dem Start. Timer, aktuelles Ereignis, Log, Pause, Fortsetzen, Abbrechen.
-2. **About** (`AboutViewController`): Hörprobe und Kauflink.
-3. **Schwedische Stimme**: die nummerierten Aufnahmen `01.mp3` bis `32.mp3` den Cues zuordnen (TODO in `VoicePack.swift`).
+2. **Schwedische Stimme**: die nummerierten Aufnahmen `01.mp3` bis `32.mp3` den Cues zuordnen (TODO in `VoicePack.swift`).
 
 ## Offene Entscheidung: Auswertung nach der Mission
 
