@@ -19,6 +19,7 @@ Die App erzeugt Missionen für das Brettspiel Space Alert und spielt sie als Ans
 
 - `docs/mission-generator.md`: Regeln und Testfälle des Missionsgenerators
 - `docs/android-comparison.md`: Vergleich mit der Android-App
+- `docs/plan.md`: Migrationsplan, bewusste Abweichungen und offene Punkte
 - `docs/README.md`: Übersicht und Links zu Regelheft und Szenariokarten
 
 Lies `docs/mission-generator.md`, bevor du am Missionsgenerator arbeitest. Referenz für die Logik ist der Objective-C-Code, die Spezifikation beschreibt ihn. Passen beide nicht zusammen, sag es, statt still einer Seite zu folgen.
@@ -35,6 +36,6 @@ Lies `docs/mission-generator.md`, bevor du am Missionsgenerator arbeitest. Refer
 
 ## Grenzen
 
-- `CLAUDE.md` und `docs/` gehören nur in den Fork `vallivh/SpaceAlertMissionGenerator`, nicht in das Original `jacob-davenport/SpaceAlert`. Pull Requests an das Original ohne diese Dateien stellen.
+- `CLAUDE.md` gehört nur in den Fork `vallivh/SpaceAlertMissionGenerator`, nicht in das Original `jacob-davenport/SpaceAlert`. Pull Requests an das Original ohne diese Datei stellen. `docs/` darf mit in den Pull Request und ist deshalb auf Englisch.
 - Keinen Code aus der Android-App (`nibuen/SpaceAlertMissionGenerator`) oder aus `JSpaceAlertMissionGenerator` übernehmen oder übersetzen. Beide stehen unter GPL-3.0, dieses Repo unter MIT.
 - Regelheft und Szenariokarten nicht ins Repo legen. Sie sind Material des Verlags. Links stehen in `docs/README.md`.
