@@ -10,9 +10,9 @@
 nonisolated enum BackgroundAlert {
 
     /// Volume at the start of the mission.
-    static let startVolume = 0.2
+    static let startVolume = 0.5
     /// Added over the mission, so the volume nears 0.9 at `end`.
-    static let volumeRise = 0.7
+    static let volumeRise = 0.4
     /// Share of the normal volume while another sound plays. Chosen by ear.
     static let duckFactor = 0.3
 
@@ -22,7 +22,7 @@ nonisolated enum BackgroundAlert {
         .redAlert(phase: time < phases.secondPhase ? 1 : time < phases.thirdPhase ? 2 : 3)
     }
 
-    /// `0.2 + 0.7 × time / end`, times `duckFactor` while another sound plays.
+    /// `0.5 + 0.4 × time / end`, times `duckFactor` while another sound plays.
     static func volume(at time: Duration, end: Duration, isDucked: Bool) -> Double {
         let volume = startVolume + volumeRise * (time / end)
         return isDucked ? volume * duckFactor : volume

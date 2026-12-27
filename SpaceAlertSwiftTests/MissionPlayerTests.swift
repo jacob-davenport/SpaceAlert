@@ -243,30 +243,30 @@ struct MissionPlayerTests {
     @Test func alarmVolumeFollowsTheFormula() {
         player.start()
         output.finish(.announcement)
-        #expect(isClose(output.alarmVolume, 0.2))
+        #expect(isClose(output.alarmVolume, 0.5))
 
         advance(.seconds(300))
         output.finish(.announcement)
-        #expect(isClose(output.alarmVolume, 0.2 + 0.7 * 300 / 600))
+        #expect(isClose(output.alarmVolume, 0.5 + 0.4 * 300 / 600))
 
         advance(.milliseconds(123_450))
-        #expect(isClose(output.alarmVolume, 0.2 + 0.7 * 423.45 / 600))
+        #expect(isClose(output.alarmVolume, 0.5 + 0.4 * 423.45 / 600))
     }
 
     @Test func alarmIsDuckedExactlyWhileAnotherSoundPlays() {
         player.start()
         // begin_first_phase plays.
-        #expect(isClose(output.alarmVolume, 0.2 * BackgroundAlert.duckFactor))
+        #expect(isClose(output.alarmVolume, 0.5 * BackgroundAlert.duckFactor))
 
         advance(.seconds(6))
         output.finish(.announcement)
-        #expect(isClose(output.alarmVolume, 0.2 + 0.7 * 6 / 600))
+        #expect(isClose(output.alarmVolume, 0.5 + 0.4 * 6 / 600))
 
         advance(.seconds(4))
         // incoming_data plays.
-        #expect(isClose(output.alarmVolume, (0.2 + 0.7 * 10 / 600) * BackgroundAlert.duckFactor))
+        #expect(isClose(output.alarmVolume, (0.5 + 0.4 * 10 / 600) * BackgroundAlert.duckFactor))
         output.finish(.announcement)
-        #expect(isClose(output.alarmVolume, 0.2 + 0.7 * 10 / 600))
+        #expect(isClose(output.alarmVolume, 0.5 + 0.4 * 10 / 600))
     }
 
     @Test func alarmIsDuckedUnderWhiteNoise() {
@@ -274,7 +274,7 @@ struct MissionPlayerTests {
         // White noise starts at 22 s and loops, so it never ends by itself.
         advance(.seconds(22))
         advance(.seconds(5))
-        #expect(isClose(output.alarmVolume, (0.2 + 0.7 * 27 / 600) * BackgroundAlert.duckFactor))
+        #expect(isClose(output.alarmVolume, (0.5 + 0.4 * 27 / 600) * BackgroundAlert.duckFactor))
     }
 
     @Test func lateFinishOfAReplacedSoundIsIgnored() {
@@ -287,7 +287,7 @@ struct MissionPlayerTests {
         player.update()
         // begin_first_phase reports its end after incoming_data has started.
         finishBeginFirstPhase?()
-        #expect(isClose(recorder.alarmVolume, (0.2 + 0.7 * 10 / 600) * BackgroundAlert.duckFactor))
+        #expect(isClose(recorder.alarmVolume, (0.5 + 0.4 * 10 / 600) * BackgroundAlert.duckFactor))
     }
 
     // MARK: Abort

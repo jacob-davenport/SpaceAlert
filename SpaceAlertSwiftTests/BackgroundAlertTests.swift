@@ -24,7 +24,7 @@ struct BackgroundAlertTests {
         #expect(BackgroundAlert.cue(at: .seconds(400), phases: short) == .redAlert(phase: 3))
     }
 
-    @Test(arguments: [(0, 0.2), (300, 0.55), (600, 0.9)])
+    @Test(arguments: [(0, 0.5), (300, 0.7), (600, 0.9)])
     func volumeRisesOverTheMission(seconds: Int, volume: Double) {
         let actual = BackgroundAlert.volume(at: .seconds(seconds), end: .seconds(600), isDucked: false)
         #expect(abs(actual - volume) < 1e-9)
