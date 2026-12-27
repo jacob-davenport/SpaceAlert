@@ -6,7 +6,7 @@
 @testable import SpaceAlertSwift
 
 enum TestMissions {
-    /// Settings for the many-seeds tests: all presets, the extremes from docs/missionsgenerator.md,
+    /// Settings for the many-seeds tests: all presets, the extremes from docs/mission-generator.md,
     /// and the threat level boundary 4/5 in a long mission.
     static let manySeeds: [MissionSettings] = MissionPreset.allCases.map(\.settings) + [
         MissionSettings(missionLength: 7, threatLevel: 16, incomingData: 5, dataTransfer: 10, communicationsDown: 100),
@@ -18,7 +18,7 @@ enum TestMissions {
     /// Seeds per settings in the many-seeds tests.
     static let seeds: Range<UInt64> = 0..<500
 
-    /// Fixed sound lengths as suggested in docs/missionsgenerator.md.
+    /// Fixed sound lengths as suggested in docs/mission-generator.md.
     static func soundDuration(_ cue: SoundCue) -> Duration {
         switch cue {
         case .dataTransfer: .milliseconds(10_210)

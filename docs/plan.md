@@ -1,74 +1,74 @@
-# Migrationsplan
+# Migration plan
 
-Stand der Migration und offene Schritte. Erledigte Schritte bleiben als Überblick stehen.
+State of the migration and open steps. Finished steps stay listed as an overview.
 
-## Erledigt
+## Done
 
-- Missionsgenerator mit allen Regeln aus der [Spezifikation](missionsgenerator.md)
-- Sound-Längen je Stimme aus den echten Aufnahmen
-- Missionsplayer: Uhr, Zeitplan, Audioausgabe
-- Setup-Bildschirm (`SetupViewController`), siehe unten
-- About (`AboutViewController`), siehe unten
-- Missionsbildschirm (`RunningViewController` ohne Auswertung), siehe unten
+- Mission generator with all rules from the [specification](mission-generator.md)
+- Sound lengths per voice from the real recordings
+- Mission player: clock, timeline, audio output
+- Setup screen (`SetupViewController`), see below
+- About (`AboutViewController`), see below
+- Mission screen (`RunningViewController` without post-mission walkthrough), see below
 
-## Setup-Bildschirm
+## Setup screen
 
-Übernommen wie im Original:
+Taken over as in the original:
 
-- Ein Missionstyp setzt alle fünf Werte, „Custom Mission“ ändert nichts.
-- Jede Änderung eines einzelnen Werts schaltet auf „Custom Mission“, auch wenn die Werte danach einem Missionstyp entsprechen.
-- In kurzen Missionen (bis 8 Minuten) ist die Bedrohungsstufe höchstens 4. Wird die Mission verkürzt, sinkt sie auf 4 und steigt beim Verlängern nicht wieder.
-- Standard beim ersten Start: Standard Mission, 5 Players, Stimme English – Simone.
+- A mission type sets all five values, "Custom Mission" changes nothing.
+- Every change to a single value switches to "Custom Mission", even if the values then match a mission type.
+- In short missions (up to 8 minutes), the threat level is at most 4. If the mission is shortened, it drops to 4 and doesn't go back up when the mission is lengthened.
+- Default on first launch: Standard Mission, 5 Players, voice English – Simone.
 
-Bewusst anders als im Original:
+Intentionally different from the original:
 
-- Kein Schwierigkeitsbonus. Das Original zeigt ihn nur an, er wirkt nicht auf die Mission.
-- Einstellungen, Missionstyp und Stimme werden gespeichert und beim nächsten Start wiederhergestellt. Das Original setzt sie bei jedem Start zurück.
-- Native Bedienelemente: Stepper für Länge, Bedrohungsstufe, Daten und Transfers, ein Slider für den Funkausfall. Die möglichen Werte sind dieselben wie im Original.
-- Missionstyp und Stimme werden in einer eigenen Liste gewählt. „Custom Mission“ steht dort für sich ganz oben, im Original zwischen „Lone Wolf“ und „Training Mission“.
-- Die Bedrohungsstufe zeigt das aktuelle Maximum mit an, z. B. „8/16“ oder in kurzen Missionen „3/4“.
-- Kein Tab für die Mission. Setup ist der einzige Bildschirm, About öffnet sich als Sheet, die Mission bildschirmfüllend.
+- No difficulty bonus. The original only displays it, it has no effect on the mission.
+- Settings, mission type and voice are saved and restored on the next launch. The original resets them on every launch.
+- Native controls: steppers for length, threat level, data and transfers, a slider for the communications outage. The possible values are the same as in the original.
+- Mission type and voice are picked in a separate list. "Custom Mission" stands on its own at the top there, in the original between "Lone Wolf" and "Training Mission".
+- The threat level also shows the current maximum, e.g. "8/16" or in short missions "3/4".
+- No tab for the mission. Setup is the only screen, About opens as a sheet, the mission full screen.
 
 ## About
 
-Übernommen wie im Original:
+Taken over as in the original:
 
-- Hinweis auf Autor und Verlag, Links zu Space Alert, The New Frontier und der Seite der App.
-- Fünf Hörproben in der gewählten Stimme mit denselben Folgen von Ansagen. Beim Rauschen fehlen wie im Original die ersten 14 Sekunden.
-- Eine neue Hörprobe beendet die laufende.
+- Note on the author and publisher, links to Space Alert, The New Frontier and the app's page.
+- Five sound samples in the chosen voice with the same sequences of announcements. As in the original, the static is missing its first 14 seconds.
+- A new sound sample stops the one that is playing.
 
-Bewusst anders als im Original:
+Intentionally different from the original:
 
-- Links über `https` statt `http`.
-- Hörproben spielen auch bei stummgeschaltetem Telefon, wie die Mission. Schließen des Sheets beendet die Hörprobe.
-- About pausiert keine laufende Mission mehr, weil About während der Mission nicht erreichbar ist.
+- Links use `https` instead of `http`.
+- Sound samples also play when the phone is muted, like the mission. Closing the sheet stops the sound sample.
+- About no longer pauses a running mission, because About can't be reached during the mission.
 
-## Missionsbildschirm
+## Mission screen
 
-Übernommen wie im Original:
+Taken over as in the original:
 
-- Die Mission startet direkt nach dem Erzeugen, ohne weiteren Tipp.
-- Uhr in `m:ss`, aktuelles Ereignis in einer Zeile, darunter das Log mit `m:ss` vor jedem Eintrag, neuester unten.
-- Ereignistexte in der Sprache der Stimme, nicht des Geräts: Französisch, Deutsch, Spanisch, Italienisch, Tschechisch, Russisch, alle anderen Stimmen Englisch (auch Schwedisch). Die Tabellen und der Aufbau der Bedrohungstexte („T+3 Threat zone red“) stammen aus dem Original.
-- Pause hält Uhr und Sounds an, „Paused“ wird angezeigt. Der Bildschirm bleibt an, solange die Mission läuft.
+- The mission starts right after it is generated, without another tap.
+- Clock in `m:ss`, current event in one line, below it the log with `m:ss` before each entry, newest at the bottom.
+- Event texts in the language of the voice, not of the device: French, German, Spanish, Italian, Czech, Russian, all other voices English (including Swedish). The tables and the structure of the threat texts ("T+3 Threat zone red") come from the original.
+- Pause stops the clock and sounds, "Paused" is shown. The screen stays on while the mission is running.
 
-Bewusst anders als im Original:
+Intentionally different from the original:
 
-- Bildschirmfüllend statt als Tab. Abbrechen und Pause/Fortsetzen sind Schaltflächen unten statt Tabs.
-- Abbrechen fragt nach. Im Original bricht ein Tipp auf den Setup-Tab sofort ab.
-- Nach „Operation has ended“ bleibt der Bildschirm mit dem ganzen Log stehen, „Close“ führt zum Setup zurück. Das Original startet nach 10 Sekunden die Auswertung und zeigt ab Phase 3 eine Hyperspace-Schaltfläche; beides gehört zur Auswertung (siehe unten).
-- Das Log füllt sich von oben. Das Original füllt 100 leere Zeilen vor, damit die ersten Einträge unten stehen.
-- Die Mission wird auf dem Setup-Bildschirm vorbereitet: „Start Mission“ zeigt dabei einen Fortschrittsindikator, der Missionsbildschirm öffnet sich erst mit fertiger Mission. Das Original wechselt sofort und zeigt „. . .“ und „preparing mission“; dieser Text entfällt.
-- Lassen sich die Sounds nicht laden, erscheint auf dem Setup-Bildschirm eine Meldung.
-- Russisch „синий сектор“ mit kyrillischem „с“; das Original hat dort ein lateinisches „c“.
-- Nur in Debug-Builds: Eine Schaltfläche oben rechts öffnet die ganze Zeitleiste mit allen Ereignissen und ihren Sounds. Ein Tipp auf ein Ereignis springt dorthin, ein Slider an jede Sekunde (`MissionPlayer.seek(to:)`). Die laufende Ansage bricht dabei ab, alles vor dem Ziel landet ohne Ton im Log.
+- Full screen instead of a tab. Abort and Pause/Resume are buttons at the bottom instead of tabs.
+- Abort asks for confirmation. In the original, a tap on the Setup tab aborts at once.
+- After "Operation has ended", the screen stays with the whole log, "Close" goes back to Setup. The original starts the post-mission walkthrough after 10 seconds and shows a hyperspace button from phase 3; both belong to the post-mission walkthrough (see below).
+- The log fills from the top. The original pre-fills 100 empty rows so the first entries are at the bottom.
+- The mission is prepared on the Setup screen: "Start Mission" shows a progress indicator meanwhile, and the mission screen only opens once the mission is ready. The original switches at once and shows ". . ." and "preparing mission"; this text is dropped.
+- If the sounds can't be loaded, a message appears on the Setup screen.
+- Russian "синий сектор" with Cyrillic "с"; the original has a Latin "c" there.
+- Debug builds only: a button at the top right opens the whole timeline with all events and their sounds. A tap on an event jumps there, a slider to any second (`MissionPlayer.seek(to:)`). The playing announcement is cut off, everything before the target goes into the log without sound.
 
-## Offen
+## Open
 
-1. **Schwedische Stimme**: die nummerierten Aufnahmen `01.mp3` bis `32.mp3` den Cues zuordnen (TODO in `VoicePack.swift`).
+1. **Swedish voice**: map the numbered recordings `01.mp3` to `32.mp3` to the cues (TODO in `VoicePack.swift`).
 
-## Offene Entscheidung: Auswertung nach der Mission
+## Open decision: post-mission walkthrough
 
-Das Original führt nach der Mission Schritt für Schritt durch die Auswertung (`walkThrough`, `nextStep`, `showMultiButton`, `hyperspaceButton`). Bisher ist davon nur die Stimmenwahl (`VoicePack.walkthroughVoice`) übernommen.
+After the mission, the original guides step by step through the post-mission walkthrough (`walkThrough`, `nextStep`, `showMultiButton`, `hyperspaceButton`). So far only the voice choice (`VoicePack.walkthroughVoice`) has been taken over.
 
-Noch nicht entschieden, ob die Auswertung nachgebaut wird. Sie kann auch ganz entfallen. Falls sie nachgebaut wird, zuerst die Logik spezifizieren wie beim Missionsgenerator.
+Not yet decided whether the post-mission walkthrough will be rebuilt. It may also be dropped entirely. If it is rebuilt, first specify the logic, as with the mission generator.

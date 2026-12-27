@@ -19,7 +19,7 @@ struct ThreatTimesTests {
                              rollAmbush: { ambush }, jitter: { .zero })
     }
 
-    // MARK: Threat time table from docs/missionsgenerator.md, in microseconds
+    // MARK: Threat time table from docs/mission-generator.md, in microseconds
 
     @Test(arguments: [
         (10, 0, 0,

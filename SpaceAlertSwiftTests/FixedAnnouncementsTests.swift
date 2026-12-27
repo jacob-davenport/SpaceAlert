@@ -22,7 +22,7 @@ struct FixedAnnouncementsTests {
         return builder
     }
 
-    /// Announcement table from docs/missionsgenerator.md, in seconds.
+    /// Announcement table from docs/mission-generator.md, in seconds.
     @Test func longMissionMatchesSpecTable() {
         let expected: [(Int, MissionEventKind, [SoundCue])] = [
             (0, .firstPhaseBegins, [.beginFirstPhase]),

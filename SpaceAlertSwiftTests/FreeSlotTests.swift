@@ -21,7 +21,7 @@ struct FreeSlotTests {
         return (time, upperBound)
     }
 
-    // MARK: Collision table from docs/missionsgenerator.md: busy [10, 20], duration 5
+    // MARK: Collision table from docs/mission-generator.md: busy [10, 20], duration 5
 
     @Test(arguments: [
         (499, 4.99),   // last start before the range: 4.99 + 5 < 10

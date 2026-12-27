@@ -20,7 +20,7 @@ struct ThreatZonesTests {
         }
     }
 
-    // MARK: Zone list table from docs/missionsgenerator.md
+    // MARK: Zone list table from docs/mission-generator.md
 
     @Test func equalZonesAtBlockBoundaryAreSwapped() {
         #expect(ThreatZones.joined(zones("I W R B"), zones("B I W R")) == zones("I W R B I B W R"))

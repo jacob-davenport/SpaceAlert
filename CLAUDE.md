@@ -12,16 +12,16 @@ Die App erzeugt Missionen für das Brettspiel Space Alert und spielt sie als Ans
 
 - Die Swift-Version übernimmt zuerst die Logik des Originals unverändert, auch dort, wo sie fragwürdig ist. Logikänderungen kommen erst nach der Migration, jede für sich.
 - Moderne Swift-Praxis ist erwünscht, wo sie das Verhalten nicht ändert: `Duration` statt Zeit-Ticks, Typen statt Strings, übergebene Abhängigkeiten, Tests.
-- Lässt sich das Original nicht exakt nachbilden, die Abweichung in der Spezifikation unter „Umsetzung in Swift“ festhalten.
-- Ideen für Logikänderungen nicht umsetzen, sondern in der Spezifikation unter „Spätere Änderungen“ sammeln.
+- Lässt sich das Original nicht exakt nachbilden, die Abweichung in der Spezifikation unter „Swift implementation“ festhalten.
+- Ideen für Logikänderungen nicht umsetzen, sondern in der Spezifikation unter „Later changes“ sammeln.
 
 ## Dokumentation
 
-- `docs/missionsgenerator.md`: Regeln und Testfälle des Missionsgenerators
-- `docs/vergleich-android.md`: Vergleich mit der Android-App
+- `docs/mission-generator.md`: Regeln und Testfälle des Missionsgenerators
+- `docs/android-comparison.md`: Vergleich mit der Android-App
 - `docs/README.md`: Übersicht und Links zu Regelheft und Szenariokarten
 
-Lies `docs/missionsgenerator.md`, bevor du am Missionsgenerator arbeitest. Referenz für die Logik ist der Objective-C-Code, die Spezifikation beschreibt ihn. Passen beide nicht zusammen, sag es, statt still einer Seite zu folgen.
+Lies `docs/mission-generator.md`, bevor du am Missionsgenerator arbeitest. Referenz für die Logik ist der Objective-C-Code, die Spezifikation beschreibt ihn. Passen beide nicht zusammen, sag es, statt still einer Seite zu folgen.
 
 ## Regeln für den Missionsgenerator
 

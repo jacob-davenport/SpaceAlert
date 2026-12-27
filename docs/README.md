@@ -1,14 +1,14 @@
-# Dokumentation
+# Documentation
 
-- [Migrationsplan](plan.md)
-- [Missionsgenerator: Spezifikation und Testfälle](missionsgenerator.md)
-- [Vergleich der Missionslogik: iOS und Android](vergleich-android.md)
+- [Migration plan](plan.md)
+- [Mission generator: specification and test cases](mission-generator.md)
+- [Comparison of the mission logic: iOS and Android](android-comparison.md)
 
-## Regelheft und Szenariokarten
+## Rulebook and scenario cards
 
-Die PDFs sind Material des Verlags und liegen deshalb nicht in diesem Repo.
+The PDFs are the publisher's material, so they are not in this repo.
 
-- Regelheft, Deutsch: [https://filemanager.czechgames.com/storage/files/space-alert/rules/space-alert-rules-de.pdf](https://filemanager.czechgames.com/storage/files/space-alert/rules/space-alert-rules-de.pdf)
-- Regelheft, Englisch: [https://filemanager.czechgames.com/storage/files/space-alert/rules/space-alert-rules-en.pdf](https://filemanager.czechgames.com/storage/files/space-alert/rules/space-alert-rules-en.pdf)
-- Szenariokarten, Deutsch: [https://filemanager.czechgames.com/storage/files/space-alert/other-downloads/scenario-cards/space-alert-scenario-cards-de.pdf](https://filemanager.czechgames.com/storage/files/space-alert/other-downloads/scenario-cards/space-alert-scenario-cards-de.pdf)
-- Szenariokarten, English: [https://filemanager.czechgames.com/storage/files/space-alert/other-downloads/scenario-cards/space-alert-scenario-cards-en.pdf](https://filemanager.czechgames.com/storage/files/space-alert/other-downloads/scenario-cards/space-alert-scenario-cards-en.pdf)
+- Rulebook, German: [https://filemanager.czechgames.com/storage/files/space-alert/rules/space-alert-rules-de.pdf](https://filemanager.czechgames.com/storage/files/space-alert/rules/space-alert-rules-de.pdf)
+- Rulebook, English: [https://filemanager.czechgames.com/storage/files/space-alert/rules/space-alert-rules-en.pdf](https://filemanager.czechgames.com/storage/files/space-alert/rules/space-alert-rules-en.pdf)
+- Scenario cards, German: [https://filemanager.czechgames.com/storage/files/space-alert/other-downloads/scenario-cards/space-alert-scenario-cards-de.pdf](https://filemanager.czechgames.com/storage/files/space-alert/other-downloads/scenario-cards/space-alert-scenario-cards-de.pdf)
+- Scenario cards, English: [https://filemanager.czechgames.com/storage/files/space-alert/other-downloads/scenario-cards/space-alert-scenario-cards-en.pdf](https://filemanager.czechgames.com/storage/files/space-alert/other-downloads/scenario-cards/space-alert-scenario-cards-en.pdf)

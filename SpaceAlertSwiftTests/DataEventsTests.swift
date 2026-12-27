@@ -15,7 +15,7 @@ struct DataEventsTests {
         TimeWindow(start: start, end: end)
     }
 
-    // MARK: Window tables from docs/missionsgenerator.md
+    // MARK: Window tables from docs/mission-generator.md
 
     @Test func incomingDataWindowsMatchSpec() {
         #expect(DataEvents.incomingDataWindows(phases: phases) == [

@@ -8,7 +8,7 @@ import Testing
 
 struct MissionSettingsTests {
 
-    /// Preset table from docs/missionsgenerator.md: length, threat, data, transfers, comms down.
+    /// Preset table from docs/mission-generator.md: length, threat, data, transfers, comms down.
     @Test(arguments: [
         (MissionPreset.training, [7, 3, 2, 2, 0]),
         (.standard4Players, [10, 7, 2, 3, 45]),
@@ -65,7 +65,7 @@ struct MissionSettingsTests {
 
 struct PhaseTimesTests {
 
-    /// Phase table from docs/missionsgenerator.md, all values in milliseconds:
+    /// Phase table from docs/mission-generator.md, all values in milliseconds:
     /// length (minutes), roll p2, roll p3, p2, p3, end.
     @Test(arguments: [
         [7, 0, 0, 205_000, 385_000, 420_000],

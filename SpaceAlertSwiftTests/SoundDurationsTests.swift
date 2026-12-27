@@ -16,7 +16,7 @@ struct SoundDurationsTests {
         }
     }
 
-    /// Sanity check against docs/missionsgenerator.md: "Data transfer" takes 9.05 to 13.55 s.
+    /// Sanity check against docs/mission-generator.md: "Data transfer" takes 9.05 to 13.55 s.
     @Test(arguments: VoicePack.allCases)
     func dataTransferLengthIsPlausible(_ voice: VoicePack) async throws {
         let durations = try await SoundDurations.load(voice: voice)
