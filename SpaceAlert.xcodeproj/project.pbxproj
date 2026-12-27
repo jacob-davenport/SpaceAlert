@@ -6,10 +6,6 @@
 	objectVersion = 70;
 	objects = {
 
-/* Begin PBXBuildFile section */
-		A734098730E02C1900488367 /* AppIcon.icon in Resources */ = {isa = PBXBuildFile; fileRef = A734098630E02C1900488367 /* AppIcon.icon */; };
-/* End PBXBuildFile section */
-
 /* Begin PBXContainerItemProxy section */
 		A742AF2430DD09D900D480E1 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -21,55 +17,7 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
-		1616FF651B2F52F100537987 /* Italian -- The Goblin */ = {isa = PBXFileReference; lastKnownFileType = folder; name = "Italian -- The Goblin"; path = "SpaceAlertSwift/Resources/Voices/Italian -- The Goblin"; sourceTree = SOURCE_ROOT; };
-		1625122C1B3A6C0400FC28DB /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Images.xcassets; path = SpaceAlert/Images.xcassets; sourceTree = "<group>"; };
-		163676AF15E5C97D001D89B5 /* Spanish -- Daniel */ = {isa = PBXFileReference; lastKnownFileType = folder; path = "Spanish -- Daniel"; sourceTree = "<group>"; };
-		163676B115E5CA08001D89B5 /* Spanish -- Juanlu */ = {isa = PBXFileReference; lastKnownFileType = folder; name = "Spanish -- Juanlu"; path = "SpaceAlertSwift/Resources/Voices/Spanish -- Juanlu"; sourceTree = SOURCE_ROOT; };
-		1642E4681DD91FBC004272FC /* Russian -- Artem */ = {isa = PBXFileReference; lastKnownFileType = folder; name = "Russian -- Artem"; path = "SpaceAlertSwift/Resources/Voices/Russian -- Artem"; sourceTree = SOURCE_ROOT; };
-		165DBB8C12C8376F008186EF /* German -- Original */ = {isa = PBXFileReference; lastKnownFileType = folder; name = "German -- Original"; path = "SpaceAlertSwift/Resources/Voices/German -- Original"; sourceTree = SOURCE_ROOT; };
-		165DC52F155B738500E82CA0 /* German -- Claudia */ = {isa = PBXFileReference; lastKnownFileType = folder; name = "German -- Claudia"; path = "SpaceAlertSwift/Resources/Voices/German -- Claudia"; sourceTree = SOURCE_ROOT; };
-		1662EDE112DE7D960095A3D0 /* Checkmark.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Checkmark.png; sourceTree = "<group>"; };
-		166B9F5417EF5E2000ABA76A /* ButtonBackground.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ButtonBackground.png; sourceTree = "<group>"; };
-		166C2C6C12988F2E000D0B7E /* UserValues.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = UserValues.h; sourceTree = "<group>"; };
-		166C2C6D12988F2E000D0B7E /* UserValues.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = UserValues.m; sourceTree = "<group>"; };
-		167371331276679800948ADE /* SetupViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = SetupViewController.h; sourceTree = "<group>"; };
-		167371341276679800948ADE /* SetupViewController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = SetupViewController.m; sourceTree = "<group>"; };
-		167371351276679800948ADE /* SetupViewController.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = SetupViewController.xib; path = Classes/SetupViewController.xib; sourceTree = "<group>"; };
-		1673713F127667DB00948ADE /* RunningViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = RunningViewController.h; sourceTree = "<group>"; };
-		16737140127667DB00948ADE /* RunningViewController.m */ = {isa = PBXFileReference; explicitFileType = sourcecode.c.objc; fileEncoding = 4; path = RunningViewController.m; sourceTree = "<group>"; };
-		16737141127667DB00948ADE /* RunningViewController.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = RunningViewController.xib; path = Classes/RunningViewController.xib; sourceTree = "<group>"; };
-		16737144127667EE00948ADE /* AboutViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = AboutViewController.h; sourceTree = "<group>"; };
-		16737145127667EE00948ADE /* AboutViewController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = AboutViewController.m; sourceTree = "<group>"; };
-		16737146127667EE00948ADE /* AboutViewController.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; name = AboutViewController.xib; path = Classes/AboutViewController.xib; sourceTree = "<group>"; };
-		167371631277D7B200948ADE /* Cross.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Cross.png; sourceTree = "<group>"; };
-		167371651277D7BA00948ADE /* Fast-Backward.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Fast-Backward.png"; sourceTree = "<group>"; };
-		167371671277D7CC00948ADE /* Fast-Forward.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Fast-Forward.png"; sourceTree = "<group>"; };
-		167371691277D7DB00948ADE /* Pause.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Pause.png; sourceTree = "<group>"; };
-		1673716B1277D7E900948ADE /* Triangle-Right.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Triangle-Right.png"; sourceTree = "<group>"; };
-		1673716D1277D86900948ADE /* Circle-Info.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Circle-Info.png"; sourceTree = "<group>"; };
-		16845D9E1C6837980033B049 /* Czech -- Ales */ = {isa = PBXFileReference; lastKnownFileType = folder; name = "Czech -- Ales"; path = "SpaceAlertSwift/Resources/Voices/Czech -- Ales"; sourceTree = SOURCE_ROOT; };
-		16845DA01C6847280033B049 /* Czech -- Original */ = {isa = PBXFileReference; lastKnownFileType = folder; name = "Czech -- Original"; path = "SpaceAlertSwift/Resources/Voices/Czech -- Original"; sourceTree = SOURCE_ROOT; };
-		169149FC1DE6700D00DBEB98 /* LogTableViewCell.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LogTableViewCell.h; sourceTree = "<group>"; };
-		169149FD1DE6700D00DBEB98 /* LogTableViewCell.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LogTableViewCell.m; sourceTree = "<group>"; };
-		169149FE1DE6700D00DBEB98 /* LogTableViewCell.xib */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.xib; name = LogTableViewCell.xib; path = Classes/LogTableViewCell.xib; sourceTree = "<group>"; };
-		16B05E4C132F09F20071F26D /* English -- Simone */ = {isa = PBXFileReference; lastKnownFileType = folder; name = "English -- Simone"; path = "SpaceAlertSwift/Resources/Voices/English -- Simone"; sourceTree = SOURCE_ROOT; };
-		16D344D612AC7CD8006E21D2 /* AVFoundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AVFoundation.framework; path = System/Library/Frameworks/AVFoundation.framework; sourceTree = SDKROOT; };
-		16D3459012B57395006E21D2 /* English -- Original */ = {isa = PBXFileReference; lastKnownFileType = folder; name = "English -- Original"; path = "SpaceAlertSwift/Resources/Voices/English -- Original"; sourceTree = SOURCE_ROOT; };
-		16EBB1BD144FBDD400BE90C7 /* French -- Philippe */ = {isa = PBXFileReference; lastKnownFileType = folder; name = "French -- Philippe"; path = "SpaceAlertSwift/Resources/Voices/French -- Philippe"; sourceTree = SOURCE_ROOT; };
-		1D30AB110D05D00D00671497 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = System/Library/Frameworks/Foundation.framework; sourceTree = SDKROOT; };
-		1D3623240D0F684500981E51 /* SpaceAlertAppDelegate.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = SpaceAlertAppDelegate.h; sourceTree = "<group>"; };
-		1D3623250D0F684500981E51 /* SpaceAlertAppDelegate.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = SpaceAlertAppDelegate.m; sourceTree = "<group>"; };
-		1DF5F4DF0D08C38300B7A737 /* UIKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UIKit.framework; path = System/Library/Frameworks/UIKit.framework; sourceTree = SDKROOT; };
-		288765070DF74369002DB57D /* CoreGraphics.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreGraphics.framework; path = System/Library/Frameworks/CoreGraphics.framework; sourceTree = SDKROOT; };
-		28A0AB4B0D9B1048005BE974 /* SpaceAlert_Prefix.pch */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = SpaceAlert_Prefix.pch; sourceTree = "<group>"; };
-		28AD73870D9D96C1002E5188 /* MainWindow.xib */ = {isa = PBXFileReference; lastKnownFileType = file.xib; path = MainWindow.xib; sourceTree = "<group>"; };
-		29B97316FDCFA39411CA2CEA /* main.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
-		8D1107310486CEB800E47090 /* SpaceAlert-Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = "SpaceAlert-Info.plist"; plistStructureDefinitionIdentifier = "com.apple.xcode.plist.structure-definition.iphone.info-plist"; sourceTree = "<group>"; };
 		A73408E830DD3D8E00488367 /* CLAUDE.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = CLAUDE.md; sourceTree = "<group>"; };
-		A73408E930DD3D8E00488367 /* missionsgenerator.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = missionsgenerator.md; sourceTree = "<group>"; };
-		A73408EA30DD3D8E00488367 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
-		A73408EB30DD3D8E00488367 /* vergleich-android.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = "vergleich-android.md"; sourceTree = "<group>"; };
-		A734098630E02C1900488367 /* AppIcon.icon */ = {isa = PBXFileReference; lastKnownFileType = folder.iconcomposer.icon; path = AppIcon.icon; sourceTree = "<group>"; };
 		A742AF1730DD09D700D480E1 /* SpaceAlertSwift.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SpaceAlertSwift.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		A742AF2330DD09D900D480E1 /* SpaceAlertSwiftTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SpaceAlertSwiftTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -87,6 +35,9 @@
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		A742AF1830DD09D700D480E1 /* SpaceAlertSwift */ = {isa = PBXFileSystemSynchronizedRootGroup; exceptions = (A734098330DD964800488367 /* PBXFileSystemSynchronizedBuildFileExceptionSet */, ); explicitFileTypes = {}; explicitFolders = (Resources/Background, Resources/Voices, ); path = SpaceAlertSwift; sourceTree = "<group>"; };
 		A742AF2630DD09D900D480E1 /* SpaceAlertSwiftTests */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = SpaceAlertSwiftTests; sourceTree = "<group>"; };
+		A7DC000130F0000000000001 /* docs */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = docs; sourceTree = "<group>"; };
+		A7DC000230F0000000000001 /* Classes */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = Classes; sourceTree = "<group>"; };
+		A7DC000330F0000000000001 /* Legacy */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = Legacy; sourceTree = "<group>"; };
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -107,25 +58,6 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		080E96DDFE201D6D7F000001 /* Classes */ = {
-			isa = PBXGroup;
-			children = (
-				1D3623240D0F684500981E51 /* SpaceAlertAppDelegate.h */,
-				1D3623250D0F684500981E51 /* SpaceAlertAppDelegate.m */,
-				167371331276679800948ADE /* SetupViewController.h */,
-				167371341276679800948ADE /* SetupViewController.m */,
-				16737144127667EE00948ADE /* AboutViewController.h */,
-				16737145127667EE00948ADE /* AboutViewController.m */,
-				1673713F127667DB00948ADE /* RunningViewController.h */,
-				16737140127667DB00948ADE /* RunningViewController.m */,
-				166C2C6C12988F2E000D0B7E /* UserValues.h */,
-				166C2C6D12988F2E000D0B7E /* UserValues.m */,
-				169149FC1DE6700D00DBEB98 /* LogTableViewCell.h */,
-				169149FD1DE6700D00DBEB98 /* LogTableViewCell.m */,
-			);
-			path = Classes;
-			sourceTree = "<group>";
-		};
 		19C28FACFE9D520D11CA2CBB /* Products */ = {
 			isa = PBXGroup;
 			children = (
@@ -139,80 +71,14 @@
 			isa = PBXGroup;
 			children = (
 				A73408E830DD3D8E00488367 /* CLAUDE.md */,
-				A73408EC30DD3D8E00488367 /* docs */,
-				080E96DDFE201D6D7F000001 /* Classes */,
-				29B97315FDCFA39411CA2CEA /* Other Sources */,
-				29B97317FDCFA39411CA2CEA /* Resources */,
+				A7DC000130F0000000000001 /* docs */,
 				A742AF1830DD09D700D480E1 /* SpaceAlertSwift */,
 				A742AF2630DD09D900D480E1 /* SpaceAlertSwiftTests */,
-				29B97323FDCFA39411CA2CEA /* Frameworks */,
+				A7DC000230F0000000000001 /* Classes */,
+				A7DC000330F0000000000001 /* Legacy */,
 				19C28FACFE9D520D11CA2CBB /* Products */,
-				16D344D612AC7CD8006E21D2 /* AVFoundation.framework */,
-				A734098630E02C1900488367 /* AppIcon.icon */,
 			);
 			name = SpaceAlert;
-			sourceTree = "<group>";
-		};
-		29B97315FDCFA39411CA2CEA /* Other Sources */ = {
-			isa = PBXGroup;
-			children = (
-				28A0AB4B0D9B1048005BE974 /* SpaceAlert_Prefix.pch */,
-				29B97316FDCFA39411CA2CEA /* main.m */,
-			);
-			name = "Other Sources";
-			sourceTree = "<group>";
-		};
-		29B97317FDCFA39411CA2CEA /* Resources */ = {
-			isa = PBXGroup;
-			children = (
-				1642E4681DD91FBC004272FC /* Russian -- Artem */,
-				1625122C1B3A6C0400FC28DB /* Images.xcassets */,
-				16B05E4C132F09F20071F26D /* English -- Simone */,
-				16D3459012B57395006E21D2 /* English -- Original */,
-				16EBB1BD144FBDD400BE90C7 /* French -- Philippe */,
-				165DBB8C12C8376F008186EF /* German -- Original */,
-				165DC52F155B738500E82CA0 /* German -- Claudia */,
-				163676B115E5CA08001D89B5 /* Spanish -- Juanlu */,
-				163676AF15E5C97D001D89B5 /* Spanish -- Daniel */,
-				1616FF651B2F52F100537987 /* Italian -- The Goblin */,
-				16845D9E1C6837980033B049 /* Czech -- Ales */,
-				16845DA01C6847280033B049 /* Czech -- Original */,
-				28AD73870D9D96C1002E5188 /* MainWindow.xib */,
-				167371351276679800948ADE /* SetupViewController.xib */,
-				16737146127667EE00948ADE /* AboutViewController.xib */,
-				16737141127667DB00948ADE /* RunningViewController.xib */,
-				169149FE1DE6700D00DBEB98 /* LogTableViewCell.xib */,
-				166B9F5417EF5E2000ABA76A /* ButtonBackground.png */,
-				167371631277D7B200948ADE /* Cross.png */,
-				1662EDE112DE7D960095A3D0 /* Checkmark.png */,
-				167371651277D7BA00948ADE /* Fast-Backward.png */,
-				167371671277D7CC00948ADE /* Fast-Forward.png */,
-				1673716D1277D86900948ADE /* Circle-Info.png */,
-				167371691277D7DB00948ADE /* Pause.png */,
-				1673716B1277D7E900948ADE /* Triangle-Right.png */,
-				8D1107310486CEB800E47090 /* SpaceAlert-Info.plist */,
-			);
-			name = Resources;
-			sourceTree = "<group>";
-		};
-		29B97323FDCFA39411CA2CEA /* Frameworks */ = {
-			isa = PBXGroup;
-			children = (
-				1DF5F4DF0D08C38300B7A737 /* UIKit.framework */,
-				1D30AB110D05D00D00671497 /* Foundation.framework */,
-				288765070DF74369002DB57D /* CoreGraphics.framework */,
-			);
-			name = Frameworks;
-			sourceTree = "<group>";
-		};
-		A73408EC30DD3D8E00488367 /* docs */ = {
-			isa = PBXGroup;
-			children = (
-				A73408E930DD3D8E00488367 /* missionsgenerator.md */,
-				A73408EA30DD3D8E00488367 /* README.md */,
-				A73408EB30DD3D8E00488367 /* vergleich-android.md */,
-			);
-			path = docs;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -307,7 +173,6 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				A734098730E02C1900488367 /* AppIcon.icon in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -425,10 +290,10 @@
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_TEAM = H2LS8A445L;
 				COPY_PHASE_STRIP = NO;
 				CURRENT_PROJECT_VERSION = 1;
 				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = H2LS8A445L;
 				ENABLE_APP_SANDBOX = YES;
 				ENABLE_PREVIEWS = YES;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
@@ -527,10 +392,10 @@
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_TEAM = H2LS8A445L;
 				COPY_PHASE_STRIP = NO;
 				CURRENT_PROJECT_VERSION = 1;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = H2LS8A445L;
 				ENABLE_APP_SANDBOX = YES;
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_PREVIEWS = YES;
@@ -623,10 +488,10 @@
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_TEAM = H2LS8A445L;
 				COPY_PHASE_STRIP = NO;
 				CURRENT_PROJECT_VERSION = 1;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = H2LS8A445L;
 				ENABLE_APP_SANDBOX = YES;
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_PREVIEWS = YES;
