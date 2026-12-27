@@ -7,42 +7,6 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		1616FF661B2F52F100537987 /* Italian -- The Goblin in Resources */ = {isa = PBXBuildFile; fileRef = 1616FF651B2F52F100537987 /* Italian -- The Goblin */; };
-		1625122D1B3A6C0400FC28DB /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 1625122C1B3A6C0400FC28DB /* Images.xcassets */; };
-		163676B015E5C97D001D89B5 /* Spanish -- Daniel in Resources */ = {isa = PBXBuildFile; fileRef = 163676AF15E5C97D001D89B5 /* Spanish -- Daniel */; };
-		163676B215E5CA08001D89B5 /* Spanish -- Juanlu in Resources */ = {isa = PBXBuildFile; fileRef = 163676B115E5CA08001D89B5 /* Spanish -- Juanlu */; };
-		1642E4691DD91FBC004272FC /* Russian -- Artem in Resources */ = {isa = PBXBuildFile; fileRef = 1642E4681DD91FBC004272FC /* Russian -- Artem */; };
-		165DBBB412C8376F008186EF /* German -- Original in Resources */ = {isa = PBXBuildFile; fileRef = 165DBB8C12C8376F008186EF /* German -- Original */; };
-		165DC530155B738500E82CA0 /* German -- Claudia in Resources */ = {isa = PBXBuildFile; fileRef = 165DC52F155B738500E82CA0 /* German -- Claudia */; };
-		1662EDE212DE7D960095A3D0 /* Checkmark.png in Resources */ = {isa = PBXBuildFile; fileRef = 1662EDE112DE7D960095A3D0 /* Checkmark.png */; };
-		166B9F4B17EF292000ABA76A /* AboutViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 16737146127667EE00948ADE /* AboutViewController.xib */; };
-		166B9F5517EF5E2000ABA76A /* ButtonBackground.png in Resources */ = {isa = PBXBuildFile; fileRef = 166B9F5417EF5E2000ABA76A /* ButtonBackground.png */; };
-		166C2C6E12988F2E000D0B7E /* UserValues.m in Sources */ = {isa = PBXBuildFile; fileRef = 166C2C6D12988F2E000D0B7E /* UserValues.m */; };
-		167371361276679800948ADE /* SetupViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 167371341276679800948ADE /* SetupViewController.m */; };
-		167371371276679800948ADE /* SetupViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 167371351276679800948ADE /* SetupViewController.xib */; };
-		16737142127667DB00948ADE /* RunningViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 16737140127667DB00948ADE /* RunningViewController.m */; };
-		16737143127667DB00948ADE /* RunningViewController.xib in Resources */ = {isa = PBXBuildFile; fileRef = 16737141127667DB00948ADE /* RunningViewController.xib */; };
-		16737147127667EE00948ADE /* AboutViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 16737145127667EE00948ADE /* AboutViewController.m */; };
-		167371641277D7B200948ADE /* Cross.png in Resources */ = {isa = PBXBuildFile; fileRef = 167371631277D7B200948ADE /* Cross.png */; };
-		167371661277D7BA00948ADE /* Fast-Backward.png in Resources */ = {isa = PBXBuildFile; fileRef = 167371651277D7BA00948ADE /* Fast-Backward.png */; };
-		167371681277D7CC00948ADE /* Fast-Forward.png in Resources */ = {isa = PBXBuildFile; fileRef = 167371671277D7CC00948ADE /* Fast-Forward.png */; };
-		1673716A1277D7DB00948ADE /* Pause.png in Resources */ = {isa = PBXBuildFile; fileRef = 167371691277D7DB00948ADE /* Pause.png */; };
-		1673716C1277D7E900948ADE /* Triangle-Right.png in Resources */ = {isa = PBXBuildFile; fileRef = 1673716B1277D7E900948ADE /* Triangle-Right.png */; };
-		1673716E1277D86900948ADE /* Circle-Info.png in Resources */ = {isa = PBXBuildFile; fileRef = 1673716D1277D86900948ADE /* Circle-Info.png */; };
-		16845D9F1C6837980033B049 /* Czech -- Ales in Resources */ = {isa = PBXBuildFile; fileRef = 16845D9E1C6837980033B049 /* Czech -- Ales */; };
-		16845DA11C6847280033B049 /* Czech -- Original in Resources */ = {isa = PBXBuildFile; fileRef = 16845DA01C6847280033B049 /* Czech -- Original */; };
-		169149FF1DE6700D00DBEB98 /* LogTableViewCell.m in Sources */ = {isa = PBXBuildFile; fileRef = 169149FD1DE6700D00DBEB98 /* LogTableViewCell.m */; };
-		16914A001DE6700D00DBEB98 /* LogTableViewCell.xib in Resources */ = {isa = PBXBuildFile; fileRef = 169149FE1DE6700D00DBEB98 /* LogTableViewCell.xib */; };
-		16B05E89132F09F20071F26D /* English -- Simone in Resources */ = {isa = PBXBuildFile; fileRef = 16B05E4C132F09F20071F26D /* English -- Simone */; };
-		16D344D712AC7CD8006E21D2 /* AVFoundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 16D344D612AC7CD8006E21D2 /* AVFoundation.framework */; };
-		16D345B812B57395006E21D2 /* English -- Original in Resources */ = {isa = PBXBuildFile; fileRef = 16D3459012B57395006E21D2 /* English -- Original */; };
-		16EBB1BE144FBDD400BE90C7 /* French -- Philippe in Resources */ = {isa = PBXBuildFile; fileRef = 16EBB1BD144FBDD400BE90C7 /* French -- Philippe */; };
-		1D3623260D0F684500981E51 /* SpaceAlertAppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 1D3623250D0F684500981E51 /* SpaceAlertAppDelegate.m */; };
-		1D60589B0D05DD56006BFB54 /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 29B97316FDCFA39411CA2CEA /* main.m */; };
-		1D60589F0D05DD5A006BFB54 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1D30AB110D05D00D00671497 /* Foundation.framework */; };
-		1DF5F4E00D08C38300B7A737 /* UIKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1DF5F4DF0D08C38300B7A737 /* UIKit.framework */; };
-		288765080DF74369002DB57D /* CoreGraphics.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 288765070DF74369002DB57D /* CoreGraphics.framework */; };
-		28AD73880D9D96C1002E5188 /* MainWindow.xib in Resources */ = {isa = PBXBuildFile; fileRef = 28AD73870D9D96C1002E5188 /* MainWindow.xib */; };
 		A734098730E02C1900488367 /* AppIcon.icon in Resources */ = {isa = PBXBuildFile; fileRef = A734098630E02C1900488367 /* AppIcon.icon */; };
 /* End PBXBuildFile section */
 
@@ -95,7 +59,6 @@
 		1D30AB110D05D00D00671497 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = System/Library/Frameworks/Foundation.framework; sourceTree = SDKROOT; };
 		1D3623240D0F684500981E51 /* SpaceAlertAppDelegate.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = SpaceAlertAppDelegate.h; sourceTree = "<group>"; };
 		1D3623250D0F684500981E51 /* SpaceAlertAppDelegate.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = SpaceAlertAppDelegate.m; sourceTree = "<group>"; };
-		1D6058910D05DD3D006BFB54 /* SpaceAlert.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SpaceAlert.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		1DF5F4DF0D08C38300B7A737 /* UIKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UIKit.framework; path = System/Library/Frameworks/UIKit.framework; sourceTree = SDKROOT; };
 		288765070DF74369002DB57D /* CoreGraphics.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreGraphics.framework; path = System/Library/Frameworks/CoreGraphics.framework; sourceTree = SDKROOT; };
 		28A0AB4B0D9B1048005BE974 /* SpaceAlert_Prefix.pch */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = SpaceAlert_Prefix.pch; sourceTree = "<group>"; };
@@ -127,17 +90,6 @@
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
-		1D60588F0D05DD3D006BFB54 /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				1D60589F0D05DD5A006BFB54 /* Foundation.framework in Frameworks */,
-				1DF5F4E00D08C38300B7A737 /* UIKit.framework in Frameworks */,
-				288765080DF74369002DB57D /* CoreGraphics.framework in Frameworks */,
-				16D344D712AC7CD8006E21D2 /* AVFoundation.framework in Frameworks */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 		A742AF1430DD09D700D480E1 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
@@ -177,7 +129,6 @@
 		19C28FACFE9D520D11CA2CBB /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				1D6058910D05DD3D006BFB54 /* SpaceAlert.app */,
 				A742AF1730DD09D700D480E1 /* SpaceAlertSwift.app */,
 				A742AF2330DD09D900D480E1 /* SpaceAlertSwiftTests.xctest */,
 			);
@@ -267,23 +218,6 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		1D6058900D05DD3D006BFB54 /* SpaceAlert */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = 1D6058960D05DD3E006BFB54 /* Build configuration list for PBXNativeTarget "SpaceAlert" */;
-			buildPhases = (
-				1D60588D0D05DD3D006BFB54 /* Resources */,
-				1D60588E0D05DD3D006BFB54 /* Sources */,
-				1D60588F0D05DD3D006BFB54 /* Frameworks */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-			);
-			name = SpaceAlert;
-			productName = SpaceAlert;
-			productReference = 1D6058910D05DD3D006BFB54 /* SpaceAlert.app */;
-			productType = "com.apple.product-type.application";
-		};
 		A742AF1630DD09D700D480E1 /* SpaceAlertSwift */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = A742AF3C30DD09D900D480E1 /* Build configuration list for PBXNativeTarget "SpaceAlertSwift" */;
@@ -339,9 +273,6 @@
 				LastSwiftUpdateCheck = 2730;
 				LastUpgradeCheck = 2730;
 				TargetAttributes = {
-					1D6058900D05DD3D006BFB54 = {
-						DevelopmentTeam = H2LS8A445L;
-					};
 					A742AF1630DD09D700D480E1 = {
 						CreatedOnToolsVersion = 27.3;
 					};
@@ -365,7 +296,6 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				1D6058900D05DD3D006BFB54 /* SpaceAlert */,
 				A742AF1630DD09D700D480E1 /* SpaceAlertSwift */,
 				A742AF2230DD09D900D480E1 /* SpaceAlertSwiftTests */,
 			);
@@ -373,38 +303,6 @@
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		1D60588D0D05DD3D006BFB54 /* Resources */ = {
-			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				28AD73880D9D96C1002E5188 /* MainWindow.xib in Resources */,
-				167371371276679800948ADE /* SetupViewController.xib in Resources */,
-				16737143127667DB00948ADE /* RunningViewController.xib in Resources */,
-				16845D9F1C6837980033B049 /* Czech -- Ales in Resources */,
-				167371641277D7B200948ADE /* Cross.png in Resources */,
-				167371661277D7BA00948ADE /* Fast-Backward.png in Resources */,
-				167371681277D7CC00948ADE /* Fast-Forward.png in Resources */,
-				1673716A1277D7DB00948ADE /* Pause.png in Resources */,
-				1625122D1B3A6C0400FC28DB /* Images.xcassets in Resources */,
-				1673716C1277D7E900948ADE /* Triangle-Right.png in Resources */,
-				1673716E1277D86900948ADE /* Circle-Info.png in Resources */,
-				16D345B812B57395006E21D2 /* English -- Original in Resources */,
-				165DBBB412C8376F008186EF /* German -- Original in Resources */,
-				16845DA11C6847280033B049 /* Czech -- Original in Resources */,
-				1616FF661B2F52F100537987 /* Italian -- The Goblin in Resources */,
-				1662EDE212DE7D960095A3D0 /* Checkmark.png in Resources */,
-				1642E4691DD91FBC004272FC /* Russian -- Artem in Resources */,
-				16B05E89132F09F20071F26D /* English -- Simone in Resources */,
-				16EBB1BE144FBDD400BE90C7 /* French -- Philippe in Resources */,
-				166B9F5517EF5E2000ABA76A /* ButtonBackground.png in Resources */,
-				165DC530155B738500E82CA0 /* German -- Claudia in Resources */,
-				16914A001DE6700D00DBEB98 /* LogTableViewCell.xib in Resources */,
-				163676B015E5C97D001D89B5 /* Spanish -- Daniel in Resources */,
-				166B9F4B17EF292000ABA76A /* AboutViewController.xib in Resources */,
-				163676B215E5CA08001D89B5 /* Spanish -- Juanlu in Resources */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 		A742AF1530DD09D700D480E1 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -423,20 +321,6 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
-		1D60588E0D05DD3D006BFB54 /* Sources */ = {
-			isa = PBXSourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				169149FF1DE6700D00DBEB98 /* LogTableViewCell.m in Sources */,
-				1D60589B0D05DD56006BFB54 /* main.m in Sources */,
-				1D3623260D0F684500981E51 /* SpaceAlertAppDelegate.m in Sources */,
-				167371361276679800948ADE /* SetupViewController.m in Sources */,
-				16737142127667DB00948ADE /* RunningViewController.m in Sources */,
-				16737147127667EE00948ADE /* AboutViewController.m in Sources */,
-				166C2C6E12988F2E000D0B7E /* UserValues.m in Sources */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 		A742AF1330DD09D700D480E1 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -485,8 +369,6 @@
 				CLANG_WARN_SUSPICIOUS_MOVE = YES;
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
-				CODE_SIGN_IDENTITY = "iPhone Distribution: James Davenport";
-				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Distribution: James Davenport";
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				GCC_C_LANGUAGE_STANDARD = c99;
 				GCC_NO_COMMON_BLOCKS = YES;
@@ -505,84 +387,6 @@
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Distribution;
-		};
-		16D11C35134905C000AC0E40 /* Distribution */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ALWAYS_SEARCH_USER_PATHS = NO;
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_LAUNCHIMAGE_NAME = LaunchImage;
-				CLANG_ENABLE_OBJC_WEAK = YES;
-				CODE_SIGN_IDENTITY = "iPhone Distribution";
-				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
-				COPY_PHASE_STRIP = YES;
-				CURRENT_PROJECT_VERSION = 1;
-				GCC_PRECOMPILE_PREFIX_HEADER = YES;
-				GCC_PREFIX_HEADER = SpaceAlert_Prefix.pch;
-				GCC_THUMB_SUPPORT = NO;
-				INFOPLIST_FILE = "SpaceAlert-Info.plist";
-				IPHONEOS_DEPLOYMENT_TARGET = "$(RECOMMENDED_IPHONEOS_DEPLOYMENT_TARGET)";
-				MARKETING_VERSION = 2.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.playagaingames.spacealert;
-				PRODUCT_NAME = SpaceAlert;
-				PROVISIONING_PROFILE = "";
-				SDKROOT = iphoneos;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				VALIDATE_PRODUCT = YES;
-			};
-			name = Distribution;
-		};
-		1D6058940D05DD3E006BFB54 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ALWAYS_SEARCH_USER_PATHS = NO;
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_LAUNCHIMAGE_NAME = LaunchImage;
-				CLANG_ENABLE_OBJC_WEAK = YES;
-				CODE_SIGN_IDENTITY = "iPhone Distribution";
-				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
-				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 1;
-				GCC_DYNAMIC_NO_PIC = NO;
-				GCC_OPTIMIZATION_LEVEL = 0;
-				GCC_PRECOMPILE_PREFIX_HEADER = YES;
-				GCC_PREFIX_HEADER = SpaceAlert_Prefix.pch;
-				GCC_THUMB_SUPPORT = NO;
-				INFOPLIST_FILE = "SpaceAlert-Info.plist";
-				IPHONEOS_DEPLOYMENT_TARGET = "$(RECOMMENDED_IPHONEOS_DEPLOYMENT_TARGET)";
-				MARKETING_VERSION = 2.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.playagaingames.spacealert;
-				PRODUCT_NAME = SpaceAlert;
-				PROVISIONING_PROFILE = "";
-				TARGETED_DEVICE_FAMILY = "1,2";
-			};
-			name = Debug;
-		};
-		1D6058950D05DD3E006BFB54 /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ALWAYS_SEARCH_USER_PATHS = NO;
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_LAUNCHIMAGE_NAME = LaunchImage;
-				CLANG_ENABLE_OBJC_WEAK = YES;
-				CODE_SIGN_IDENTITY = "iPhone Distribution";
-				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
-				COPY_PHASE_STRIP = YES;
-				CURRENT_PROJECT_VERSION = 1;
-				GCC_PRECOMPILE_PREFIX_HEADER = YES;
-				GCC_PREFIX_HEADER = SpaceAlert_Prefix.pch;
-				GCC_THUMB_SUPPORT = NO;
-				INFOPLIST_FILE = "SpaceAlert-Info.plist";
-				IPHONEOS_DEPLOYMENT_TARGET = "$(RECOMMENDED_IPHONEOS_DEPLOYMENT_TARGET)";
-				MARKETING_VERSION = 2.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.playagaingames.spacealert;
-				PRODUCT_NAME = SpaceAlert;
-				PROVISIONING_PROFILE = "";
-				SDKROOT = iphoneos;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				VALIDATE_PRODUCT = YES;
-			};
-			name = Release;
 		};
 		A742AF3330DD09D900D480E1 /* Debug */ = {
 			isa = XCBuildConfiguration;
@@ -621,6 +425,7 @@
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = H2LS8A445L;
 				COPY_PHASE_STRIP = NO;
 				CURRENT_PROJECT_VERSION = 1;
 				DEBUG_INFORMATION_FORMAT = dwarf;
@@ -722,6 +527,7 @@
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = H2LS8A445L;
 				COPY_PHASE_STRIP = NO;
 				CURRENT_PROJECT_VERSION = 1;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
@@ -817,6 +623,7 @@
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = H2LS8A445L;
 				COPY_PHASE_STRIP = NO;
 				CURRENT_PROJECT_VERSION = 1;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
@@ -1117,8 +924,6 @@
 				CLANG_WARN_SUSPICIOUS_MOVE = YES;
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
-				CODE_SIGN_IDENTITY = "iPhone Developer: James Davenport (55RQJ9F54D)";
-				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer: James Davenport (55RQJ9F54D)";
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
 				GCC_C_LANGUAGE_STANDARD = c99;
@@ -1161,8 +966,6 @@
 				CLANG_WARN_SUSPICIOUS_MOVE = YES;
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
-				CODE_SIGN_IDENTITY = "iPhone Distribution: James Davenport";
-				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Distribution: James Davenport";
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				GCC_C_LANGUAGE_STANDARD = c99;
 				GCC_NO_COMMON_BLOCKS = YES;
@@ -1186,16 +989,6 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		1D6058960D05DD3E006BFB54 /* Build configuration list for PBXNativeTarget "SpaceAlert" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				1D6058940D05DD3E006BFB54 /* Debug */,
-				1D6058950D05DD3E006BFB54 /* Release */,
-				16D11C35134905C000AC0E40 /* Distribution */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
 		A742AF3C30DD09D900D480E1 /* Build configuration list for PBXNativeTarget "SpaceAlertSwift" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
