@@ -73,7 +73,17 @@ nonisolated enum SoundCue: Hashable, Sendable {
     /// Valid range for `.redAlert(phase:)`.
     static let phases = 1...3
 
-    /// File name (without the `.mp3` extension) inside a voice pack folder.
+    /// Sound effects that are the same for every voice. They live in the shared
+    /// `Background` folder instead of a voice pack folder.
+    var isBackground: Bool {
+        switch self {
+        case .alert, .redAlert, .earlyHyperspace: true
+        default: false
+        }
+    }
+
+    /// File name (without the `.mp3` extension) inside a voice pack folder,
+    /// or inside `Background` for background cues.
     var fileName: String {
         switch self {
         case .beginFirstPhase: "begin_first_phase"

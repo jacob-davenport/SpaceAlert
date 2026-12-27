@@ -130,7 +130,7 @@
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		A742AF1830DD09D700D480E1 /* SpaceAlertSwift */ = {isa = PBXFileSystemSynchronizedRootGroup; exceptions = (A734098330DD964800488367 /* PBXFileSystemSynchronizedBuildFileExceptionSet */, ); explicitFileTypes = {}; explicitFolders = (Resources/Voices, ); path = SpaceAlertSwift; sourceTree = "<group>"; };
+		A742AF1830DD09D700D480E1 /* SpaceAlertSwift */ = {isa = PBXFileSystemSynchronizedRootGroup; exceptions = (A734098330DD964800488367 /* PBXFileSystemSynchronizedBuildFileExceptionSet */, ); explicitFileTypes = {}; explicitFolders = (Resources/Background, Resources/Voices, ); path = SpaceAlertSwift; sourceTree = "<group>"; };
 		A742AF2630DD09D900D480E1 /* SpaceAlertSwiftTests */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = SpaceAlertSwiftTests; sourceTree = "<group>"; };
 		A742AF3030DD09D900D480E1 /* SpaceAlertSwiftUITests */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = SpaceAlertSwiftUITests; sourceTree = "<group>"; };
 /* End PBXFileSystemSynchronizedRootGroup section */

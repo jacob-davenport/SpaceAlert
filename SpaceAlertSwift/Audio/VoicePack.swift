@@ -51,9 +51,16 @@ nonisolated enum VoicePack: String, CaseIterable, Identifiable, Sendable {
         }
     }
 
+    /// Bundle folder of the sound effects shared by all voices (see `SoundCue.isBackground`).
+    static let backgroundDirectory = "Background"
+
     /// The location of the recording for `cue`, falling back to the default voice if this
-    /// voice lacks it. Returns `nil` only if neither has the cue.
+    /// voice lacks it. Background cues come from the shared `Background` folder.
+    /// Returns `nil` only if no folder has the cue.
     func url(for cue: SoundCue, in bundle: Bundle = .main) -> URL? {
+        if cue.isBackground {
+            return bundle.url(forResource: cue.fileName, withExtension: "mp3", subdirectory: Self.backgroundDirectory)
+        }
         for voice in [self, .default] {
             if let url = bundle.url(
                 forResource: cue.fileName,

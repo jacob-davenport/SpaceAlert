@@ -15,9 +15,17 @@ struct VoicePackTests {
     }
 
     @Test func defaultVoiceHasEveryCueWithoutFallback() {
-        for cue in SoundCue.allCases {
+        for cue in SoundCue.allCases where !cue.isBackground {
             #expect(folder(of: VoicePack.default.url(for: cue)) == VoicePack.default.directoryName,
                     "\(cue.fileName) is not recorded by the default voice")
+        }
+    }
+
+    /// Background cues come from the shared folder, whichever voice is chosen.
+    @Test(arguments: VoicePack.allCases)
+    func backgroundCuesComeFromSharedFolder(_ voice: VoicePack) {
+        for cue in SoundCue.allCases where cue.isBackground {
+            #expect(folder(of: voice.url(for: cue)) == VoicePack.backgroundDirectory, "\(cue.fileName)")
         }
     }
 
