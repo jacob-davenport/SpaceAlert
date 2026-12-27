@@ -146,6 +146,8 @@ The base remains the specification [Mission generator: specification and test ca
 3. **One random number generator for everything.** Communications outages must also use the passed-in generator, otherwise no seed is reproducible.
 4. **Store events as a list**, not as a dictionary with the time as the key. That way no event can overwrite another.
 
+All four are done in the Swift version.
+
 **Build in after the migration**, as a logic change. Windows and longer communications outages are already in the specification under "Later changes":
 
 - **Never cut off announcements.** The original stops the playing sound as soon as the next one starts. Later: if something runs late, the next announcement waits. Only the background alarm and static may end at once.
@@ -154,9 +156,11 @@ The base remains the specification [Mission generator: specification and test ca
 
 **Prepare the data model now, the feature later:**
 
-- **Fixed missions.** The generator and fixed missions return the same type `MissionTimeline`. Playback doesn't know the difference. Fixed missions skip the slot check, and their times come from the scenario cards, not from the Android app.
+- **Fixed missions.** The generator and fixed missions return the same type `Mission`. Playback doesn't know the difference. Fixed missions skip the slot check, and their times come from the scenario cards, not from the Android app.
 - **Double threats.** A slot holds a list of threats instead of exactly one.
 - **Unconfirmed reports.** A field `isConfirmed` on the threat is enough. The point deduction for 4 players is already in the iOS presets, with 7 instead of 8 points.
+
+Not done yet: `Threat` holds exactly one threat per slot and has no `isConfirmed`.
 
 **Don't take over:**
 
@@ -166,13 +170,13 @@ The base remains the specification [Mission generator: specification and test ca
 
 ## Additional test cases
 
-- [ ] Every planned threat is in the timeline exactly once, including the ones on T+4 and T+8
-- [ ] The points in the finished timeline match the difficulty exactly, with no tolerance
-- [ ] The final announcement is present in every mission
+- [x] Every planned threat is in the timeline exactly once, including the ones on T+4 and T+8
+- [x] The points in the finished timeline match the difficulty exactly, with no tolerance
+- [x] The final announcement is present in every mission
 - [ ] The slot check detects a collision with the last event of the mission
-- [ ] The sum of communications outages never exceeds the set value
+- [x] The sum of communications outages never exceeds the set value
 - [ ] The lowest difficulty works with all options
-- [ ] After a pause, the mission time is still correct
+- [x] After a pause, the mission time is still correct
 
 ## License
 

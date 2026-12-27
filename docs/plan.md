@@ -10,6 +10,8 @@ State of the migration and open steps. Finished steps stay listed as an overview
 - Setup screen (`SetupViewController`), see below
 - About (`AboutViewController`), see below
 - Mission screen (`RunningViewController` without post-mission walkthrough), see below
+- Sound effects (`alert`, alarm sounds, `early_hyperspace`) shared by all voices, see the [specification](mission-generator.md) under "Swift implementation"
+- Release as version 2.0, an update of the existing app, see below
 
 ## Setup screen
 
@@ -28,6 +30,8 @@ Intentionally different from the original:
 - Mission type and voice are picked in a separate list. "Custom Mission" stands on its own at the top there, in the original between "Lone Wolf" and "Training Mission".
 - The threat level also shows the current maximum, e.g. "8/16" or in short missions "3/4".
 - No tab for the mission. Setup is the only screen, About opens as a sheet, the mission full screen.
+- New voice "Swedish – Simon". Its recordings were already in the repo, but the original doesn't offer it. All mission announcements are recorded; only the walkthrough recordings are not mapped yet.
+- "Spanish – Daniel" is missing. The original offers it, but its recordings are not in the repo.
 
 ## About
 
@@ -60,15 +64,24 @@ Intentionally different from the original:
 - The log fills from the top. The original pre-fills 100 empty rows so the first entries are at the bottom.
 - The mission is prepared on the Setup screen: "Start Mission" shows a progress indicator meanwhile, and the mission screen only opens once the mission is ready. The original switches at once and shows ". . ." and "preparing mission"; this text is dropped.
 - If the sounds can't be loaded, a message appears on the Setup screen.
+- The background alarm starts louder (0.5 instead of 0.2) and is turned down under other sounds instead of being cut off by them. Details in the [specification](mission-generator.md) under "Swift implementation".
 - Russian "синий сектор" with Cyrillic "с"; the original has a Latin "c" there.
 - Debug builds only: a button at the top right opens the whole timeline with all events and their sounds. A tap on an event jumps there, a slider to any second (`MissionPlayer.seek(to:)`). The playing announcement is cut off, everything before the target goes into the log without sound.
 
+## Release
+
+- Version 2.0 with the bundle ID of the existing app, `com.playagaingames.spacealert`, so it ships as an update. Requires iOS 17; older devices stay on 1.8.1.
+- `SpaceAlertSwift` is the only app target, signed automatically with the owner's team. The old Objective-C target is removed. Its sources in `Classes/` stay in the repo as the reference for the port.
+- Privacy manifest for `UserDefaults` (saved settings only). The app collects no data.
+- New app icon `AppIcon.icon`, made with Icon Composer.
+
 ## Open
 
-1. **Swedish voice**: map the numbered recordings `01.mp3` to `32.mp3` to the cues (TODO in `VoicePack.swift`).
+1. **Spanish – Daniel**: the recordings are needed from the owner of the original app. Then add them as `Resources/Voices/Spanish -- Daniel` and enable the case in `VoicePack.swift`.
+2. **Swedish voice**: map the numbered recordings `01.mp3` to `32.mp3` to the cues (TODO in `VoicePack.swift`). Only the post-mission walkthrough needs them.
 
-## Open decision: post-mission walkthrough
+## Left out of version 2.0: post-mission walkthrough
 
-After the mission, the original guides step by step through the post-mission walkthrough (`walkThrough`, `nextStep`, `showMultiButton`, `hyperspaceButton`). So far only the voice choice (`VoicePack.walkthroughVoice`) has been taken over.
+After the mission, the original guides step by step through the post-mission walkthrough (`walkThrough`, `nextStep`, `showMultiButton`, `hyperspaceButton`). Version 2.0 leaves it out to keep the first version small. So far only the voice choice (`VoicePack.walkthroughVoice`) has been taken over.
 
-Not yet decided whether the post-mission walkthrough will be rebuilt. It may also be dropped entirely. If it is rebuilt, first specify the logic, as with the mission generator.
+Whether it comes back is up to the owner of the original app. A visual summary of the mission's threats might be enough instead. If it is rebuilt, first specify the logic, as with the mission generator.

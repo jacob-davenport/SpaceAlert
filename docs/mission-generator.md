@@ -1,6 +1,6 @@
 # Mission generator: specification and test cases
 
-As of: 24.12.2026
+As of: 27.12.2026
 
 The generator turns five settings and the sound lengths into a finished schedule. It needs neither UIKit nor AVFoundation and can therefore be fully tested. It is based on `setupMission` in `RunningViewController.m` from the repo [SpaceAlert](https://github.com/jacob-davenport/SpaceAlert).
 
@@ -35,7 +35,7 @@ The ranges match the sliders in `SetupViewController.xib`. The sound lengths are
 **Output** is a `Mission` from `MissionGenerator.generate(settings:soundDuration:using:)`:
 
 - events as a list sorted by time, with time, kind and sounds. The kind is an `enum` without translated text. Events with the same time keep the order in which they were created.
-- threats with T number, strength, zone, time and ambush, for the later post-mission walkthrough
+- threats with T number, strength, zone, time and ambush, for a possible post-mission walkthrough (not in version 2.0)
 - phase boundaries `p2`, `p3` and `end`
 - dropped events, see "Swift implementation"
 - busy ranges, only for tests and debugging. The player does not need them.
@@ -176,7 +176,7 @@ At the end of each busy range, an alarm sound starts looping and runs until the 
 - Volume: `0.2 + 0.7 × time / end` (Swift: `0.5 + 0.4 × time / end`, see "Swift implementation")
 - `white_noise` plays at volume 0.4
 
-If a sound is missing in the chosen language, the file from "English -- Simone" is used. Among other things, this affects all alarm sounds outside the two English folders.
+If a sound is missing in the chosen language, the file from "English -- Simone" is used. Among other things, this affects all alarm sounds outside the two English folders. Swift uses one shared set of sound effects for all voices instead, see "Swift implementation".
 
 ## Swift implementation
 
@@ -197,6 +197,7 @@ These points differ technically from the original. They change nothing noticeabl
 | Background alarm (deliberately done early) | restarts at the end of each busy range, stays until the next announcement and is stopped by it. Volume rises in steps, fixed per start. Can cut off an announcement, see "Bugs in the original" | plays continuously in a loop from 0 to `end` and is not in the schedule. Switches exactly at p2 and p3. Volume rises steadily by `0.5 + 0.4 × time / end`, so it starts louder (0.5 instead of 0.2) and still reaches 0.9 at `end` (values chosen by ear, not from the original). While another sound plays, including `white_noise`, it drops to 30 % (value chosen by ear, not from the original). No longer cuts off any announcement |
 | Mission clock in the player | counts timer ticks of 0.01 s. If the main thread is busy, ticks are lost and the clock runs slower than real time | follows real time since the start, minus the pauses. An update every 10 ms catches up on everything that became due since the last one. Of several caught-up sounds, only the newest plays, because each would have stopped the previous one |
 | Resuming after a pause (deliberately done early) | `play` on the last started sound, even if it had already finished. `AVAudioPlayer` then plays it from the beginning, so the last announcement is heard again | only resumes what was paused. A sound that had already finished stays silent |
+| Sound effects `alert`, `red_alert_1` to `red_alert_3`, `early_hyperspace` (deliberately done early) | stored per voice, with the fallback to "English -- Simone". Only "English -- Original" (alert and alarm sounds) and "German -- Original" (alert) have their own. So all other voices use the alert recorded with Simone | one shared set for all voices in `Resources/Background`: `alert` and the alarm sounds from "English -- Original", `early_hyperspace` from Simone. The alarm sounds and the German alert were identical copies and sound as before. The alert changes for all voices except the two "Original" ones. Its length goes into every threat announcement, so those busy ranges change slightly |
 | Interruption by the system | a call, Siri or an alarm clock stops the sound, the clock keeps running. The mission continues silently | If the system stops the audio (audio session interruption, headphones unplugged), the player pauses as if the pause button had been pressed. Resuming is manual only |
 | Short mission, `threatLevel` above 4: maximum per slot | calculates the maximum before the limit, so 2 points. Not reachable through the UI, because it limits `threatLevel` to 4 below 9 minutes | limits first, so at most 1 point, as in the rules |
 
